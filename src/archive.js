@@ -310,7 +310,13 @@ export function computeArchiveTokenBudget(files = [], { scale = 'standard', incl
   }
   const countedImages = Math.min(imageCount, 16);
   const archiveTokens = textAndDocTokens + countedImages * 200;
-  const reservedKnowledgeTokens = !includeTrials ? 120_000 : scale === 'contextmax' ? 1_100_000 : 350_000;
+  const reservedKnowledgeTokens = !includeTrials
+    ? 120_000
+    : scale === 'ultramax'
+      ? 3_200_000
+      : scale === 'contextmax'
+        ? 1_100_000
+        : 350_000;
   const maxArchiveTokens = Math.min(ARCHIVE_MAX_SAFE_TOKENS, Math.max(200_000, SAVANT_MAX_CONTEXT_TOKENS - reservedKnowledgeTokens));
   const totalEstimatedTokens = archiveTokens + reservedKnowledgeTokens;
   const remainingPatientTokens = Math.max(0, maxArchiveTokens - archiveTokens);

@@ -104,10 +104,10 @@ export async function fetchClinicalTrials({
   condition = '',
   limit = 80,
   pages = 1,
-  timeoutMs = 20_000
+  timeoutMs = 25_000
 } = {}) {
   const pageSize = Math.max(1, Math.min(100, Number(limit) || 80));
-  const maxPages = Math.max(1, Math.min(6, Number(pages) || 1));
+  const maxPages = Math.max(1, Math.min(30, Number(pages) || 1));
   const allStudies = [];
   let totalAvailable = 0;
   let nextPageToken = '';
@@ -219,24 +219,30 @@ export async function fetchOpenFdaLabels({
     }
   }
 
-  const targetCap = Math.max(10, Math.min(90, Number(limit) || 30));
-  const remaining = Math.max(0, targetCap - labels.length);
-  if (remaining > 0) {
+  const targetCap = Math.max(10, Math.min(180, Number(limit) || 30));
+  let remaining = Math.max(0, targetCap - labels.length);
+  let skip = 0;
+  while (remaining > 0 && skip < 300) {
     try {
-      const url = `https://api.fda.gov/drug/label.json?search=_exists_:boxed_warning&limit=${Math.min(100, remaining + 15)}`;
+      const pageLimit = Math.min(100, remaining + 15);
+      const url = `https://api.fda.gov/drug/label.json?search=_exists_:boxed_warning&limit=${pageLimit}&skip=${skip}`;
       const res = await fetch(url, { signal: AbortSignal.timeout(timeoutMs) });
-      if (res.ok) {
-        const data = await res.json();
-        for (const item of data.results || []) {
-          const norm = normalizeFdaLabel(item);
-          if (!seen.has(norm.genericName) && labels.length < targetCap) {
-            seen.add(norm.genericName);
-            labels.push(norm);
-          }
+      if (!res.ok) break;
+      const data = await res.json();
+      const items = data.results || [];
+      if (items.length === 0) break;
+      for (const item of items) {
+        const norm = normalizeFdaLabel(item);
+        if (!seen.has(norm.genericName) && labels.length < targetCap) {
+          seen.add(norm.genericName);
+          labels.push(norm);
         }
       }
+      remaining = Math.max(0, targetCap - labels.length);
+      if (items.length < pageLimit) break;
+      skip += items.length;
     } catch {
-      // keep per-drug labels
+      break;
     }
   }
 
@@ -333,10 +339,11 @@ export async function getPublicMedicalKnowledge({
   let fdaResult = null;
   let usedFallback = false;
 
+  const isUltraMax = scale === 'ultramax';
   const isContextMax = scale === 'contextmax';
-  const trialPages = isContextMax ? 6 : 1;
-  const trialLimit = isContextMax ? 100 : 80;
-  const fdaLimit = isContextMax ? 90 : 28;
+  const trialPages = isUltraMax ? 16 : isContextMax ? 6 : 1;
+  const trialLimit = isUltraMax || isContextMax ? 100 : 80;
+  const fdaLimit = isUltraMax ? 140 : isContextMax ? 90 : 28;
 
   const mergedDrugs = [...new Set([...(drugs || []), ...DEFAULT_PATIENT_DRUGS])];
 
@@ -351,7 +358,30 @@ export async function getPublicMedicalKnowledge({
       trialsResult = tRes;
       fdaResult = fRes;
 
-      if (!skipTrials && isContextMax && (trialsResult?.studies?.length || 0) < 480) {
+      if (!skipTrials && isUltraMax && (trialsResult?.studies?.length || 0) < 1600) {
+        const queries = [
+          condition ? '' : 'diabetes OR chronic kidney disease OR heart failure OR atrial fibrillation',
+          'cardiology OR hypertension OR coronary artery disease OR oncology OR leukemia'
+        ];
+        let combined = trialsResult.studies || [];
+        for (const q of queries) {
+          if (combined.length >= 2200) break;
+          const extra = await fetchClinicalTrials({
+            country: 'Global',
+            condition: q,
+            limit: 100,
+            pages: 12
+          }).catch(() => null);
+          if (extra?.studies?.length) {
+            combined = mergeUniqueStudies(combined, extra.studies, 2200);
+          }
+        }
+        trialsResult = {
+          ...trialsResult,
+          fetchedCount: combined.length,
+          studies: combined
+        };
+      } else if (!skipTrials && isContextMax && (trialsResult?.studies?.length || 0) < 480) {
         const extraGlobal = await fetchClinicalTrials({
           country: 'Global',
           condition: condition ? '' : 'diabetes OR kidney OR cardiology OR oncology',

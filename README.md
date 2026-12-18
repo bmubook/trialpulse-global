@@ -41,20 +41,23 @@ Powered by **SubQ Snap 1.3** (up to `256` parallel decisions + `16` images, `$0`
 
 ---
 
-## Verified Live SubQ Max-Capabilities Benchmarks (Measured on Live Run)
+## Official Head-to-Head Benchmark (`SubQ 4M + Snap 1.3` vs `BM25 RAG`, `Claude 5.5`, `GPT-5.6` & `Gemini 4`)
 
-Measured end-to-end against `https://api.subq.ai` in **`ContextMax`** mode (`scale: "contextmax"`) with live `ClinicalTrials.gov` (`540` recruiting trials: `201` Saudi + global specialties) and `openFDA` (`49` full Boxed-Warning labels) + the bundled 64-record / 3-PNG-chart sample case + live `Files API` and `reasoning_effort: "max"` verification:
+Full reproducible report, verbatim API overflow rejections, and methodology: **[BENCHMARK.md](./BENCHMARK.md)** (`scripts/benchmark.mjs`).
 
-| Metric | Measured Result |
-| :--- | :--- |
-| **SubQ Files API (`POST /v1/files` + `file_id` read + cleanup)** | **Verified (`status: processed` -> read exact token via Savant)** |
-| **Savant 1.4 `reasoning_effort: "max"` + Structured JSON** | **Verified live (`max_tokens` omitted)** |
-| **Snap 1.3 Parallel Multimodal Triage (`256` decisions + `3` PNGs)** | **`1,699 ms`** (`$0` output tokens) |
-| **Snap 1.3 Final Safety Audit Gate (`4` decisions)** | **`668 ms`** (`260` total Snap decisions in **`2,367 ms`**, `$0` output tokens) |
-| **Savant 1.4 ContextMax Corpus Size** | **`957,330` input tokens** / **`20,664` completion tokens** (`$0.106065`) |
-| **Deterministic Numeric & Anti-Hallucination Verifier** | **`verifierPassed: true`** |
-| **Warm-Cache 966K Follow-Up Chat (Turn 1)** | **`957,312` / `966,090` tokens (`99%` cache hit) • `$0.010633` vs `$2.9037` (`273.1x` cheaper than Sonnet!)** |
-| **Total ContextMax Workflow Cost** | **`$0.110317` (`28.8x` cheaper than Sonnet baseline)** |
+| System / Model | Context Ceiling | UltraMax Single-Pass (`1.92M` tok) | Cross-File Safety Recall (`MIMIC-IV` / `12-Yr`) | Visual Scans/Charts | NCT Hallucinations | Cost (Standard) | Warm Cache Chat |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **TrialPulse Global (`Savant 1.4` + `Snap 1.3`)** | **4,194,304 (`4M`)** | **PASS (`1,917,419` tok, `$0.2047`)** | **100% (`6/6`)** | **100% (`3/3`)** | **0% (`0/15`)** | **`$0.0351`** | **97–100% (`$0.0034` / `$0.0202` on 1.92M — `286.7x` cheaper)** |
+| Okapi BM25 RAG (`k=5` / `k=8` / `k=12`) | Top-K chunks | **FAIL** (`0.3%–1%` trials) | `16.7%–33.3%` (`MIMIC`) / `0%–50%` (`12-Yr`) | **0% (`0/3`)** | N/A | N/A | None |
+| Anthropic `Claude Sonnet 5.5` | `1,000,000` | **REJECTED (`HTTP 400`)** | Truncated above `1M` | `3/3` (costly) | `0%` (`0/8`) | `$0.8936` (**`25.5x` cost**) | `0%` |
+| OpenAI `GPT-5.6 Terra` | `1,050,000` | **REJECTED (`HTTP 400`)** | Truncated above `1.05M` | `3/3` (costly) | `TRUNCATED` (`6,144` cap) | `$0.6891` (**`19.6x` cost**) | `0%` |
+| Google `Gemini 4 Neon` | `1,048,576` | **REJECTED (`HTTP 400`)** | Truncated above `1.048M` | Text fallback | `HTTP 402` budget cap | `N/A` | `0%` |
+
+### Key Verified Live Telemetry Highlights (`api.subq.ai` + `ClinicalTrials.gov` + `openFDA`)
+- **UltraMax Single-Pass (`1,917,419` input tokens):** Processed 64 records + 3 PNG charts + **1,151** live recruiting `ClinicalTrials.gov` protocols + **112** full `openFDA` Boxed-Warning labels in one pass (`$0.20469`, **`29.4x` cheaper** than Sonnet); **Turn 1 Warm-Cache Chat** hit **`1,917,312 / 1,925,255` cached tokens (`100%` cache hit)** for **`$0.02016`** (**`286.7x` cheaper than Sonnet**).
+- **Live Real Hospital Case (`MIT PhysioNet MIMIC-IV #10014354`, 48 files + 2 Chest X-rays + eGFR chart):** `319,510` input tokens, `100` parallel `Snap 1.3` decisions in `2,717 ms` (`$0` output), `verifierPassed: true`, total cost **`$0.04306`** (**`28.6x` cheaper**), `98%` chat cache hit (`$0.00419`).
+- **ContextMax (`1,040,518` input tokens):** `verifierPassed: true` for `$0.11531`, `99%` chat cache hit, **`260` parallel `Snap 1.3` decisions** in `2,796 ms` (`$0` output).
+- **SubQ Files API & Adversarial Verifier:** `POST /v1/files` -> `processed` -> Savant `file_id` read verified in `2,903 ms`; Adversarial sanity check caught **`10/10`** fabricated NCT IDs + **`5/5`** illegal `eGFR >= 45` trial claims + **`9`** Boxed-Warning omissions (**`100%` catch rate**).
 
 ---
 
@@ -72,10 +75,17 @@ node server.js
 # Open http://localhost:4174
 ```
 
-To run the full test suite (offline unit & HTTP checks, or live SubQ Max Capabilities tests when `.env` has `SUBQ_API_KEY`):
+To run the full test suite and reproduce the head-to-head benchmark:
 
 ```bash
+# Offline & HTTP test suite (plus live SubQ tests when SUBQ_API_KEY is set and SKIP_LIVE_SUBQ!=1)
 npm test
+
+# Offline deterministic BM25, context-ceiling & adversarial verifier benchmark ($0 API cost)
+npm run benchmark -- --offline
+
+# Full live head-to-head benchmark (requires SUBQ_API_KEY and optional OPENROUTER_API_KEY in .env)
+npm run benchmark
 ```
 
 ## Security & Privacy Highlights
