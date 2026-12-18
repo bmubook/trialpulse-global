@@ -21,6 +21,20 @@ This benchmark evaluates **TrialPulse Global** (`SubQ Snap 1.3` + `SubQ Savant 1
 | GPT-5.6 Terra (`openai/gpt-5.6-terra`) | 1,050,000 | **REJECTED (HTTP 400)** | TRUNCATED (6,144 cap) | N/A | 3/3 (costly) | $0.6891 (19.6x cost) | 0% |
 | Gemini 4 Neon (`google/gemini-4-neon`) | 1,048,576 | **REJECTED (HTTP 400)** | Skipped (HTTP 402 cap) | N/A | Text fallback | N/A | 0% |
 
+### Real-Dollar Cost Shock (Measured Live vs. Official OpenRouter Frontier Rates)
+
+> **Price-Efficiency Shock:** Running **Anthropic Claude Sonnet 5.5 (`$0.8936`)** and **OpenAI GPT-5.6 Terra (`$0.6891` — truncated mid-JSON at `6,144` tokens and failed `10` deterministic clinical safety rules)** on ONE small **`242K`-token Standard medical case** cost **`$1.5827` combined**. In contrast, **TrialPulse Global (`Savant 1.4` + `Snap 1.3`)** audited a **`7.9×` LARGER `1,917,419`-token UltraMax corpus** (`64` records + `3` PNG charts + `1,151` live `ClinicalTrials.gov` trials + `112` `openFDA` labels) plus `260` parallel `Snap 1.3` decisions (`$0` output) for **`$0.2047`** (**`4.4×` cheaper in actual dollars than Claude on a `7.9×` smaller case!**) — and answered a **`100%`-cached `1.93M`-token follow-up chat** for **`$0.0202` (`2¢`)**, bringing the entire `3.84M`-token UltraMax workflow to **`$0.2249` (`22.5¢`)**.
+
+| Exact Tested Clinical Workload | `TrialPulse Global` (`Savant 1.4` + `Snap 1.3`) | `Claude Sonnet 5.5` (`$2/$10`) | `GPT-5.6 Terra` (`$2/$12`) | `Gemini 4 Neon` (`$3/$15`) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Equal `Standard` Case (LIVE measured, `~242K` tok + 3 PNGs)** | **`$0.0351`** (`PASS`, `0` violations) | `$0.8936` (**`25.5×`**) | `$0.6891` (**`19.6×`**, *TRUNCATED / `10` violations*) | `HTTP 402` budget cap |
+| **Real Hospital `MIMIC-IV #10014354` Audit + Warm Chat (`320K` + `327K` tok, 48 files + 2 X-rays)** | **`$0.0472`** (`4.3¢` audit + `0.4¢` chat @ `98%` cache) | `$1.48` (`31.3×`) | `$1.52` (`32.1×`) | `$2.22` (`47.0×`) |
+| **`UltraMax` 1-Pass Audit (`1,917,419` in + `17,040` out + `260` Snap gates)** | **`$0.2047`** (`20.5¢`) | `$4.01` (`19.6×`, *HTTP 400*) | `$4.04` (`19.7×`, *HTTP 400*) | `$6.01` (`29.4×`, *HTTP 400*) |
+| **1 Warm-Cache `1.93M` Follow-Up Chat (`1,925,255` in / `100%` cached + `394` out)** | **`$0.0202`** (`2¢`) | `$3.85` (`191.2×`) | `$3.86` (`191.2×`) | **`$5.78`** (**`286.7×`**) |
+| **`UltraMax` Audit + Warm Chat Combined (`3.84M` tok)** | **`$0.2249`** (`22.5¢`) | `$7.86` (`35.0×`) | `$7.89` (`35.1×`) | **`$11.79`** (**`52.4×`**) |
+
+*(Transparency note: The `Standard` row shows actual live OpenRouter charges; on `1.39M+` UltraMax tokens, all three frontier competitors returned `HTTP 400` context-length overflow. Hypothetical equivalents for `MIMIC-IV` and `UltraMax` use published OpenRouter list rates without cache — even assuming a hypothetical `90%` cache discount on the follow-up chat turn, the `3.84M`-token UltraMax workflow would still cost `$4.39–$6.59` vs. `$0.2249` on TrialPulse, i.e., `19.5×–29.3×` more.)*
+
 ---
 
 ## 2. Live UltraMax Single-Pass Proof (`1.92M` Tokens) — Breaking the `1M` Ceiling
