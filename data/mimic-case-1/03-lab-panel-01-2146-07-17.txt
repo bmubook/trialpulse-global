@@ -1,0 +1,74 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2146-07-17
+- EDTA Hold: HOLD.  DISCARD GREATER THAN 8 HOURS OLD.
+- Red Top Hold: HOLD.
+- Hepatitis B Virus Core Antibody: NEGATIVE.
+- Platelet Smear: NORMAL.
+- Microcytes: NORMAL.
+- Hypochromia: NORMAL.
+- Polychromasia: 1+.
+- Anisocytosis: NORMAL.
+- Macrocytes: NORMAL.
+- Ovalocytes: 1+.
+- Poikilocytosis: 1+.
+- Hepatitis B Surface Antibody: NEGATIVE.
+- Hepatitis B Surface Antigen: NEGATIVE.
+- Monocytes: 1 % (Ref: 5–13)
+- Absolute Basophil Count: 0.51 K/uL (Ref: 0.01–0.08)
+- Lymphocytes: 0 % (Ref: 19–53)
+- Bands: 0 % (Ref: 0–5)
+- Myelocytes: 0 % (Ref: 0–0)
+- Metamyelocytes: 0 % (Ref: 0–0)
+- Neutrophils: 14 % (Ref: 34–71)
+- Eosinophils: 0 % (Ref: 1–7)
+- Absolute Neutrophil Count: 7.1 K/uL (Ref: 1.6–6.1)
+- Plasma Cells: 0 % (Ref: 0–0)
+- Absolute Lymphocyte Count: 0.51 K/uL (Ref: 1.2–3.7)
+- Basophils: 1 % (Ref: 0–1)
+- Atypical Lymphocytes: 1 % (Ref: 0–0)
+- Absolute Monocyte Count: 0.51 K/uL (Ref: 0.2–0.8)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Other Cells: 83 % (Ref: 0–0)
+- H/O Smear: SENT
+- Immunophenotyping: DONE
+- Platelet Count: 226 K/uL (Ref: 150–400)
+- MCH: 27.5 pg (Ref: 26–32)
+- RDW-SD: 44.9 fL (Ref: 35.1–46.3)
+- Hematocrit: 33.2 % (Ref: 40–51)
+- RDW: 14.3 % (Ref: 10.5–15.5)
+- Hemoglobin: 10.5 g/dL (Ref: 13.7–17.5)
+- MCV: 87 fL (Ref: 82–98)
+- White Blood Cells: 50.7 K/uL (Ref: 4–10)
+- MCHC: 31.6 g/dL (Ref: 32–37)
+- Red Blood Cells: 3.82 m/uL (Ref: 4.6–6.1)
+- Transferrin: 287 mg/dL (Ref: 200–360)
+- Haptoglobin: 177 mg/dL (Ref: 30–200)
+- Iron Binding Capacity, Total: 373 ug/dL (Ref: 260–470)
+- Ferritin: 143 ng/mL (Ref: 30–400)
+- Folate: 11.3 ng/mL (Ref: 2–20)
+- Vitamin B12: 1040 pg/mL (Ref: 240–900)
+- Iron: 44 ug/dL (Ref: 45–160)
+- Reticulocyte Count, Absolute: 0.07 m/uL (Ref: 0.02–0.1)
+- Reticulocyte Count, Automated: 1.8 % (Ref: 0.4–2)
+- Beta-2 Microglobulin: 3 mg/L (Ref: 0.8–2.2)
+- Glucose: 167 mg/dL (Ref: 70–100)
+- Magnesium: 2.1 mg/dL (Ref: 1.6–2.6)
+- Anion Gap: 14 mEq/L (Ref: 8–20)
+- Lactate Dehydrogenase (LD): 184 IU/L (Ref: 94–250)
+- Phosphate: 3.9 mg/dL (Ref: 2.7–4.5)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Albumin: 4.3 g/dL (Ref: 3.5–5.2)
+- Potassium: 4.7 mEq/L (Ref: 3.3–5.1)
+- Calcium, Total: 9.7 mg/dL (Ref: 8.4–10.3)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.2,.  Estimated GFR = 62 if non African-American (mL/min/1.73 m2).  Estimated GFR = 75 if African-American (mL/min/1.73 m2).  For comparison, mean GFR for age group 50-59 is 93 (mL/min/1.73 m2).  GFR<60 = Chronic Kidney Disease, GFR<15 = Kidney Failure.
+- Alanine Aminotransferase (ALT): 12 IU/L (Ref: 0–40)
+- Sodium: 138 mEq/L (Ref: 133–145)
+- Uric Acid: 5 mg/dL (Ref: 3.4–7)
+- Chloride: 102 mEq/L (Ref: 96–108)
+- Serum Creatinine: 1.2 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 69.2 mL/min/1.73m2
+- Protein, Total: 6.3 g/dL (Ref: 6.4–8.3)
+- Urea Nitrogen: 20 mg/dL (Ref: 6–20)
+- Globulin: 2 g/dL (Ref: 2–4)
+- Bicarbonate: 27 mEq/L (Ref: 22–32)
+- Alkaline Phosphatase: 37 IU/L (Ref: 40–130)
+- Asparate Aminotransferase (AST): 15 IU/L (Ref: 0–40)

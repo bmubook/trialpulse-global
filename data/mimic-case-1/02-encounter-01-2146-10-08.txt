@@ -1,0 +1,23 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/88d66cfd-40d3-587a-bd64-c3d0ed78a036
+Period: 2146-10-08T23:47:00-04:00 to 2146-10-12T18:20:00-04:00 | Class: emergency
+
+DOCUMENTED DIAGNOSES:
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [M25512] Pain in left shoulder
+- [J449] Chronic obstructive pulmonary disease, unspecified
+- [Z950] Presence of cardiac pacemaker
+- [I10] Essential (primary) hypertension
+- [Z9884] Bariatric surgery status
+- [E039] Hypothyroidism, unspecified
+- [I69354] Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+- [F329] Major depressive disorder, single episode, unspecified
+- [E785] Hyperlipidemia, unspecified
+- [G629] Polyneuropathy, unspecified
+- [E6601] Morbid (severe) obesity due to excess calories
+- [E0865] Diabetes mellitus due to underlying condition with hyperglycemia
+- [G8194] Hemiplegia, unspecified affecting left nondominant side
+- [H409] Unspecified glaucoma
+- [Z9282] Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission to current facility
+
+DOCUMENTED PROCEDURES:
+- None

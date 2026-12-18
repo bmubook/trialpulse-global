@@ -1,0 +1,63 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2147-11-29
+- Poikilocytosis: NORMAL.
+- Microcytes: NORMAL.
+- Polychromasia: NORMAL.
+- Hypochromia: NORMAL.  MANUAL.
+- Anisocytosis: NORMAL.
+- Platelet Smear: LOW.
+- Macrocytes: NORMAL.
+- PTT: 32.3 sec (Ref: 25–36.5)
+- PT: 11.5 sec (Ref: 9.4–12.5)
+- INR(PT): 1.1 (Ref: 0.9–1.1)
+- Myelocytes: 2 % (Ref: 0–0)
+- Basophils: 0 % (Ref: 0–1)
+- Absolute Neutrophil Count: 20.73 K/uL (Ref: 1.6–6.1)
+- Monocytes: 5 % (Ref: 5–13)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Atypical Lymphocytes: 0 % (Ref: 0–0)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Eosinophils: 0 % (Ref: 1–7)
+- Bands: 10 % (Ref: 0–5)
+- Neutrophils: 61 % (Ref: 34–71)
+- Lymphocytes: 18 % (Ref: 19–53)
+- Absolute Lymphocyte Count: 5.26 K/uL (Ref: 1.2–3.7)
+- Metamyelocytes: 4 % (Ref: 0–0)
+- Absolute Monocyte Count: 1.46 K/uL (Ref: 0.2–0.8)
+- Asparate Aminotransferase (AST): 11 IU/L (Ref: 0–40)
+- Hemoglobin: 8.5 g/dL (Ref: 13.7–17.5)
+- Platelet Count: 145 K/uL (Ref: 150–400)
+- Potassium: 4.4 mEq/L (Ref: 3.3–5.1)
+- Hematocrit: 26.6 % (Ref: 40–51)
+- MCH: 27.2 pg (Ref: 26–32)
+- MCHC: 32 g/dL (Ref: 32–37)
+- White Blood Cells: 29.2 K/uL (Ref: 4–10)
+- Lactate Dehydrogenase (LD): 444 IU/L (Ref: 94–250)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Urea Nitrogen: 9 mg/dL (Ref: 6–20)
+- Sodium: 135 mEq/L (Ref: 133–145)
+- Calcium, Total: 8.2 mg/dL (Ref: 8.4–10.3)
+- L: 11
+- Alkaline Phosphatase: 114 IU/L (Ref: 40–130)
+- RDW: 20.2 % (Ref: 10.5–15.5)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 85.6 mL/min/1.73m2
+- Glucose: 179 mg/dL (Ref: 70–100)
+- MCV: 85 fL (Ref: 82–98)
+- Chloride: 100 mEq/L (Ref: 96–108)
+- Anion Gap: 12 mEq/L (Ref: 8–20)
+- Alanine Aminotransferase (ALT): 9 IU/L (Ref: 0–40)
+- H: 2
+- RDW-SD: 59.2 fL (Ref: 35.1–46.3)
+- Magnesium: 2.1 mg/dL (Ref: 1.6–2.6)
+- I: 0
+- Bicarbonate: 27 mEq/L (Ref: 22–32)
+- Red Blood Cells: 3.13 m/uL (Ref: 4.6–6.1)
+- Phosphate: 4.2 mg/dL (Ref: 2.7–4.5)
+- L: 7
+- Creatine Kinase (CK): 93 IU/L (Ref: 47–322)
+- H: 15
+- Creatine Kinase, MB Isoenzyme: 2 ng/mL (Ref: 0–10)
+- Troponin T: <0.01.  cTropnT > 0.10 ng/mL suggests Acute MI. (Ref: 0–0.01)
+- Creatine Kinase (CK): 78 IU/L (Ref: 47–322)
+- L: 17
+- H: 5

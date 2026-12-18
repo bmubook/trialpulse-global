@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-04-26
+- [2147-04-26] Levothyroxine Sodium | Dose: 50 mcg | Route: PO/NG | Status: completed
+- [2147-04-26] TraZODone | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Losartan Potassium | Dose: 50 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Ibuprofen | Dose: 600 mg | Route: PO | Status: completed
+- [2147-04-26] Insulin | Dose: 56 UNIT | Route: SC | Status: completed
+- [2147-04-26] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2147-04-26] Potassium Chloride | Dose: 40 mEq | Route: PO | Status: completed
+- [2147-04-26] Potassium Chloride | Dose: 20 mEq | Route: PO | Status: completed
+- [2147-04-26] Potassium Chloride | Dose: 60 mEq | Route: PO | Status: completed
+- [2147-04-26] HYDROcodone-Acetaminophen (5mg-325mg) | Dose: 1 TAB | Route: PO | Status: completed
+- [2147-04-26] FLUoxetine | Dose: 30 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Brimonidine Tartrate 0.15% Ophth. | Dose: 1 DROP | Route: LEFT EYE | Status: completed
+- [2147-04-26] Divalproex (EXTended Release) | Dose: 750 mg | Route: PO | Status: completed
+- [2147-04-26] Divalproex (EXTended Release) | Dose: 500 mg | Route: PO | Status: completed
+- [2147-04-27] Acetaminophen | Dose: 650 mg | Route: PO/NG | Status: completed
+- [2147-04-27] Nitroglycerin SL | Dose: 0.4 mg | Route: SL | Status: completed

@@ -1,0 +1,29 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/e7476ebe-7f73-5799-afef-6fbde7dfdc30
+Period: 2148-06-24T15:22:00-04:00 to 2148-06-28T13:54:00-04:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [I309] Acute pericarditis, unspecified
+- [Z6836] Body mass index (BMI) 36.0-36.9, adult
+- [Z7984] Long term (current) use of oral hypoglycemic drugs
+- [E039] Hypothyroidism, unspecified
+- [G4700] Insomnia, unspecified
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [E1142] Type 2 diabetes mellitus with diabetic polyneuropathy
+- [E785] Hyperlipidemia, unspecified
+- [F419] Anxiety disorder, unspecified
+- [E871] Hypo-osmolality and hyponatremia
+- [E860] Dehydration
+- [E669] Obesity, unspecified
+- [I10] Essential (primary) hypertension
+- [F329] Major depressive disorder, single episode, unspecified
+- [G4733] Obstructive sleep apnea (adult) (pediatric)
+- [Z955] Presence of coronary angioplasty implant and graft
+- [I480] Paroxysmal atrial fibrillation
+- [Z9884] Bariatric surgery status
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [Z7901] Long term (current) use of anticoagulants
+- [G8929] Other chronic pain
+- [N179] Acute kidney failure, unspecified
+
+DOCUMENTED PROCEDURES:
+- None

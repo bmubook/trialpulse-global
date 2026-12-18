@@ -1,0 +1,35 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-07-11
+- Length of Urine Collection: RANDOM.
+- Osmolality, Urine: 398 mOsm/kg
+- Creatinine, Urine: 39 mg/dL
+- Urea Nitrogen, Urine: 357 mg/dL
+- Urea Nitrogen: 22 mg/dL (Ref: 6–20)
+- Bilirubin, Total: 0.4 mg/dL (Ref: 0–1.5)
+- Asparate Aminotransferase (AST): 570 IU/L (Ref: 0–40)
+- H: 0
+- I: 0
+- Calcium, Total: 8.3 mg/dL (Ref: 8.4–10.3)
+- Chloride: 96 mEq/L (Ref: 96–108)
+- Alkaline Phosphatase: 61 IU/L (Ref: 40–130)
+- Phosphate: 3.4 mg/dL (Ref: 2.7–4.5)
+- Anion Gap: 13 mEq/L (Ref: 10–18)
+- Potassium: 4.9 mEq/L (Ref: 3.3–5.1)
+- Serum Creatinine: 1.2 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 68.4 mL/min/1.73m2
+- L: 8
+- Bicarbonate: 26 mEq/L (Ref: 22–32)
+- Magnesium: 1.9 mg/dL (Ref: 1.6–2.6)
+- Sodium: 135 mEq/L (Ref: 135–147)
+- Glucose: 217 mg/dL (Ref: 70–100)
+- C-Reactive Protein: 38.5 mg/L (Ref: 0–5)
+- Alanine Aminotransferase (ALT): 1877 IU/L (Ref: 0–40)
+- MCH: 28.5 pg (Ref: 26–32)
+- RDW: 15 % (Ref: 10.5–15.5)
+- White Blood Cells: 20.6 K/uL (Ref: 4–10)
+- Platelet Count: 190 K/uL (Ref: 150–400)
+- MCV: 92 fL (Ref: 82–98)
+- MCHC: 31.1 g/dL (Ref: 32–37)
+- Red Blood Cells: 2.81 m/uL (Ref: 4.6–6.1)
+- Hemoglobin: 8 g/dL (Ref: 13.7–17.5)
+- Hematocrit: 25.7 % (Ref: 40–51)
+- RDW-SD: 50 fL (Ref: 35.1–46.3)

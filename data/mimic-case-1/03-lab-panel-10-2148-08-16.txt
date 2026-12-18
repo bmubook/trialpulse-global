@@ -1,0 +1,152 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-08-16
+- RDW: 15.4 % (Ref: 10.5–15.5)
+- Red Blood Cells: 3.35 m/uL (Ref: 4.6–6.1)
+- RDW-SD: 49.7 fL (Ref: 35.1–46.3)
+- White Blood Cells: 20.3 K/uL (Ref: 4–10)
+- Hypochromia: NORMAL.
+- MCHC: 31.1 g/dL (Ref: 32–37)
+- Hematocrit: 29.6 % (Ref: 40–51)
+- Hemoglobin: 9.2 g/dL (Ref: 13.7–17.5)
+- Platelet Count: 206 K/uL (Ref: 150–400)
+- Macrocytes: NORMAL.
+- MCV: 88 fL (Ref: 82–98)
+- MCH: 27.5 pg (Ref: 26–32)
+- PTT: 37.9 sec (Ref: 25–36.5)
+- Chloride: 91 mEq/L (Ref: 96–108)
+- Anisocytosis: NORMAL.
+- Bicarbonate: 22 mEq/L (Ref: 22–32)
+- Magnesium: 2 mg/dL (Ref: 1.6–2.6)
+- Bilirubin, Total: 0.4 mg/dL (Ref: 0–1.5)
+- Urea Nitrogen: 26 mg/dL (Ref: 6–20)
+- Polychromasia: NORMAL.
+- Calcium, Total: 7.9 mg/dL (Ref: 8.4–10.3)
+- Alanine Aminotransferase (ALT): 14 IU/L (Ref: 0–40)
+- Sodium: 130 mEq/L (Ref: 135–147)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.8, .  estimated GFR (eGFR) is likely between 39 and 47 mL/min/1.73 m2, .  provided the serum creatinine value is stable. .  (Patients with more muscle mass and better nutritional status are more .  likely to be at the higher end of this range.) .  An eGFR < 60 suggests kidney disease in those below the age of 65 .  and there may be kidney disease in those over 65..
+- L: 12
+- Potassium: 5.2 mEq/L (Ref: 3.3–5.1)
+- Anion Gap: 17 mEq/L (Ref: 10–18)
+- Alkaline Phosphatase: 83 IU/L (Ref: 40–130)
+- H: 0
+- INR(PT): 2 (Ref: 0.9–1.1)
+- Lactate Dehydrogenase (LD): 248 IU/L (Ref: 94–250)
+- I: 1
+- Serum Creatinine: 1.8 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 42 mL/min/1.73m2
+- PT: 21.3 sec (Ref: 9.4–12.5)
+- Myelocytes: 0 % (Ref: 0–0)
+- Glucose: 193 mg/dL (Ref: 70–100)
+- Phosphate: 4.7 mg/dL (Ref: 2.7–4.5)
+- Asparate Aminotransferase (AST): 13 IU/L (Ref: 0–40)
+- Basophils: 1 % (Ref: 0–1)
+- Absolute Monocyte Count: 0.41 K/uL (Ref: 0.2–0.8)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Absolute Lymphocyte Count: 10.56 K/uL (Ref: 1.2–3.7)
+- Absolute Basophil Count: 0.2 K/uL (Ref: 0.01–0.08)
+- Microcytes: NORMAL.
+- Monocytes: 2 % (Ref: 5–13)
+- Absolute Neutrophil Count: 8.93 K/uL (Ref: 1.6–6.1)
+- Eosinophils: 0 % (Ref: 1–7)
+- Platelet Smear: NORMAL.
+- Neutrophils: 44 % (Ref: 34–71)
+- Metamyelocytes: 1 % (Ref: 0–0)
+- Lymphocytes: 52 % (Ref: 19–53)
+- Bands: 0 % (Ref: 0–5)
+- Atypical Lymphocytes: 0 % (Ref: 0–0)
+- Poikilocytosis: NORMAL.
+- PTT: 34.6 sec (Ref: 25–36.5)
+- Schistocytes: OCCASIONAL*.
+- Hypochromia: 1+*.
+- Polychromasia: 1+*.
+- Poikilocytosis: 1+*.
+- INR(PT): UNABLE TO REPORT. (Ref: 0.9–1.1)
+- PTT: UNABLE TO REPORT. (Ref: 25–36.5)
+- PT: UNABLE TO REPORT. (Ref: 9.4–12.5)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Neutrophils: 51 % (Ref: 34–71)
+- Lymphocytes: 43 % (Ref: 19–53)
+- Anisocytosis: 1+*.
+- Absolute Monocyte Count: 0.95 K/uL (Ref: 0.2–0.8)
+- Absolute Lymphocyte Count: 8.17 K/uL (Ref: 1.2–3.7)
+- Ovalocytes: 1+*.
+- Absolute Neutrophil Count: 9.69 K/uL (Ref: 1.6–6.1)
+- Monocytes: 5 % (Ref: 5–13)
+- Basophils: 0 % (Ref: 0–1)
+- NTproBNP: 6621 pg/mL (Ref: 0–177)
+- Calcium, Total: 8 mg/dL (Ref: 8.4–10.3)
+- Alkaline Phosphatase: 82 IU/L (Ref: 40–130)
+- Potassium: 5.3 mEq/L (Ref: 3.3–5.1)
+- Alanine Aminotransferase (ALT): 13 IU/L (Ref: 0–40)
+- Asparate Aminotransferase (AST): 11 IU/L (Ref: 0–40)
+- L: 10
+- Lactate Dehydrogenase (LD): 223 IU/L (Ref: 94–250)
+- Phosphate: 5.4 mg/dL (Ref: 2.7–4.5)
+- Glucose: 185 mg/dL (Ref: 70–100)
+- H: 1
+- Serum Creatinine: 2.2 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 33 mL/min/1.73m2
+- Urea Nitrogen: 29 mg/dL (Ref: 6–20)
+- Chloride: 89 mEq/L (Ref: 96–108)
+- Magnesium: 2.1 mg/dL (Ref: 1.6–2.6)
+- Thyroid Stimulating Hormone: 7.4 uIU/mL (Ref: 0.27–4.2)
+- Sodium: 127 mEq/L (Ref: 135–147)
+- Anion Gap: 16 mEq/L (Ref: 10–18)
+- Hemoglobin: 8.8 g/dL (Ref: 13.7–17.5)
+- MCHC: 31.4 g/dL (Ref: 32–37)
+- White Blood Cells: 19 K/uL (Ref: 4–10)
+- Platelet Count: 178 K/uL (Ref: 150–400)
+- Hematocrit: 28 % (Ref: 40–51)
+- RDW-SD: 49.5 fL (Ref: 35.1–46.3)
+- RDW: 15.3 % (Ref: 10.5–15.5)
+- Red Blood Cells: 3.18 m/uL (Ref: 4.6–6.1)
+- MCH: 27.7 pg (Ref: 26–32)
+- Specimen Type: MIX.
+- Lactate: 1.9 mmol/L (Ref: 0.5–2)
+- Osmolality, Measured: 267 mOsm/kg (Ref: 275–310)
+- L: 7
+- I: 0
+- Magnesium: 2.7 mg/dL (Ref: 1.6–2.6)
+- Phosphate: 4.8 mg/dL (Ref: 2.7–4.5)
+- Serum Creatinine: 2 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 37 mL/min/1.73m2
+- Potassium: 5.5 mEq/L (Ref: 3.3–5.1)
+- Glucose: 150 mg/dL (Ref: 70–100)
+- Chloride: 92 mEq/L (Ref: 96–108)
+- Sodium: 126 mEq/L (Ref: 135–147)
+- H: 3
+- Calcium, Total: 7.6 mg/dL (Ref: 8.4–10.3)
+- Bicarbonate: 21 mEq/L (Ref: 22–32)
+- Urea Nitrogen: 31 mg/dL (Ref: 6–20)
+- Anion Gap: 13 mEq/L (Ref: 10–18)
+- Osmolality, Urine: 384 mOsm/kg
+- Sodium, Urine: <20.
+- Nitrite: NEG.
+- Length of Urine Collection: RANDOM.
+- WBC: >182*. (Ref: 0–5)
+- Urine Appearance: Cloudy*.
+- Bilirubin: NEG.
+- Ketone: NEG. (Ref: 0–0)
+- Urine Color: Yellow.
+- Specific Gravity: 1.025 (Ref: 1.001–1.035)
+- Epithelial Cells: 0 #/hpf
+- Leukocytes: LG*.
+- Yeast: MANY
+- Blood: MOD*.
+- Bacteria: FEW*.
+- Protein: 30 mg/dL (Ref: 0–0)
+- Glucose: NEG. (Ref: 0–0)
+- pH: 5.5 units (Ref: 5–8)
+- RBC: 48 #/hpf (Ref: 0–2)
+- Urobilinogen: 2 mg/dL (Ref: 0.2–1)
+- Hyaline Casts: 48 #/lpf (Ref: 0–0)
+- Creatinine, Urine: 226 mg/dL
+- Urea Nitrogen, Urine: 345 mg/dL
+- PTT: 77.7 sec (Ref: 25–36.5)
+- Specimen Type: VEN.
+- Base Excess: -3 mEq/L
+- pH: 7.34 units (Ref: 7.35–7.45)
+- Calculated Total CO2: 24 mEq/L (Ref: 21–30)
+- pCO2: 42 mm Hg (Ref: 35–45)
+- pO2: 32 mm Hg (Ref: 85–105)
+- Oxygen Saturation: 53 %
+- Lactate: 1.3 mmol/L (Ref: 0.5–2)

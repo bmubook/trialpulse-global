@@ -1,0 +1,26 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/0ffd0d77-fef6-5fa8-8486-876643531afa
+Period: 2147-09-12T05:06:00-04:00 to 2147-09-12T19:00:00-04:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [H409] Unspecified glaucoma
+- [Z794] Long term (current) use of insulin
+- [K219] Gastro-esophageal reflux disease without esophagitis
+- [R569] Unspecified convulsions
+- [E785] Hyperlipidemia, unspecified
+- [E039] Hypothyroidism, unspecified
+- [C6292] Malignant neoplasm of left testis, unspecified whether descended or undescended
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [R0789] Other chest pain
+- [Z7902] Long term (current) use of antithrombotics/antiplatelets
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [Z950] Presence of cardiac pacemaker
+- [E119] Type 2 diabetes mellitus without complications
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+- [F419] Anxiety disorder, unspecified
+- [I252] Old myocardial infarction
+- [I4891] Unspecified atrial fibrillation
+- [I10] Essential (primary) hypertension
+- [Z955] Presence of coronary angioplasty implant and graft
+
+DOCUMENTED PROCEDURES:
+- None

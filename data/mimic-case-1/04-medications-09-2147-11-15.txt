@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-11-15
+- [2147-11-15] Magnesium Oxide | Dose: 400 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Metoprolol Tartrate | Dose: 12.5 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Levothyroxine Sodium | Dose: 25 mcg | Route: PO/NG | Status: completed
+- [2147-11-15] TraZODone | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Senna | Dose: 8.6 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Polyethylene Glycol | Dose: 17 g | Route: PO/NG | Status: completed
+- [2147-11-15] Insulin | Dose: 56 UNIT | Route: SC | Status: completed
+- [2147-11-15] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2147-11-15] Rivaroxaban | Dose: 10 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Divalproex (EXTended Release) | Dose: 500 mg | Route: PO | Status: completed
+- [2147-11-15] Divalproex (EXTended Release) | Dose: 250 mg | Route: PO | Status: completed
+- [2147-11-15] LORazepam | Dose: 2mg/mL Syringe | Route: IV | Status: completed
+- [2147-11-15] Ondansetron | Dose: 4 mg | Route: IV | Status: completed
+- [2147-11-15] Ramelteon | Dose: 8 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 60 mEq | Route: PO | Status: completed
+- [2147-11-15] Sucralfate | Dose: 1 gm | Route: PO/NG | Status: completed

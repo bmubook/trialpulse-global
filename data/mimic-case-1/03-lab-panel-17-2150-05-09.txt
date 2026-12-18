@@ -1,0 +1,53 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2150-05-09
+- Lactate: 2.5 mmol/L (Ref: 0.5–2)
+- Specimen Type: CENTRAL VENOUS.
+- Microcytes: 1+*.
+- Blue Top Hold: HOLD.  DISCARD GREATER THAN 24 HRS OLD.
+- Hemoglobin: 9.1 g/dL (Ref: 13.7–17.5)
+- Hematocrit: 29.8 % (Ref: 40–51)
+- RDW-SD: 50.8 fL (Ref: 35.1–46.3)
+- Platelet Count: 170 K/uL (Ref: 150–400)
+- MCHC: 30.5 g/dL (Ref: 32–37)
+- MCH: 26.1 pg (Ref: 26–32)
+- RDW: 16.9 % (Ref: 10.5–15.5)
+- White Blood Cells: 10 K/uL (Ref: 4–10)
+- MCV: 85 fL (Ref: 82–98)
+- Red Blood Cells: 3.49 m/uL (Ref: 4.6–6.1)
+- Urea Nitrogen: 19 mg/dL (Ref: 6–20)
+- Bicarbonate: 21 mEq/L (Ref: 22–32)
+- Potassium: 4.4 mEq/L (Ref: 3.5–5.4)
+- I: 0
+- L: 24
+- Anion Gap: 14 mEq/L (Ref: 10–18)
+- Serum Creatinine: 1.1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 75 mL/min/1.73m2
+- Chloride: 100 mEq/L (Ref: 96–108)
+- Sodium: 135 mEq/L (Ref: 135–147)
+- Glucose: 384 mg/dL (Ref: 70–100)
+- H: 8
+- Absolute Basophil Count: 0.1 K/uL (Ref: 0.01–0.08)
+- RBC Morphology: ___
+- Monocytes: 7 % (Ref: 5–13)
+- Ovalocytes: 1+*.
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Eosinophils: 0 % (Ref: 1–7)
+- Teardrop Cells: 1+*.
+- Polychromasia: 1+*.
+- Basophils: 1 % (Ref: 0–1)
+- Absolute Monocyte Count: 0.7 K/uL (Ref: 0.2–0.8)
+- Absolute Lymphocyte Count: 4.1 K/uL (Ref: 1.2–3.7)
+- Lymphocytes: 41 % (Ref: 19–53)
+- Macrocytes: 1+*.
+- Platelet Smear: NORMAL.
+- Poikilocytosis: 1+*.
+- Neutrophils: 51 % (Ref: 34–71)
+- Anisocytosis: 1+*.
+- Absolute Neutrophil Count: 5.1 K/uL (Ref: 1.6–6.1)
+- Alkaline Phosphatase: 110 IU/L (Ref: 40–130)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- L: 15
+- H: 0
+- Red Top Hold: HOLD.
+- Alanine Aminotransferase (ALT): 41 IU/L (Ref: 0–40)
+- Asparate Aminotransferase (AST): 41 IU/L (Ref: 0–40)
+- Lactate: 1.6 mmol/L (Ref: 0.5–2)

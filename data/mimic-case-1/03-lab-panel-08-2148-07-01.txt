@@ -1,0 +1,98 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-07-01
+- Length of Urine Collection: RANDOM.
+- Osmolality, Urine: 432 mOsm/kg
+- Sodium, Urine: 65 mEq/L
+- Osmolality, Measured: 301 mOsm/kg (Ref: 275–310)
+- Ovalocytes: 1+*.
+- Macrocytes: NORMAL.
+- Teardrop Cells: 1+*.
+- Polychromasia: NORMAL.
+- Hypochromia: NORMAL.
+- Echinocytes: ___
+- L: 13
+- I: 0
+- INR(PT): 1.6 (Ref: 0.9–1.1)
+- PTT: 34.5 sec (Ref: 25–36.5)
+- PT: 17.2 sec (Ref: 9.4–12.5)
+- Lymphocytes: 49 % (Ref: 19–53)
+- Eosinophils: 0 % (Ref: 1–7)
+- Neutrophils: 48 % (Ref: 34–71)
+- Monocytes: 2 % (Ref: 5–13)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Absolute Lymphocyte Count: 14.95 K/uL (Ref: 1.2–3.7)
+- Myelocytes: 0 % (Ref: 0–0)
+- Platelet Smear: NORMAL.
+- Absolute Neutrophil Count: 14.95 K/uL (Ref: 1.6–6.1)
+- Metamyelocytes: 0 % (Ref: 0–0)
+- Basophils: 0 % (Ref: 0–1)
+- Absolute Monocyte Count: 0.61 K/uL (Ref: 0.2–0.8)
+- Bands: 1 % (Ref: 0–5)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Atypical Lymphocytes: 0 % (Ref: 0–0)
+- Microcytes: NORMAL.
+- Anisocytosis: NORMAL.
+- Poikilocytosis: 2+*.
+- Magnesium: 2.2 mg/dL (Ref: 1.6–2.6)
+- Urea Nitrogen: 31 mg/dL (Ref: 6–20)
+- Serum Creatinine: 1.5 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 52.3 mL/min/1.73m2
+- Sodium: 131 mEq/L (Ref: 135–147)
+- Alanine Aminotransferase (ALT): 59 IU/L (Ref: 0–40)
+- H: 32
+- Glucose: 261 mg/dL (Ref: 70–100)
+- Bicarbonate: 21 mEq/L (Ref: 22–32)
+- Alkaline Phosphatase: 51 IU/L (Ref: 40–130)
+- Anion Gap: 13 mEq/L (Ref: 10–18)
+- Phosphate: 3.2 mg/dL (Ref: 2.7–4.5)
+- Potassium: 4.9 mEq/L (Ref: 3.3–5.1)
+- Uric Acid: 5.8 mg/dL (Ref: 3.4–7)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Chloride: 97 mEq/L (Ref: 96–108)
+- Lactate Dehydrogenase (LD): 262 IU/L (Ref: 94–250)
+- Calcium, Total: 7.7 mg/dL (Ref: 8.4–10.3)
+- Albumin: 3.1 g/dL (Ref: 3.5–5.2)
+- Asparate Aminotransferase (AST): 42 IU/L (Ref: 0–40)
+- Platelet Count: 209 K/uL (Ref: 150–400)
+- Hemoglobin: 8.9 g/dL (Ref: 13.7–17.5)
+- RDW-SD: 49.7 fL (Ref: 35.1–46.3)
+- MCH: 29 pg (Ref: 26–32)
+- MCHC: 31.8 g/dL (Ref: 32–37)
+- RDW: 15 % (Ref: 10.5–15.5)
+- White Blood Cells: 30.5 K/uL (Ref: 4–10)
+- Hematocrit: 28 % (Ref: 40–51)
+- MCV: 91 fL (Ref: 82–98)
+- Red Blood Cells: 3.07 m/uL (Ref: 4.6–6.1)
+- Poikilocytosis: NORMAL.
+- H: 4
+- PT: 12.5 sec (Ref: 9.4–12.5)
+- INR(PT): 1.2 (Ref: 0.9–1.1)
+- PTT: 35.9 sec (Ref: 25–36.5)
+- Creatine Kinase, MB Isoenzyme: 2 ng/mL (Ref: 0–10)
+- Creatine Kinase (CK): 78 IU/L (Ref: 47–322)
+- Troponin T: <0.01.  cTropnT > 0.10 ng/mL suggests Acute MI. (Ref: 0–0.01)
+- Neutrophils: 38 % (Ref: 34–71)
+- Absolute Monocyte Count: 0.55 K/uL (Ref: 0.2–0.8)
+- Lymphocytes: 60 % (Ref: 19–53)
+- Absolute Lymphocyte Count: 16.56 K/uL (Ref: 1.2–3.7)
+- Bands: 0 % (Ref: 0–5)
+- Absolute Neutrophil Count: 10.49 K/uL (Ref: 1.6–6.1)
+- MCHC: 31.7 g/dL (Ref: 32–37)
+- White Blood Cells: 27.6 K/uL (Ref: 4–10)
+- Hematocrit: 27.8 % (Ref: 40–51)
+- RDW: 15.3 % (Ref: 10.5–15.5)
+- Platelet Count: 249 K/uL (Ref: 150–400)
+- Hemoglobin: 8.8 g/dL (Ref: 13.7–17.5)
+- MCH: 28.7 pg (Ref: 26–32)
+- Sodium: 138 mEq/L (Ref: 135–147)
+- Magnesium: 2.4 mg/dL (Ref: 1.6–2.6)
+- Calcium, Total: 8.3 mg/dL (Ref: 8.4–10.3)
+- Phosphate: 2.5 mg/dL (Ref: 2.7–4.5)
+- Glucose: 222 mg/dL (Ref: 70–100)
+- Potassium: 4.4 mEq/L (Ref: 3.3–5.1)
+- Serum Creatinine: 1.3 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 62.1 mL/min/1.73m2
+- Anion Gap: 16 mEq/L (Ref: 10–18)
+- Bicarbonate: 25 mEq/L (Ref: 22–32)
+- Urea Nitrogen: 23 mg/dL (Ref: 6–20)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.3, .  estimated GFR (eGFR) is likely between 56 and 68 mL/min/1.73 m2, .  provided the serum creatinine value is stable. .  (Patients with more muscle mass and better nutritional status are more .  likely to be at the higher end of this range.) .  An eGFR < 60 suggests kidney disease in those below the age of 65 .  and there may be kidney disease in those over 65..
+- L: 14

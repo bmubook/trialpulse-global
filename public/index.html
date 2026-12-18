@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrialPulse Global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=15" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-wrap">
+      <div class="brand-mark">TP</div>
+      <div>
+        <h1 class="brand-title editorial-title" id="t-appTitle">TrialPulse Global</h1>
+        <p class="brand-subtitle" id="t-appSubtitle"></p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="btn btn-secondary" id="btn-new-case-top">+ New Case</button>
+      <span class="topbar-btn-group">
+        <button type="button" class="btn btn-accent-outline" id="btn-open-cases">
+          <span id="t-casesOpenBtn">Saved Cases</span>
+          <span class="count-chip" id="cases-count-badge">0</span>
+        </button>
+        <button type="button" class="info-tip-btn" data-tip-key="tipSavedCases" aria-label="Help">!</button>
+      </span>
+      <span class="topbar-btn-group">
+        <button type="button" class="btn btn-accent-outline" id="btn-open-drawer">
+          <span id="t-drawerOpenBtn">Archive &amp; Files</span>
+          <span class="count-chip" id="drawer-file-badge">0</span>
+        </button>
+        <button type="button" class="info-tip-btn" data-tip-key="tipArchiveDrawer" aria-label="Help">!</button>
+      </span>
+      <button type="button" class="btn btn-secondary" id="btn-start-tour">Guided Tour</button>
+      <button type="button" class="btn btn-secondary" id="btn-lang-toggle">العربية</button>
+      <span class="topbar-btn-group">
+        <button type="button" class="btn btn-secondary" id="btn-open-settings">
+          <span class="api-status-dot" id="api-status-dot" aria-hidden="true"></span>
+          <span id="t-settingsBtn">API Key</span>
+        </button>
+        <button type="button" class="info-tip-btn" data-tip-key="tipApiKey" aria-label="Help">!</button>
+      </span>
+    </div>
+  </header>
+
+  <div class="disclaimer-banner" id="t-disclaimerBanner"></div>
+
+  <main class="page-shell">
+    <!-- What TrialPulse Does: Clear 2-Pillar Overview -->
+    <section class="mission-strip" id="mission-strip" aria-label="What TrialPulse Does">
+      <div class="mission-kicker" id="t-missionKicker"></div>
+      <div class="mission-grid">
+        <div class="mission-card">
+          <strong class="mission-title" id="t-pillar1Title"></strong>
+          <p class="mission-desc" id="t-pillar1Desc"></p>
+        </div>
+        <div class="mission-card">
+          <strong class="mission-title" id="t-pillar2Title"></strong>
+          <p class="mission-desc" id="t-pillar2Desc"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Sequential Workflow Studio -->
+    <section class="command-bar workflow-studio" aria-label="Controls">
+      <!-- Step 1: Patient Records -->
+      <div class="workflow-step" id="step-patient-records">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <span class="step-num">1</span>
+            <h2 class="step-title" id="t-step1Title"></h2>
+            <button type="button" class="info-tip-btn" data-tip-key="tipStep1" aria-label="Help">!</button>
+          </div>
+        </div>
+
+        <div class="case-title-bar">
+          <div class="label-with-tip">
+            <label class="field-label" for="inp-case-title" id="t-caseTitleLabel" style="margin:0;white-space:nowrap"></label>
+            <button type="button" class="info-tip-btn" data-tip-key="tipCaseTitle" aria-label="Help">!</button>
+          </div>
+          <input class="input" id="inp-case-title" type="text" maxlength="120" />
+        </div>
+
+        <div class="source-cards-grid">
+          <div class="source-card primary" id="main-upload-card">
+            <div class="source-card-top">
+              <div class="title-with-tip">
+                <div class="source-card-title" id="t-userUploadCardTitle"></div>
+                <button type="button" class="info-tip-btn" data-tip-key="tipOwnFiles" aria-label="Help">!</button>
+              </div>
+              <span class="active-archive-badge" id="badge-upload-active" style="display:none"></span>
+            </div>
+            <div class="row-gap" style="flex-wrap:wrap">
+              <button type="button" class="btn btn-accent-outline" id="btn-browse-files-main"></button>
+              <button type="button" class="btn btn-secondary" id="btn-append-files-main" style="display:none"></button>
+              <button type="button" class="btn btn-secondary" id="btn-open-drawer-secondary"></button>
+            </div>
+            <p class="source-desc" id="t-userUploadCardDesc"></p>
+            <ul class="source-limits-list">
+              <li id="t-uploadLimitFiles"></li>
+              <li id="t-uploadLimitSize"></li>
+              <li id="t-uploadLimitImages"></li>
+              <li id="t-uploadLimitPrivacy"></li>
+            </ul>
+            <div id="main-upload-feedback" class="upload-feedback info" style="display:none;margin-top:2px"></div>
+          </div>
+
+          <div class="source-card demo" id="demo-source-card">
+            <div class="source-card-top">
+              <div class="title-with-tip">
+                <div class="source-card-title" id="t-demoCardTitle"></div>
+                <button type="button" class="info-tip-btn" data-tip-key="tipMimicCase" aria-label="Help">!</button>
+              </div>
+              <span class="active-archive-badge" id="badge-demo-active" style="display:none"></span>
+            </div>
+            <div class="stack-sm">
+              <button type="button" class="btn btn-secondary btn-full" id="btn-load-mimic-demo"></button>
+            </div>
+            <p class="source-desc" id="t-demoCardDesc"></p>
+            <div class="demo-privacy-notice" id="t-demoPrivacyNotice" role="note"></div>
+            <div id="demo-load-feedback" class="upload-feedback info" style="display:none;margin-top:6px"></div>
+          </div>
+        </div>
+
+        <div class="command-meta-row">
+          <div class="status-pill" id="archive-status"></div>
+        </div>
+        <div class="token-budget-wrap" id="token-budget-wrap" style="display:none">
+          <div class="token-budget-head">
+            <span class="token-budget-label" id="token-budget-label"></span>
+            <span class="token-budget-pct tabular" dir="ltr" id="token-budget-pct">0%</span>
+          </div>
+          <div class="token-budget-track">
+            <div class="token-budget-fill" id="token-budget-fill" style="width:0%"></div>
+          </div>
+          <div class="token-budget-sub" id="token-budget-sub"></div>
+        </div>
+        <div class="warning-pill" id="archive-warnings" style="display:none"></div>
+        <div class="task-guide-note" id="guide-step1">
+          <span class="guide-cap-pill" id="t-guideCap1"></span>
+          <span id="t-guideStep1"></span>
+        </div>
+      </div>
+
+      <!-- Step 2: Clinical Trial Search Scope -->
+      <div class="workflow-step" id="step-trial-scope">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <span class="step-num">2</span>
+            <h2 class="step-title" id="t-step2Title"></h2>
+            <button type="button" class="info-tip-btn" data-tip-key="tipStep2" aria-label="Help">!</button>
+          </div>
+        </div>
+        <p class="step-clarifier" id="t-step2Clarifier"></p>
+
+        <div class="scope-grid">
+          <div class="field-group">
+            <div class="label-with-tip">
+              <label class="field-label" for="sel-country" id="t-countryLabel" style="margin:0"></label>
+              <button type="button" class="info-tip-btn" data-tip-key="tipScopeSelect" aria-label="Help">!</button>
+            </div>
+            <select class="select" id="sel-country">
+              <option value="Global" id="opt-scope-global" selected>Full Medical &amp; Drug Audit + Worldwide Clinical Trials</option>
+              <option value="AuditOnly" id="opt-scope-audit-only">Medical Archive &amp; Drug Safety Audit Only (No Clinical Trials)</option>
+            </select>
+          </div>
+
+          <div class="field-group" id="condition-field-group">
+            <div class="label-with-tip">
+              <label class="field-label" for="inp-condition" id="t-conditionLabel" style="margin:0"></label>
+              <button type="button" class="info-tip-btn" data-tip-key="tipConditionFilter" aria-label="Help">!</button>
+            </div>
+            <input class="input" id="inp-condition" type="text" />
+          </div>
+        </div>
+        <div class="auto-conditions-pill" id="auto-conditions-pill" style="display:none"></div>
+        <div class="task-guide-note" id="guide-step2">
+          <span class="guide-cap-pill" id="t-guideCap2"></span>
+          <span id="t-guideStep2"></span>
+        </div>
+      </div>
+
+      <!-- Step 3: Launch Audit & Collapsible SubQ Engine Controls -->
+      <div class="workflow-step workflow-step-last" id="step-launch">
+        <div class="step-header">
+          <div class="step-title-wrap">
+            <span class="step-num">3</span>
+            <h2 class="step-title" id="t-step3Title"></h2>
+            <button type="button" class="info-tip-btn" data-tip-key="tipStep3" aria-label="Help">!</button>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-primary btn-launch-main" id="btn-run-agent"></button>
+        <div class="launch-context-note" id="launch-context-note"></div>
+
+        <details class="engine-drawer" id="engine-controls">
+          <summary class="engine-summary">
+            <div class="engine-chips-row">
+              <span class="engine-chip" id="chip-engine-scale"></span>
+              <span class="engine-chip" id="chip-engine-snap"></span>
+              <span class="engine-chip" id="chip-engine-reasoning"></span>
+              <span class="engine-chip" id="chip-engine-source"></span>
+            </div>
+            <span class="engine-toggle-label" id="t-engineToggleLabel"></span>
+          </summary>
+
+          <div class="engine-drawer-body">
+            <div class="engine-controls-grid">
+              <div class="field-group">
+                <div class="label-with-tip">
+                  <label class="field-label" for="sel-scale" id="t-scaleLabel" style="margin:0"></label>
+                  <button type="button" class="info-tip-btn" data-tip-key="tipScale" aria-label="Help">!</button>
+                </div>
+                <select class="select" id="sel-scale">
+                  <option value="standard" id="opt-scale-standard"></option>
+                  <option value="contextmax" id="opt-scale-max"></option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <div class="label-with-tip">
+                  <label class="field-label" for="sel-reasoning" id="t-reasoningLabel" style="margin:0"></label>
+                  <button type="button" class="info-tip-btn" data-tip-key="tipReasoning" aria-label="Help">!</button>
+                </div>
+                <select class="select" id="sel-reasoning">
+                  <option value="low" id="opt-reason-low"></option>
+                  <option value="high" id="opt-reason-high"></option>
+                  <option value="max" id="opt-reason-max"></option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <div class="label-with-tip">
+                  <label class="field-label" for="sel-data-mode" id="t-dataModeLabel" style="margin:0"></label>
+                  <button type="button" class="info-tip-btn" data-tip-key="tipDataMode" aria-label="Help">!</button>
+                </div>
+                <select class="select" id="sel-data-mode">
+                  <option value="live" id="opt-data-live"></option>
+                  <option value="snapshot" id="opt-data-snapshot"></option>
+                </select>
+              </div>
+            </div>
+            <p class="engine-cap-note" id="t-engineCapabilitiesNote"></p>
+          </div>
+        </details>
+        <div class="task-guide-note" id="guide-step3">
+          <span class="guide-cap-pill" id="t-guideCap3"></span>
+          <span id="t-guideStep3"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero Dossier: Editorial Summary + Slim 4-Dot Stepper | Clinical Audit Receipt -->
+    <section class="hero-dossier" id="hero-dossier">
+      <div class="card dossier-main">
+        <div>
+          <p class="dossier-kicker" id="t-workflowHeading"></p>
+          <div id="empty-state" class="summary-box" style="margin-bottom:0">
+            <strong class="editorial-title" style="font-size:1.22rem" id="t-emptyStateTitle"></strong>
+            <p id="t-emptyStateDesc" style="margin:6px 0 0;color:var(--ink-secondary)"></p>
+          </div>
+
+          <!-- Active Viewed Case Banner (separates saved/historical viewing from new staging) -->
+          <div id="viewed-case-banner" class="viewed-case-banner" style="display:none">
+            <div>
+              <span class="badge badge-ok" id="viewed-case-mode-badge"></span>
+              <strong id="viewed-case-title" style="margin-inline:8px"></strong>
+              <span id="viewed-case-meta" style="font-size:0.9rem;color:var(--ink-secondary)"></span>
+            </div>
+            <div class="row-gap" style="flex-wrap:wrap">
+              <button type="button" class="btn btn-secondary" id="btn-viewed-rename"></button>
+              <button type="button" class="btn btn-accent-outline" id="btn-viewed-new"></button>
+            </div>
+          </div>
+
+          <!-- Always-accessible Report Translation & Action Bar when report is loaded -->
+          <div id="report-action-bar" class="report-toolbar" style="display:none">
+            <div class="row-gap" style="flex-wrap:wrap">
+              <span id="t-translateBarReady"></span>
+              <span id="translate-status-msg" style="color:var(--accent-emerald-deep)"></span>
+            </div>
+            <div class="row-gap" style="flex-wrap:wrap">
+              <button type="button" class="btn btn-primary" id="btn-translate-report"></button>
+              <button type="button" class="btn btn-secondary" id="btn-clear-report"></button>
+            </div>
+          </div>
+
+          <div id="report-lang-notice" class="notice-bar" style="display:none">
+            <span id="report-lang-notice-text"></span>
+          </div>
+
+          <div id="exec-summary-box" class="summary-box" style="display:none;margin-bottom:0"></div>
+          <div id="live-stream-banner" class="status-pill" style="display:none;margin-top:12px"></div>
+        </div>
+
+        <div>
+          <div class="stepper-track" aria-label="Agent Workflow Stages">
+            <div class="stage-box" id="stage-box-snap_triage">
+              <div class="stage-dot-row">
+                <span class="stage-dot"></span>
+                <span class="stage-connector"></span>
+              </div>
+              <div class="stage-title" id="t-stage1Title"></div>
+              <div class="stage-state" id="stage-state-snap_triage"></div>
+            </div>
+
+            <div class="stage-box" id="stage-box-savant_deep">
+              <div class="stage-dot-row">
+                <span class="stage-dot"></span>
+                <span class="stage-connector"></span>
+              </div>
+              <div class="stage-title" id="t-stage2Title"></div>
+              <div class="stage-state" id="stage-state-savant_deep"></div>
+            </div>
+
+            <div class="stage-box" id="stage-box-verify_and_gate">
+              <div class="stage-dot-row">
+                <span class="stage-dot"></span>
+                <span class="stage-connector"></span>
+              </div>
+              <div class="stage-title" id="t-stage3Title"></div>
+              <div class="stage-state" id="stage-state-verify_and_gate"></div>
+            </div>
+
+            <div class="stage-box" id="stage-box-self_repair">
+              <div class="stage-dot-row">
+                <span class="stage-dot"></span>
+                <span class="stage-connector"></span>
+              </div>
+              <div class="stage-title" id="t-stage4Title"></div>
+              <div class="stage-state" id="stage-state-self_repair"></div>
+            </div>
+          </div>
+
+          <div class="repair-proof-box" id="self-repair-proof" style="display:none;margin-top:12px"></div>
+        </div>
+      </div>
+
+      <!-- Clinical Vitals Receipt (Medical Patient Metrics ONLY) -->
+      <aside class="receipt-card" aria-label="Clinical Vitals Summary">
+        <div>
+          <div class="receipt-header">
+            <div class="title-with-tip">
+              <h2 class="receipt-title editorial-title" id="t-receiptTitle">Clinical Vitals Summary</h2>
+              <button type="button" class="info-tip-btn" data-tip-key="tipClinicalVitals" aria-label="Help">!</button>
+            </div>
+            <span class="badge badge-ok" id="t-clinicalOnlyBadge">Medical Only</span>
+          </div>
+
+          <div class="receipt-list" style="margin-top:14px">
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-receiptEgfr">Latest eGFR</span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" dir="ltr" id="rcpt-egfr">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-receiptInr">Latest INR</span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" dir="ltr" id="rcpt-inr">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-receiptQtc">Latest QTc</span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" dir="ltr" id="rcpt-qtc">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-receiptSpan">Record Span</span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" dir="ltr" id="rcpt-span">-</span>
+            </div>
+            <div class="receipt-hipaa-note" id="rcpt-span-hipaa-note" style="display:none"></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-secondary btn-full receipt-tech-link" id="btn-jump-telemetry"></button>
+      </aside>
+    </section>
+
+    <!-- Main Detail Workspace -->
+    <section class="workspace-card" id="workspace-card">
+      <nav class="tabs-bar" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="timeline" id="tab-btn-timeline"></button>
+        <button type="button" class="tab-btn" data-tab="safety" id="tab-btn-safety"></button>
+        <button type="button" class="tab-btn" data-tab="trials" id="tab-btn-trials"></button>
+        <button type="button" class="tab-btn" data-tab="chat" id="tab-btn-chat"></button>
+        <button type="button" class="tab-btn" data-tab="export" id="tab-btn-export"></button>
+        <span class="tabs-divider" aria-hidden="true"></span>
+        <button type="button" class="tab-btn tab-btn-tech" data-tab="telemetry" id="tab-btn-telemetry"></button>
+      </nav>
+
+      <div class="tab-panel active" id="panel-timeline">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapTimeline"></span>
+          <span id="t-guideTabTimeline"></span>
+        </div>
+        <div class="hipaa-banner" id="timeline-hipaa-banner" style="display:none"></div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-chartHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabTimeline" aria-label="Help">!</button>
+        </div>
+        <div class="svg-chart-wrap" id="egfr-svg-wrap">
+          <div id="no-egfr-note" style="font-size:0.98rem;color:var(--ink-secondary);display:none"></div>
+        </div>
+        <h3 class="field-label" id="t-timelineHeading"></h3>
+        <div id="timeline-list"></div>
+        <h3 class="field-label" id="t-visualFindingsHeading" style="margin-top:20px"></h3>
+        <div id="visual-findings-list"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-safety">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapSafety"></span>
+          <span id="t-guideTabSafety"></span>
+        </div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-safetyHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabSafety" aria-label="Help">!</button>
+        </div>
+        <div id="safety-alerts-list"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-trials">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapTrials"></span>
+          <span id="t-guideTabTrials"></span>
+        </div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-trialsHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabTrials" aria-label="Help">!</button>
+        </div>
+        <div id="trials-list"></div>
+      </div>
+
+      <div class="tab-panel" id="panel-chat">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapChat"></span>
+          <span id="t-guideTabChat"></span>
+        </div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-chatHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabChat" aria-label="Help">!</button>
+        </div>
+        <div class="chat-mode-banner" id="chat-mode-banner" style="display:none"></div>
+        <p style="margin:0 0 12px;font-size:0.98rem;color:var(--ink-secondary)" id="t-chatSub"></p>
+        <div class="starters-wrap" id="chat-starters">
+          <button type="button" class="starter-chip" id="chip-starter-1"></button>
+          <button type="button" class="starter-chip" id="chip-starter-2"></button>
+          <button type="button" class="starter-chip" id="chip-starter-3"></button>
+          <button type="button" class="starter-chip" id="chip-starter-4"></button>
+        </div>
+        <div class="chat-log" id="chat-log"></div>
+        <div class="row-gap">
+          <input class="input" id="inp-chat" type="text" />
+          <button type="button" class="btn btn-primary" id="btn-chat-send"></button>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-export">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapExport"></span>
+          <span id="t-guideTabExport"></span>
+        </div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-exportHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabExport" aria-label="Help">!</button>
+        </div>
+        <div class="row-gap" style="margin-bottom:14px;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary" id="btn-export-md"></button>
+          <button type="button" class="btn btn-secondary" id="btn-export-json"></button>
+          <button type="button" class="btn btn-secondary" id="btn-copy-brief"></button>
+        </div>
+        <div class="mono-box" id="export-preview"></div>
+      </div>
+
+      <!-- Isolated AI Usage & SubQ Telemetry Tab (never mixed into medical report tabs) -->
+      <div class="tab-panel" id="panel-telemetry">
+        <div class="task-guide-note compact">
+          <span class="guide-cap-pill" id="t-guideCapTelemetry"></span>
+          <span id="t-guideTabTelemetry"></span>
+        </div>
+        <div class="heading-with-tip">
+          <h3 class="field-label" id="t-telemetryHeading" style="margin:0"></h3>
+          <button type="button" class="info-tip-btn" data-tip-key="tipTabTelemetry" aria-label="Help">!</button>
+        </div>
+
+        <div class="telemetry-card">
+          <div class="receipt-header">
+            <strong id="t-snapDecisionsHeader" style="color:var(--ink-primary)">SubQ Savant 1.4 &amp; Snap 1.3</strong>
+            <span class="badge badge-ok tabular" id="rcpt-snap-decisions">-</span>
+          </div>
+          <div class="receipt-list" style="margin-top:12px">
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-metricPromptTokens"></span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" id="val-prompt-tokens">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-metricCachedPct"></span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val ok" id="val-cached-pct">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-metricSnapMs"></span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" id="val-snap-ms">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-metricTotalCost"></span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val" id="val-total-cost">-</span>
+            </div>
+            <div class="receipt-row">
+              <span class="receipt-label" id="t-metricSavings"></span>
+              <span class="receipt-dots"></span>
+              <span class="receipt-val ok" id="val-savings">-</span>
+            </div>
+          </div>
+          <p class="source-desc" id="telemetry-empty-note" style="margin-top:12px"></p>
+        </div>
+
+        <div class="snap-panel" id="snap-decisions-section" style="display:none;margin-top:16px">
+          <div class="snap-panel-head">
+            <strong class="snap-panel-title" id="t-snapPanelTitle"></strong>
+            <span class="badge badge-ok tabular" id="snap-panel-meta"></span>
+          </div>
+          <div class="snap-decisions-grid" id="snap-decisions-grid"></div>
+          <div class="snap-parallel-bar" id="snap-parallel-bar"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-Over Archive Drawer -->
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="archive-drawer" id="archive-drawer" aria-hidden="true" aria-label="Archive & Files">
+    <div class="drawer-header">
+      <h2 class="section-heading editorial-title" style="margin:0" id="t-drawerTitle">Patient Archive &amp; Scans</h2>
+      <button type="button" class="btn btn-secondary" id="btn-close-drawer">Close</button>
+    </div>
+    <div class="drawer-body">
+      <div class="task-guide-note compact" style="margin-bottom:14px">
+        <span id="t-guideDrawerArchive"></span>
+      </div>
+      <div class="drawer-field">
+        <label class="field-label" for="inp-upload-files" id="t-uploadFilesLabel"></label>
+        <div class="upload-dropzone" id="upload-dropzone">
+          <p class="dropzone-hint" id="t-dropzoneHint"></p>
+          <button type="button" class="btn btn-primary btn-full" id="btn-drawer-browse-files" style="margin-bottom:4px"></button>
+          <input id="inp-upload-files" type="file" multiple accept=".pdf,.docx,.doc,.txt,.md,.csv,.json,.png,.jpg,.jpeg,.webp" style="display:none" />
+          <input id="inp-append-files" type="file" multiple accept=".pdf,.docx,.doc,.txt,.md,.csv,.json,.png,.jpg,.jpeg,.webp" style="display:none" />
+        </div>
+        <div id="drawer-upload-feedback" class="upload-feedback info" style="display:none"></div>
+        <div class="stack-sm" style="margin-top:10px">
+          <button type="button" class="btn btn-primary btn-full" id="btn-drawer-run-now"></button>
+          <button type="button" class="btn btn-secondary btn-full" id="btn-drawer-restore-demo"></button>
+        </div>
+      </div>
+
+      <div class="drawer-field">
+        <h3 class="field-label" id="t-drawerFilesHeading"></h3>
+        <div class="drawer-files-list" id="drawer-files-list"></div>
+      </div>
+
+      <div class="drawer-field">
+        <label class="field-label" for="inp-folder-path" id="t-scanFolderLabel"></label>
+        <div class="row-gap">
+          <input class="input" id="inp-folder-path" type="text" />
+          <button type="button" class="btn btn-secondary" id="btn-scan-folder"></button>
+        </div>
+      </div>
+
+      <div class="drawer-field">
+        <label class="field-label" for="inp-upload-protocol" id="t-uploadProtocolLabel"></label>
+        <input class="input" id="inp-upload-protocol" type="file" multiple accept=".md,.txt,.pdf,.docx" />
+        <button type="button" class="btn btn-secondary btn-full" id="btn-upload-protocol" style="margin-top:8px"></button>
+      </div>
+
+      <div class="drawer-field" style="border-top:1px solid var(--border-hairline);padding-top:14px">
+        <h3 class="field-label" id="t-scansPreviewHeading"></h3>
+        <div class="thumbs-grid" id="thumbs-grid"></div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Slide-Over Saved Cases Drawer -->
+  <div class="drawer-backdrop" id="cases-backdrop"></div>
+  <aside class="archive-drawer cases-drawer" id="cases-drawer" aria-hidden="true" aria-label="Saved Cases">
+    <div class="drawer-header">
+      <h2 class="section-heading editorial-title" style="margin:0" id="t-casesDrawerTitle">Saved Cases</h2>
+      <button type="button" class="btn btn-secondary" id="btn-close-cases">Close</button>
+    </div>
+    <div class="drawer-body">
+      <div class="task-guide-note compact" style="margin-bottom:12px">
+        <span id="t-guideDrawerCases"></span>
+      </div>
+      <div class="row-gap" style="margin-bottom:12px">
+        <button type="button" class="btn btn-primary btn-full" id="btn-cases-new"></button>
+      </div>
+      <div class="drawer-field">
+        <input class="input" id="inp-cases-search" type="search" />
+      </div>
+      <div id="cases-empty-note" class="source-desc" style="display:none;padding:12px;background:var(--bg-soft);border-radius:var(--radius-sm);border:1px solid var(--border-hairline)"></div>
+      <div class="cases-list" id="cases-list"></div>
+    </div>
+  </aside>
+
+  <!-- API Key Settings Modal -->
+  <div class="modal-backdrop" id="settings-modal">
+    <div class="modal-box">
+      <h2 class="section-heading editorial-title" id="t-settingsTitle"></h2>
+      <div class="drawer-field">
+        <label class="field-label" for="inp-api-key" id="t-settingsKeyLabel"></label>
+        <input class="input" id="inp-api-key" type="password" placeholder="sq_... / sk-pro..." />
+        <div id="settings-key-hint" style="font-size:0.94rem;color:var(--ink-secondary);margin-top:6px"></div>
+        <div id="settings-masked" style="font-size:0.94rem;color:var(--ink-muted);margin-top:6px"></div>
+      </div>
+      <div class="row-gap" style="justify-content:flex-end">
+        <button type="button" class="btn btn-secondary" id="btn-close-settings"></button>
+        <button type="button" class="btn btn-primary" id="btn-save-settings"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- First-Run Interactive Onboarding Tour -->
+  <div class="tour-backdrop" id="tour-backdrop" aria-hidden="true"></div>
+  <div class="tour-popover" id="tour-popover" role="dialog" aria-modal="true" aria-labelledby="tour-step-title" aria-hidden="true">
+    <div class="tour-head">
+      <span class="tour-step-counter tabular" id="tour-step-counter">1 / 6</span>
+      <span class="tour-subq-badge" id="tour-subq-badge"></span>
+      <button type="button" class="tour-close-btn" id="btn-tour-close" aria-label="Close">×</button>
+    </div>
+    <h3 class="tour-title editorial-title" id="tour-step-title"></h3>
+    <p class="tour-body" id="tour-step-body"></p>
+    <div class="tour-proof-line" id="tour-step-proof"></div>
+    <div class="tour-progress-dots" id="tour-progress-dots"></div>
+    <div class="tour-actions">
+      <button type="button" class="btn btn-secondary" id="btn-tour-skip"></button>
+      <div class="row-gap">
+        <button type="button" class="btn btn-secondary" id="btn-tour-prev"></button>
+        <button type="button" class="btn btn-primary" id="btn-tour-next"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shared Floating Feature Tooltip (! hover/click) -->
+  <div class="global-tooltip" id="global-tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <script type="module" src="app.js?v=17"></script>
+</body>
+</html>

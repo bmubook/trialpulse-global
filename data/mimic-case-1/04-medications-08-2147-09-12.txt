@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-09-12
+- [2147-09-12] Glucagon | Dose: 1 mg | Route: IM | Status: completed
+- [2147-09-12] Insulin | Dose: 56 UNIT | Route: SC | Status: completed
+- [2147-09-12] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2147-11-15] Lactated Ringers | Dose: 1000 mL | Route: IV | Status: completed
+- [2147-11-15] Acetaminophen | Dose: 500 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Clopidogrel | Dose: 75 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Atorvastatin | Dose: 80 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Aspirin | Dose: 81 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Dextrose 50% | Dose: 12.5 gm | Route: IV | Status: completed
+- [2147-11-15] Glucose Gel | Dose: 15 g | Route: PO | Status: completed
+- [2147-11-15] FLUoxetine | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-11-15] HYDROcodone-Acetaminophen (5mg-325mg) | Dose: 1 TAB | Route: PO | Status: completed
+- [2147-11-15] Gabapentin | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Glucagon | Dose: 1 mg | Route: IM | Status: completed
+- [2147-11-15] Docusate Sodium | Dose: 100 mg | Route: PO/NG | Status: completed
+- [2147-11-15] Pantoprazole | Dose: 40 mg | Route: PO | Status: completed

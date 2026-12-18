@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-06-04
+- [2147-06-04] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2147-06-04] Insulin | Dose: 56 UNIT | Route: SC | Status: completed
+- [2147-06-04] HYDROcodone-Acetaminophen (5mg-325mg) | Dose: 1 TAB | Route: PO | Status: completed
+- [2147-06-04] Sodium Chloride Nasal | Dose: 45mL Bottle | Route: NU | Status: completed
+- [2147-06-04] Pantoprazole | Dose: 40 mg | Route: PO | Status: completed
+- [2147-06-04] Gabapentin | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Glucose Gel | Dose: 15 g | Route: PO | Status: completed
+- [2147-06-04] Senna | Dose: 17.2 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Glucagon | Dose: 1 mg | Route: IM | Status: completed
+- [2147-06-04] Multivitamins | Dose: 2 TAB | Route: PO/NG | Status: completed
+- [2147-06-04] Dextrose 50% | Dose: 12.5 gm | Route: IV | Status: completed
+- [2147-06-04] Furosemide | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-06-04] TraZODone | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Levothyroxine Sodium | Dose: 50 mcg | Route: PO/NG | Status: completed
+- [2147-06-04] ZIPRASidone Hydrochloride | Dose: 40 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Aspirin | Dose: 81 mg | Route: PO/NG | Status: completed

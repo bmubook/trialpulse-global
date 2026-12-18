@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2146-10-09
+- [2146-10-09] Sodium Chloride 0.9% | Dose: 1000 mL | Route: IV | Status: completed
+- [2146-10-09] Sodium Chloride 0.9%  Flush | Dose: 3 mL | Route: IV | Status: completed
+- [2146-10-09] Gabapentin | Dose: 200 mg | Route: PO/NG | Status: completed
+- [2146-10-09] Fenofibrate | Dose: 145 mg | Route: PO | Status: completed
+- [2146-10-09] Divalproex (EXTended Release) | Dose: 500 mg | Route: PO | Status: completed
+- [2146-10-09] Divalproex (EXTended Release) | Dose: 750 mg | Route: PO | Status: completed
+- [2146-10-09] Levothyroxine Sodium | Dose: 50 mcg | Route: PO/NG | Status: completed
+- [2146-10-09] Fluoxetine | Dose: 10 mg | Route: PO/NG | Status: stopped
+- [2146-10-09] Insulin | Dose: 50 UNIT | Route: SC | Status: completed
+- [2146-10-09] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2146-10-09] Dextrose 50% | Dose: 12.5 gm | Route: IV | Status: completed
+- [2146-10-09] Glucose Gel | Dose: 15 g | Route: PO | Status: completed
+- [2146-10-09] Glucagon | Dose: 1 mg | Route: IM | Status: completed
+- [2146-10-09] Pantoprazole | Dose: 40 mg | Route: PO | Status: completed
+- [2146-10-09] Senna | Dose: 8.6 mg | Route: PO/NG | Status: completed
+- [2146-10-09] RISperidone | Dose: 0.5 mg | Route: PO | Status: completed

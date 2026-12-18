@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-04-27
+- [2147-04-27] Isosorbide Mononitrate (Extended Release) | Dose: 30 mg | Route: PO | Status: completed
+- [2147-04-27] LORazepam | Dose: 1 mg | Route: PO/NG | Status: stopped
+- [2147-04-27] Heparin | Dose: 1400 UNIT | Route: IV | Status: completed
+- [2147-04-27] Heparin | Dose: 4000 UNIT | Route: IV | Status: stopped
+- [2147-04-28] LORazepam | Dose: 0.5 mg | Route: PO/NG | Status: completed
+- [2147-04-28] Clopidogrel | Dose: 75 mg | Route: PO | Status: completed
+- [2147-04-28] Sodium Chloride 0.9% | Dose: 1000 mL | Route: IV | Status: stopped
+- [2147-04-28] Sodium Chloride Nasal | Dose: 45mL Bottle | Route: NU | Status: completed
+- [2147-04-28] FLUoxetine | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Influenza Vaccine Quadrivalent | Dose: 0.5 mL | Route: IM | Status: completed
+- [2147-06-04] Sodium Chloride 0.9%  Flush | Dose: 3 mL | Route: IV | Status: completed
+- [2147-06-04] Atorvastatin | Dose: 80 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Cyanocobalamin | Dose: 1000 mcg | Route: PO/NG | Status: completed
+- [2147-06-04] Brimonidine Tartrate 0.15% Ophth. | Dose: 1 DROP | Route: LEFT EYE | Status: completed
+- [2147-06-04] Divalproex (EXTended Release) | Dose: 500 mg | Route: PO | Status: completed
+- [2147-06-04] Divalproex (EXTended Release) | Dose: 250 mg | Route: PO | Status: completed

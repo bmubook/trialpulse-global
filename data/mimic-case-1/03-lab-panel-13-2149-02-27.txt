@@ -1,0 +1,43 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2149-02-27
+- Light Green Top Hold: ___
+- L: 47
+- Human Chorionic Gonadotropin: <5.  Values <5 are negative.  values 5-25 are Equivocal.  values >25 are Positive. (Ref: 0–100000)
+- Thyroid Stimulating Hormone: 9.5 uIU/mL (Ref: 0.27–4.2)
+- eAG: 214 mg/dL (Ref: 68–126)
+- % Hemoglobin A1c: 9.1 % (Ref: 4–6)
+- H: 7
+- Anion Gap: 15 mEq/L (Ref: 10–18)
+- Alanine Aminotransferase (ALT): 27 IU/L (Ref: 0–40)
+- Potassium: 4.5 mEq/L (Ref: 3.5–5.4)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.1, .  estimated GFR (eGFR) is likely between 68 and >75 mL/min/1.73 m2, .  provided the serum creatinine value is stable. .  (Patients with more muscle mass and better nutritional status are more .  likely to be at the higher end of this range.) .  An eGFR < 60 suggests kidney disease in those below the age of 65 .  and there may be kidney disease in those over 65..
+- Alkaline Phosphatase: 93 IU/L (Ref: 40–130)
+- Chloride: 96 mEq/L (Ref: 96–108)
+- Asparate Aminotransferase (AST): 31 IU/L (Ref: 0–40)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Bicarbonate: 24 mEq/L (Ref: 22–32)
+- Sodium: 135 mEq/L (Ref: 135–147)
+- Serum Creatinine: 1.1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 75.4 mL/min/1.73m2
+- Urea Nitrogen: 20 mg/dL (Ref: 6–20)
+- I: 1
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- MCV: 86 fL (Ref: 82–98)
+- Hemoglobin: 10.9 g/dL (Ref: 13.7–17.5)
+- RDW: 15.9 % (Ref: 10.5–15.5)
+- Platelet Count: 155 K/uL (Ref: 150–400)
+- Hematocrit: 32.8 % (Ref: 40–51)
+- MCHC: 33.2 g/dL (Ref: 32–37)
+- Absolute Monocyte Count: 0.66 K/uL (Ref: 0.2–0.8)
+- Neutrophils: 38.4 % (Ref: 34–71)
+- Basophils: 0.3 % (Ref: 0–1)
+- Absolute Neutrophil Count: 1.5 K/uL (Ref: 1.6–6.1)
+- Absolute Basophil Count: 0.01 K/uL (Ref: 0.01–0.08)
+- Eosinophils: 0 % (Ref: 1–7)
+- Lymphocytes: 44 % (Ref: 19–53)
+- Red Blood Cells: 3.8 m/uL (Ref: 4.6–6.1)
+- RDW-SD: 50.3 fL (Ref: 35.1–46.3)
+- Monocytes: 17 % (Ref: 5–13)
+- Immature Granulocytes: 0.3 % (Ref: 0–0.6)
+- MCH: 28.7 pg (Ref: 26–32)
+- Absolute Lymphocyte Count: 1.71 K/uL (Ref: 1.2–3.7)
+- White Blood Cells: 3.9 K/uL (Ref: 4–10)

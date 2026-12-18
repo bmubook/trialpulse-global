@@ -1,0 +1,43 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2151-01-15
+- Nitrite: NEG.
+- Fentanyl: ___
+- UTX5: -346
+- Amphetamine Screen, Urine: NEG.
+- Barbiturate Screen, Urine: NEG.
+- Benzodiazepine Screen, Urine: NEG.  Benzodiazepine immunoassay screen does not detect some drugs,.  including Lorazepam, Clonazepam, and Flunitrazepam.
+- UTX7: -496
+- UTX1: -317
+- UTX6: -74
+- Oxycodone: ___
+- UTX2: -557
+- UTX10: -24
+- Cholesterol Ratio (Total/HDL): 10.2 Ratio
+- L: 52
+- Length of Urine Collection: RANDOM.
+- Urine Color: Straw.
+- pH: 6 units (Ref: 5–8)
+- Leukocytes: NEG.
+- Protein: NEG. (Ref: 0–0)
+- Urobilinogen: NORMAL. (Ref: 0.2–1)
+- Urine Appearance: Clear.
+- Bilirubin: NEG.
+- Glucose: >1000*. (Ref: 0–0)
+- Specific Gravity: 1.011 (Ref: 1.001–1.035)
+- Blood: NEG.
+- Ketone: NEG. (Ref: 0–0)
+- % Hemoglobin A1c: 9.5 % (Ref: 4–6)
+- eAG: 226 mg/dL (Ref: 68–126)
+- Opiate Screen, Urine: NEG.  Opiate assay does not reliably detect synthetic opioids.  such as Methadone, Oxycodone, Fentanyl, Buprenorphine, Tramadol,.  Naloxone, Meperidine. See online Lab Manual for details.
+- UTX4: -554
+- Methadone, Urine: NEG.  Methadone assay detects Methadone (not other Opiates/Opioids).  Quetiapine (Seroquel) may cause a false positive result.
+- UTX3: 0
+- Cocaine, Urine: NEG.
+- Cholesterol, LDL, Measured: 38 mg/dL (Ref: 0–129)
+- RFXLDLM: ___
+- Cholesterol, Total: 183 mg/dL (Ref: 0–199)
+- I: 0
+- Cholesterol, HDL: 18 mg/dL (Ref: 41–999)
+- Triglycerides: 782 mg/dL (Ref: 0–149)
+- H: 3
+- Prostate Specific Antigen: 0.21 ng/mL (Ref: 0–4)
+- 25-OH Vitamin D: 25 ng/mL (Ref: 30–60)

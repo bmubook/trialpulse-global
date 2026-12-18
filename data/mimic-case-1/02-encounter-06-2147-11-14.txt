@@ -1,0 +1,33 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/6ce61c69-b795-576f-9674-65bd09c0c46a
+Period: 2147-11-14T22:12:00-05:00 to 2147-11-16T15:00:00-05:00 | Class: emergency
+
+DOCUMENTED DIAGNOSES:
+- [Z794] Long term (current) use of insulin
+- [E785] Hyperlipidemia, unspecified
+- [Z9884] Bariatric surgery status
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+- [I5032] Chronic diastolic (congestive) heart failure
+- [Z6834] Body mass index (BMI) 34.0-34.9, adult
+- [Y92009] Unspecified place in unspecified non-institutional (private) residence as the place of occurrence of the external cause
+- [F419] Anxiety disorder, unspecified
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [G8929] Other chronic pain
+- [F329] Major depressive disorder, single episode, unspecified
+- [E6601] Morbid (severe) obesity due to excess calories
+- [E1136] Type 2 diabetes mellitus with diabetic cataract
+- [Z955] Presence of coronary angioplasty implant and graft
+- [Z7902] Long term (current) use of antithrombotics/antiplatelets
+- [I110] Hypertensive heart disease with heart failure
+- [T451X5A] Adverse effect of antineoplastic and immunosuppressive drugs, initial encounter
+- [T501X5A] Adverse effect of loop [high-ceiling] diuretics, initial encounter
+- [E039] Hypothyroidism, unspecified
+- [F449] Dissociative and conversion disorder, unspecified
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [I480] Paroxysmal atrial fibrillation
+- [C6212] Malignant neoplasm of descended left testis
+- [E861] Hypovolemia
+- [E1121] Type 2 diabetes mellitus with diabetic nephropathy
+- [N179] Acute kidney failure, unspecified
+
+DOCUMENTED PROCEDURES:
+- None

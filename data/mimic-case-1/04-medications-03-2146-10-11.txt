@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2146-10-11
+- [2146-10-11] TraZODone | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Cyanocobalamin | Dose: 1000 mcg | Route: PO/NG | Status: completed
+- [2147-04-26] Pantoprazole | Dose: 40 mg | Route: PO | Status: completed
+- [2147-04-26] Glucose Gel | Dose: 15 g | Route: PO | Status: completed
+- [2147-04-26] Sodium Chloride 0.9%  Flush | Dose: 3 mL | Route: IV | Status: completed
+- [2147-04-26] Senna | Dose: 17.2 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Aluminum-Magnesium Hydrox.-Simethicone | Dose: 30 mL | Route: PO/NG | Status: completed
+- [2147-04-26] Glucagon | Dose: 1 mg | Route: IM | Status: completed
+- [2147-04-26] Dextrose 50% | Dose: 12.5 gm | Route: IV | Status: completed
+- [2147-04-26] Atorvastatin | Dose: 80 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Gabapentin | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Furosemide | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Aspirin | Dose: 81 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Magnesium Oxide | Dose: 400 mg | Route: PO/NG | Status: completed
+- [2147-04-26] Lidocaine 5% Patch | Dose: 3 PTCH | Route: TD | Status: completed
+- [2147-04-26] Metoprolol Tartrate | Dose: 12.5 mg | Route: PO/NG | Status: completed

@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2146-10-09
+- [2146-10-09] Docusate Sodium | Dose: 100 mg | Route: PO/NG | Status: completed
+- [2146-10-09] ZIPRASidone Hydrochloride | Dose: 40 mg | Route: PO/NG | Status: completed
+- [2146-10-09] Simvastatin | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2146-10-09] Hydrocodone-Acetaminophen (5mg-325mg) | Dose: 1 TAB | Route: PO | Status: stopped
+- [2146-10-09] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 60 mEq | Route: PO | Status: completed
+- [2146-10-09] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 80 mEq | Route: PO | Status: completed
+- [2146-10-09] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 40 mEq | Route: PO | Status: completed
+- [2146-10-09] Hydrocodone-Acetaminophen (5mg-325mg) | Dose: 5mg / 325mg Tablet | Route: PO | Status: completed
+- [2146-10-09] Fluoxetine | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2146-10-09] Morphine Sulfate | Dose: 2 mg | Route: IV | Status: completed
+- [2146-10-09] Heparin | Dose: 5000 UNIT | Route: SC | Status: completed
+- [2146-10-09] Aspirin | Dose: 81 mg | Route: PO/NG | Status: completed
+- [2146-10-10] Ibuprofen | Dose: 400 mg | Route: PO | Status: completed
+- [2146-10-10] Insulin | Dose: UNIT | Route: SC | Status: completed
+- [2146-10-10] Insulin | Dose: 50 UNIT | Route: SC | Status: completed
+- [2146-10-11] Sodium Chloride 0.9% | Dose: 1000 mL | Route: IV | Status: stopped

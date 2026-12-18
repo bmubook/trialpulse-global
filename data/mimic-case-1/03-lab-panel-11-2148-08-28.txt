@@ -1,0 +1,83 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-08-28
+- MCV: 85 fL (Ref: 82–98)
+- Platelet Count: 326 K/uL (Ref: 150–400)
+- Hemoglobin: 7.5 g/dL (Ref: 13.7–17.5)
+- Red Blood Cells: 2.84 m/uL (Ref: 4.6–6.1)
+- White Blood Cells: 22.7 K/uL (Ref: 4–10)
+- Hematocrit: 24.1 % (Ref: 40–51)
+- MCHC: 31.1 g/dL (Ref: 32–37)
+- RDW-SD: 46.7 fL (Ref: 35.1–46.3)
+- MCH: 26.4 pg (Ref: 26–32)
+- RDW: 15.2 % (Ref: 10.5–15.5)
+- Fibrinogen, Functional: 696 mg/dL (Ref: 180–400)
+- PT: 11.8 sec (Ref: 9.4–12.5)
+- PTT: 41.6 sec (Ref: 25–36.5)
+- INR(PT): 1.1 (Ref: 0.9–1.1)
+- Neutrophils: 30 % (Ref: 34–71)
+- Atypical Lymphocytes: 0 % (Ref: 0–0)
+- Absolute Neutrophil Count: 6.81 K/uL (Ref: 1.6–6.1)
+- Bands: 0 % (Ref: 0–5)
+- Poikilocytosis: NORMAL.
+- Hypochromia: 1+*.
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Other Cells: 2 % (Ref: 0–0)
+- Basophils: 0 % (Ref: 0–1)
+- Myelocytes: 0 % (Ref: 0–0)
+- Polychromasia: NORMAL.
+- Lymphocytes: 56 % (Ref: 19–53)
+- Eosinophils: 0 % (Ref: 1–7)
+- Platelet Smear: NORMAL.
+- Microcytes: NORMAL.
+- Absolute Monocyte Count: 2.72 K/uL (Ref: 0.2–0.8)
+- Absolute Lymphocyte Count: 12.71 K/uL (Ref: 1.2–3.7)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Metamyelocytes: 0 % (Ref: 0–0)
+- Anisocytosis: NORMAL.
+- Macrocytes: NORMAL.
+- Monocytes: 12 % (Ref: 5–13)
+- Anion Gap: 14 mEq/L (Ref: 10–18)
+- L: 15
+- Sodium: 128 mEq/L (Ref: 135–147)
+- Glucose: 131 mg/dL (Ref: 70–100)
+- H: 1
+- Magnesium: 2.1 mg/dL (Ref: 1.6–2.6)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Albumin: 2.8 g/dL (Ref: 3.5–5.2)
+- Phosphate: 2.7 mg/dL (Ref: 2.7–4.5)
+- Lactate Dehydrogenase (LD): 253 IU/L (Ref: 94–250)
+- Asparate Aminotransferase (AST): 14 IU/L (Ref: 0–40)
+- Alanine Aminotransferase (ALT): 8 IU/L (Ref: 0–40)
+- I: 0
+- Chloride: 91 mEq/L (Ref: 96–108)
+- Potassium: 4.8 mEq/L (Ref: 3.3–5.1)
+- Calcium, Total: 7.8 mg/dL (Ref: 8.4–10.3)
+- Bicarbonate: 23 mEq/L (Ref: 22–32)
+- Alkaline Phosphatase: 77 IU/L (Ref: 40–130)
+- Serum Creatinine: 1.1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 75.9 mL/min/1.73m2
+- Urea Nitrogen: 13 mg/dL (Ref: 6–20)
+- Potassium: 4.6 mEq/L (Ref: 3.3–5.1)
+- Magnesium: 2.2 mg/dL (Ref: 1.6–2.6)
+- Bicarbonate: 25 mEq/L (Ref: 22–32)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 85.1 mL/min/1.73m2
+- Urea Nitrogen: 14 mg/dL (Ref: 6–20)
+- H: 5
+- Phosphate: 3 mg/dL (Ref: 2.7–4.5)
+- Anion Gap: 13 mEq/L (Ref: 10–18)
+- Glucose: 125 mg/dL (Ref: 70–100)
+- L: 11
+- Chloride: 90 mEq/L (Ref: 96–108)
+- L: 14
+- Bicarbonate: 22 mEq/L (Ref: 22–32)
+- Anion Gap: 18 mEq/L (Ref: 10–18)
+- Glucose: 193 mg/dL (Ref: 70–100)
+- Calcium, Total: 7.7 mg/dL (Ref: 8.4–10.3)
+- Sodium: 130 mEq/L (Ref: 135–147)
+- H: 4
+- L: 9
+- Magnesium: 2 mg/dL (Ref: 1.6–2.6)
+- Bicarbonate: 26 mEq/L (Ref: 22–32)
+- Phosphate: 3.1 mg/dL (Ref: 2.7–4.5)
+- Glucose: 83 mg/dL (Ref: 70–100)
+- Calcium, Total: 8.1 mg/dL (Ref: 8.4–10.3)

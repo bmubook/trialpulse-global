@@ -1,0 +1,11 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-05-20
+- RDW-SD: 44.5 fL (Ref: 35.1–46.3)
+- MCV: 87 fL (Ref: 82–98)
+- Hematocrit: 27 % (Ref: 40–51)
+- MCH: 28.9 pg (Ref: 26–32)
+- Platelet Count: 143 K/uL (Ref: 150–400)
+- Red Blood Cells: 3.11 m/uL (Ref: 4.6–6.1)
+- RDW: 14.5 % (Ref: 10.5–15.5)
+- White Blood Cells: 14.3 K/uL (Ref: 4–10)
+- Hemoglobin: 9 g/dL (Ref: 13.7–17.5)
+- MCHC: 33.3 g/dL (Ref: 32–37)

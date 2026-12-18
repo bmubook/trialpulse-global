@@ -1,0 +1,31 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/85949830-1cbc-596c-8af3-ad5e449cb958
+Period: 2148-06-30T01:09:00-04:00 to 2148-07-13T19:35:00-04:00 | Class: ambulatory
+
+DOCUMENTED DIAGNOSES:
+- [I4892] Unspecified atrial flutter
+- [N179] Acute kidney failure, unspecified
+- [E1142] Type 2 diabetes mellitus with diabetic polyneuropathy
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+- [I314] Cardiac tamponade
+- [E785] Hyperlipidemia, unspecified
+- [E871] Hypo-osmolality and hyponatremia
+- [E11649] Type 2 diabetes mellitus with hypoglycemia without coma
+- [R740] Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [LDH]
+- [R570] Cardiogenic shock
+- [F259] Schizoaffective disorder, unspecified
+- [I313] Pericardial effusion (noninflammatory)
+- [M940] Chondrocostal junction syndrome [Tietze]
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [I480] Paroxysmal atrial fibrillation
+- [Z950] Presence of cardiac pacemaker
+- [G4733] Obstructive sleep apnea (adult) (pediatric)
+- [J189] Pneumonia, unspecified organism
+- [I5033] Acute on chronic diastolic (congestive) heart failure
+- [Z8547] Personal history of malignant neoplasm of testis
+- [Z9884] Bariatric surgery status
+- [E039] Hypothyroidism, unspecified
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [Z955] Presence of coronary angioplasty implant and graft
+
+DOCUMENTED PROCEDURES:
+- (2148-07-07) [0W9D30Z] Drainage of Pericardial Cavity with Drainage Device, Percutaneous Approach

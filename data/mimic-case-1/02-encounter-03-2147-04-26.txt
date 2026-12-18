@@ -1,0 +1,20 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/dd177234-8553-535b-9607-16a6c5a7c8dd
+Period: 2147-04-26T16:44:00-04:00 to 2147-04-29T15:30:00-04:00 | Class: ambulatory
+
+DOCUMENTED DIAGNOSES:
+- [E119] Type 2 diabetes mellitus without complications
+- [I214] Non-ST elevation (NSTEMI) myocardial infarction
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [G4733] Obstructive sleep apnea (adult) (pediatric)
+- [M719] Bursopathy, unspecified
+- [E785] Hyperlipidemia, unspecified
+- [F329] Major depressive disorder, single episode, unspecified
+- [G3184] Mild cognitive impairment, so stated
+- [I10] Essential (primary) hypertension
+- [Z7902] Long term (current) use of antithrombotics/antiplatelets
+
+DOCUMENTED PROCEDURES:
+- (2147-04-26) [B211YZZ] Fluoroscopy of Multiple Coronary Arteries using Other Contrast
+- (2147-04-28) [027134Z] Dilation of Coronary Artery, Two Arteries with Drug-eluting Intraluminal Device, Percutaneous Approach
+- (2147-04-28) [B211YZZ] Fluoroscopy of Multiple Coronary Arteries using Other Contrast

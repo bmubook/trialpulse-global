@@ -1,0 +1,81 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2150-04-30
+- Anisocytosis: 1+*.
+- Light Green Top Hold: ___
+- Blue Top Hold: HOLD.  DISCARD GREATER THAN 24 HRS OLD.
+- Platelet Count: 146 K/uL (Ref: 150–400)
+- Hemoglobin: 9.1 g/dL (Ref: 13.7–17.5)
+- MCHC: 29.4 g/dL (Ref: 32–37)
+- RDW-SD: 52.3 fL (Ref: 35.1–46.3)
+- RDW: 16.8 % (Ref: 10.5–15.5)
+- Red Blood Cells: 3.6 m/uL (Ref: 4.6–6.1)
+- MCV: 86 fL (Ref: 82–98)
+- White Blood Cells: 14.4 K/uL (Ref: 4–10)
+- MCH: 25.3 pg (Ref: 26–32)
+- Hematocrit: 31 % (Ref: 40–51)
+- Bicarbonate: 18 mEq/L (Ref: 22–32)
+- H: 7
+- Potassium: 4.4 mEq/L (Ref: 3.5–5.4)
+- Calcium, Total: 8.7 mg/dL (Ref: 8.4–10.3)
+- Alkaline Phosphatase: 100 IU/L (Ref: 40–130)
+- Asparate Aminotransferase (AST): 57 IU/L (Ref: 0–40)
+- Urea Nitrogen: 23 mg/dL (Ref: 6–20)
+- Alanine Aminotransferase (ALT): 67 IU/L (Ref: 0–40)
+- Magnesium: 2 mg/dL (Ref: 1.6–2.6)
+- Glucose: 132 mg/dL (Ref: 70–100)
+- Anion Gap: 15 mEq/L (Ref: 10–18)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.7,.  estimated GFR (eGFR) is likely between 41 and 50 mL/min/1.73m2, .  provided the serum creatinine value is stable..  (Patients with more muscle mass and better nutritional status are more .  likely to be at the higher end of this range.).  An eGFR < 60 suggests kidney disease in those below the age of 65 .  and there may be kidney disease in those over 65..
+- Serum Creatinine: 1.7 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 44.5 mL/min/1.73m2
+- Phosphate: 3.8 mg/dL (Ref: 2.7–4.5)
+- Albumin: 3.6 g/dL (Ref: 3.5–5.2)
+- Sodium: 137 mEq/L (Ref: 135–147)
+- I: 0
+- Chloride: 104 mEq/L (Ref: 96–108)
+- L: 18
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- NTproBNP: 311 pg/mL (Ref: 0–177)
+- Monocytes: 7 % (Ref: 5–13)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Teardrop Cells: 1+*.
+- Microcytes: 1+*.
+- Poikilocytosis: 1+*.
+- Atypical Lymphocytes: 1 % (Ref: 0–0)
+- Elliptocytes: 1+*.
+- Neutrophils: 47 % (Ref: 34–71)
+- Absolute Lymphocyte Count: 6.62 K/uL (Ref: 1.2–3.7)
+- Platelet Smear: LOW*.
+- Absolute Monocyte Count: 1.01 K/uL (Ref: 0.2–0.8)
+- RBC Morphology: ___
+- Lymphocytes: 45 % (Ref: 19–53)
+- Eosinophils: 0 % (Ref: 1–7)
+- Basophils: 0 % (Ref: 0–1)
+- Absolute Neutrophil Count: 6.77 K/uL (Ref: 1.6–6.1)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Lactate: 2.8 mmol/L (Ref: 0.5–2)
+- Lactate: 1.1 mmol/L (Ref: 0.5–2)
+- Creatinine, Urine: 396 mg/dL
+- Urea Nitrogen, Urine: 248 mg/dL
+- Urine Color: YELLOW
+- Length of Urine Collection: RANDOM.
+- Osmolality, Urine: 377 mOsm/kg
+- Sodium, Urine: 35 mEq/L
+- WBC: >182*. (Ref: 0–5)
+- Transitional Epithelial Cells: 2 #/hpf
+- pH: 6 units (Ref: 5–8)
+- Urine Mucous: RARE*.
+- Epithelial Cells: 2 #/hpf
+- Protein: 300 mg/dL (Ref: 0–0)
+- RBC: >182*. (Ref: 0–2)
+- Bacteria: MOD*.
+- Urine Appearance: Cloudy*.
+- Glucose: NEG. (Ref: 0–0)
+- Specific Gravity: 1.028 (Ref: 1.001–1.035)
+- Leukocytes: LG*.
+- Bilirubin: SM*.
+- WBC Clumps: FEW*.
+- Ketone: TR*. (Ref: 0–0)
+- Blood: MOD*.
+- Hyaline Casts: 42 #/lpf (Ref: 0–0)
+- Nitrite: NEG.
+- Urobilinogen: 2 mg/dL (Ref: 0.2–1)
+- Yeast: NONE

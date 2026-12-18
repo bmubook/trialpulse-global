@@ -1,0 +1,56 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2147-06-04
+- L: 6
+- H: 8
+- Anion Gap: 19 mEq/L (Ref: 8–20)
+- Calcium, Total: 8.7 mg/dL (Ref: 8.4–10.3)
+- I: 0
+- Bicarbonate: 21 mEq/L (Ref: 22–32)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 85.6 mL/min/1.73m2
+- Phosphate: 4.8 mg/dL (Ref: 2.7–4.5)
+- Magnesium: 1.6 mg/dL (Ref: 1.6–2.6)
+- Potassium: 4.8 mEq/L (Ref: 3.3–5.1)
+- Sodium: 125 mEq/L (Ref: 133–145)
+- Chloride: 90 mEq/L (Ref: 96–108)
+- Glucose: 164 mg/dL (Ref: 70–100)
+- Urea Nitrogen: 11 mg/dL (Ref: 6–20)
+- Creatine Kinase (CK): 110 IU/L (Ref: 47–322)
+- Hematocrit: 28.7 % (Ref: 40–51)
+- Red Blood Cells: 3.4 m/uL (Ref: 4.6–6.1)
+- Platelet Count: 205 K/uL (Ref: 150–400)
+- MCV: 84 fL (Ref: 82–98)
+- White Blood Cells: 11.3 K/uL (Ref: 4–10)
+- Hemoglobin: 9.3 g/dL (Ref: 13.7–17.5)
+- MCHC: 32.4 g/dL (Ref: 32–37)
+- RDW-SD: 44.3 fL (Ref: 35.1–46.3)
+- MCH: 27.4 pg (Ref: 26–32)
+- RDW: 14.4 % (Ref: 10.5–15.5)
+- Creatine Kinase (CK): 113 IU/L (Ref: 47–322)
+- H: 18
+- L: 15
+- Troponin T: <0.01.  cTropnT > 0.10 ng/mL suggests Acute MI. (Ref: 0–0.01)
+- Creatine Kinase, MB Isoenzyme: 3 ng/mL (Ref: 0–10)
+- H: 7
+- Urine Color: Yellow.
+- Yeast: NONE
+- Osmolality, Urine: 257 mOsm/kg
+- Epithelial Cells: 0 #/hpf
+- Urine Appearance: Clear.
+- Bacteria: NONE.
+- Protein: TR.
+- Length of Urine Collection: RANDOM.
+- Creatinine, Urine: 87 mg/dL
+- Sodium, Urine: 31 mEq/L
+- Specific Gravity: 1.011 (Ref: 1.001–1.035)
+- Leukocytes: NEG.
+- Hyaline Casts: 3 #/lpf (Ref: 0–0)
+- Glucose: NEG.
+- Ketone: NEG.
+- Urobilinogen: NEG. (Ref: 0.2–1)
+- WBC: 1 #/hpf (Ref: 0–5)
+- Blood: NEG.
+- Nitrite: NEG.
+- Bilirubin: NEG.
+- pH: 6 units (Ref: 5–8)
+- Transitional Epithelial Cells: <1.
+- RBC: 0 #/hpf (Ref: 0–2)

@@ -1,0 +1,54 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2150-10-08
+- H: 4
+- I: 1
+- Anisocytosis: 1+*.
+- Hematocrit: 30.3 % (Ref: 40–51)
+- MCHC: 31.7 g/dL (Ref: 32–37)
+- MCV: 79 fL (Ref: 82–98)
+- Platelet Count: 156 K/uL (Ref: 150–400)
+- Red Blood Cells: 3.82 m/uL (Ref: 4.6–6.1)
+- RDW: 16.5 % (Ref: 10.5–15.5)
+- RDW-SD: 46.6 fL (Ref: 35.1–46.3)
+- White Blood Cells: 14.7 K/uL (Ref: 4–10)
+- Hemoglobin: 9.6 g/dL (Ref: 13.7–17.5)
+- MCH: 25.1 pg (Ref: 26–32)
+- H: 2
+- I: 0
+- L: 69
+- Vitamin B12: 677 pg/mL (Ref: 240–900)
+- Folate: 18 ng/mL (Ref: 2–20)
+- Ferritin: 31 ng/mL (Ref: 30–400)
+- Absolute Eosinophil Count: 0.15 K/uL (Ref: 0.04–0.54)
+- Microcytes: 1+*.
+- Lymphocytes: 66 % (Ref: 19–53)
+- Absolute Basophil Count: 0.15 K/uL (Ref: 0.01–0.08)
+- Ovalocytes: 1+*.
+- RBC Morphology: ___
+- Absolute Lymphocyte Count: 9.7 K/uL (Ref: 1.2–3.7)
+- Basophils: 1 % (Ref: 0–1)
+- Absolute Neutrophil Count: 3.97 K/uL (Ref: 1.6–6.1)
+- Neutrophils: 27 % (Ref: 34–71)
+- Polychromasia: 1+*.
+- Eosinophils: 1 % (Ref: 1–7)
+- Monocytes: 5 % (Ref: 5–13)
+- Platelet Smear: NORMAL.
+- Poikilocytosis: 1+*.
+- Absolute Monocyte Count: 0.74 K/uL (Ref: 0.2–0.8)
+- L: 25
+- Globulin: 2.9 g/dL (Ref: 2–4)
+- Lactate Dehydrogenase (LD): 201 IU/L (Ref: 94–250)
+- Phosphate: 3.5 mg/dL (Ref: 2.7–4.5)
+- Bilirubin, Total: 0.4 mg/dL (Ref: 0–1.5)
+- Asparate Aminotransferase (AST): 35 IU/L (Ref: 0–40)
+- Calcium, Total: 9.3 mg/dL (Ref: 8.4–10.3)
+- Serum Creatinine: 1.1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 75 mL/min/1.73m2
+- Protein, Total: 6.9 g/dL (Ref: 6.4–8.3)
+- Alkaline Phosphatase: 93 IU/L (Ref: 40–130)
+- Alanine Aminotransferase (ALT): 26 IU/L (Ref: 0–40)
+- Magnesium: 1.9 mg/dL (Ref: 1.6–2.6)
+- Glucose: 279 mg/dL (Ref: 70–100)
+- Albumin: 4 g/dL (Ref: 3.5–5.2)
+- Sodium: 130 mEq/L (Ref: 135–147)
+- Urea Nitrogen: 15 mg/dL (Ref: 6–20)
+- Potassium: 4 mEq/L (Ref: 3.5–5.4)

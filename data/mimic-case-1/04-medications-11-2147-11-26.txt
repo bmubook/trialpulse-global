@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-11-26
+- [2147-11-26] Docusate Sodium | Dose: 100 mg | Route: PO/NG | Status: completed
+- [2147-11-26] TraZODone | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-11-26] FLUoxetine | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Metoprolol Tartrate | Dose: 12.5 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Senna | Dose: 8.6 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Losartan Potassium | Dose: 50 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Levothyroxine Sodium | Dose: 25 mcg | Route: PO/NG | Status: completed
+- [2147-11-26] Clopidogrel | Dose: 75 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Magnesium Oxide | Dose: 400 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Gabapentin | Dose: 300 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Pantoprazole | Dose: 40 mg | Route: PO | Status: completed
+- [2147-11-26] Sucralfate | Dose: 1 gm | Route: PO/NG | Status: completed
+- [2147-11-26] Divalproex (EXTended Release) | Dose: 250 mg | Route: PO | Status: stopped
+- [2147-11-26] Ondansetron | Dose: 8 mg | Route: IV | Status: completed
+- [2147-11-26] Furosemide | Dose: 20 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Glucagon | Dose: 1 mg | Route: IM | Status: completed

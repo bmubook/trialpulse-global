@@ -1,0 +1,9 @@
+CASE DESIGNATION: MIMIC-IV Real Hospital Case 1 (Built-In Archive)
+SOURCE DATABASE: MIT PhysioNet MIMIC-IV Clinical Database Demo on FHIR R4 v2.1.0
+SOURCE URL: https://physionet.org/content/mimic-iv-fhir-demo/2.1.0/
+REAL DE-IDENTIFIED SUBJECT: Patient_10014354 (FHIR Patient/cb70e6ae-90b1-562b-8ab0-467c65d18d5e)
+DATA NOTE: Dates follow PhysioNet MIMIC-IV anchor year shifting while preserving authentic clinical intervals, lab values, ICD diagnoses, procedures, and medication administrations.
+ATTACHED REAL MEDICAL IMAGING (CC0 / PUBLIC DOMAIN):
+- Chest X-rays PA & Lateral: Wikimedia Commons CC0 1.0 Public Domain Dedication
+- 12-Lead ECG Tracing: Wikimedia Commons Public Domain
+- Biomarker PNG Charts: Rendered directly from this patient's real MIMIC-IV serial laboratory measurements.

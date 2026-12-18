@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-11-15
+- [2147-11-15] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 40 mEq | Route: PO | Status: completed
+- [2147-11-15] Prochlorperazine | Dose: 10 mg | Route: PO | Status: completed
+- [2147-11-15] Potassium Chloride Replacement (Critical Care and Oncology) | Dose: 80 mEq | Route: PO | Status: completed
+- [2147-11-15] Bisacodyl | Dose: 10 mg | Route: PO | Status: completed
+- [2147-11-16] Bisacodyl | Dose: 10 mg | Route: PR | Status: completed
+- [2147-11-16] LORazepam | Dose: 0.5 mg | Route: PO/NG | Status: completed
+- [2147-11-16] Sodium Chloride 0.9%  Flush | Dose: 10 mL | Route: IV | Status: completed
+- [2147-11-16] Heparin Flush (100 units/ml) | Dose: 5 mL | Route: IV | Status: completed
+- [2147-11-16] Heparin Flush (10 units/ml) | Dose: 5 mL | Route: IV | Status: completed
+- [2147-11-26] Heparin | Dose: 5000 UNIT | Route: SC | Status: completed
+- [2147-11-26] Sodium Chloride 0.9%  Flush | Dose: 10 mL | Route: IV | Status: completed
+- [2147-11-26] Heparin Flush (100 units/ml) | Dose: 5 mL | Route: IV | Status: completed
+- [2147-11-26] Heparin Flush (10 units/ml) | Dose: 5 mL | Route: IV | Status: completed
+- [2147-11-26] Atorvastatin | Dose: 80 mg | Route: PO/NG | Status: completed
+- [2147-11-26] Prochlorperazine | Dose: 10 mg | Route: PO | Status: completed
+- [2147-11-26] Aspirin | Dose: 243 mg | Route: PO/NG | Status: completed

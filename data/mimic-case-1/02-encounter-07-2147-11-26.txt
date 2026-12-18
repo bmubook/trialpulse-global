@@ -1,0 +1,30 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/52cb999b-41d4-59c5-af7f-150bf6264f30
+Period: 2147-11-26T00:39:00-05:00 to 2147-11-30T16:54:00-05:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [Z794] Long term (current) use of insulin
+- [E871] Hypo-osmolality and hyponatremia
+- [E669] Obesity, unspecified
+- [Z9884] Bariatric surgery status
+- [F419] Anxiety disorder, unspecified
+- [E1136] Type 2 diabetes mellitus with diabetic cataract
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [B348] Other viral infections of unspecified site
+- [E785] Hyperlipidemia, unspecified
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [R002] Palpitations
+- [E039] Hypothyroidism, unspecified
+- [I10] Essential (primary) hypertension
+- [Z6834] Body mass index (BMI) 34.0-34.9, adult
+- [Z950] Presence of cardiac pacemaker
+- [H409] Unspecified glaucoma
+- [F329] Major depressive disorder, single episode, unspecified
+- [G8929] Other chronic pain
+- [M7989] Other specified soft tissue disorders
+- [D6481] Anemia due to antineoplastic chemotherapy
+- [Z955] Presence of coronary angioplasty implant and graft
+- [C6292] Malignant neoplasm of left testis, unspecified whether descended or undescended
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+
+DOCUMENTED PROCEDURES:
+- None

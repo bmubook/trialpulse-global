@@ -1,0 +1,59 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2150-03-14
+- RBC Morphology: ___
+- I: 0
+- Basophilic Stippling: 1+*.
+- Basophils: 1 % (Ref: 0–1)
+- Absolute Basophil Count: 0.08 K/uL (Ref: 0.01–0.08)
+- Absolute Eosinophil Count: 0.08 K/uL (Ref: 0.04–0.54)
+- Eosinophils: 1 % (Ref: 1–7)
+- Absolute Neutrophil Count: 3.47 K/uL (Ref: 1.6–6.1)
+- Poikilocytosis: 1+*.
+- Polychromasia: 1+*.
+- Absolute Lymphocyte Count: 3.7 K/uL (Ref: 1.2–3.7)
+- Lymphocytes: 48 % (Ref: 19–53)
+- Platelet Smear: LOW*.
+- Absolute Monocyte Count: 0.39 K/uL (Ref: 0.2–0.8)
+- Neutrophils: 45 % (Ref: 34–71)
+- Monocytes: 5 % (Ref: 5–13)
+- Ovalocytes: 1+*.
+- Human Chorionic Gonadotropin: <5.  Values <5 are negative.  values 5-25 are Equivocal.  values >25 are Positive. (Ref: 0–100000)
+- Ferritin: 22 ng/mL (Ref: 30–400)
+- Calcium, Total: 9.4 mg/dL (Ref: 8.4–10.3)
+- Asparate Aminotransferase (AST): 61 IU/L (Ref: 0–40)
+- Protein, Total: 6.6 g/dL (Ref: 6.4–8.3)
+- Magnesium: 2.1 mg/dL (Ref: 1.6–2.6)
+- Glucose: 174 mg/dL (Ref: 70–100)
+- Bilirubin, Total: 0.3 mg/dL (Ref: 0–1.5)
+- Lactate Dehydrogenase (LD): 226 IU/L (Ref: 94–250)
+- Potassium: 4.2 mEq/L (Ref: 3.5–5.4)
+- L: 25
+- Albumin: 4 g/dL (Ref: 3.5–5.2)
+- Urea Nitrogen: 15 mg/dL (Ref: 6–20)
+- Alanine Aminotransferase (ALT): 45 IU/L (Ref: 0–40)
+- Globulin: 2.6 g/dL (Ref: 2–4)
+- Alkaline Phosphatase: 85 IU/L (Ref: 40–130)
+- H: 11
+- Phosphate: 3.5 mg/dL (Ref: 2.7–4.5)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 84 mL/min/1.73m2
+- Sodium: 137 mEq/L (Ref: 135–147)
+- L: 26
+- H: 8
+- Hematocrit: 31.4 % (Ref: 40–51)
+- Hemoglobin: 9.9 g/dL (Ref: 13.7–17.5)
+- White Blood Cells: 7.7 K/uL (Ref: 4–10)
+- Red Blood Cells: 3.75 m/uL (Ref: 4.6–6.1)
+- RDW: 15.4 % (Ref: 10.5–15.5)
+- MCHC: 31.5 g/dL (Ref: 32–37)
+- MCV: 84 fL (Ref: 82–98)
+- Reticulocyte Count, Absolute: 0.08 m/uL (Ref: 0.02–0.1)
+- RDW-SD: 46.8 fL (Ref: 35.1–46.3)
+- Reticulocyte Count, Automated: 2.1 % (Ref: 0.4–2)
+- Platelet Count: 147 K/uL (Ref: 150–400)
+- MCH: 26.4 pg (Ref: 26–32)
+- Folate: >20. (Ref: 2–20)
+- Vitamin B12: 697 pg/mL (Ref: 240–900)
+- Iron: 37 ug/dL (Ref: 45–160)
+- Transferrin: 317 mg/dL (Ref: 200–360)
+- Iron Binding Capacity, Total: 412 ug/dL (Ref: 260–470)
+- Haptoglobin: 202 mg/dL (Ref: 30–200)

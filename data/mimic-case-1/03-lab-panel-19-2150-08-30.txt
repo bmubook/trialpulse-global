@@ -1,0 +1,59 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2150-08-30
+- I: 0
+- H: 0
+- L: 10
+- H: 2
+- Spherocytes: 1+*.
+- Ovalocytes: 1+*.
+- Polychromasia: 1+*.
+- Platelet Count: 222 K/uL (Ref: 150–400)
+- MCH: 24.3 pg (Ref: 26–32)
+- Hemoglobin: 8.8 g/dL (Ref: 13.7–17.5)
+- Hematocrit: 30.1 % (Ref: 40–51)
+- MCHC: 29.2 g/dL (Ref: 32–37)
+- RDW: 15.9 % (Ref: 10.5–15.5)
+- MCV: 83 fL (Ref: 82–98)
+- RDW-SD: 48 fL (Ref: 35.1–46.3)
+- Red Blood Cells: 3.62 m/uL (Ref: 4.6–6.1)
+- Metamyelocytes: 0 % (Ref: 0–0)
+- Bands: 0 % (Ref: 0–5)
+- Myelocytes: 0 % (Ref: 0–0)
+- Other Cells: 5 % (Ref: 0–0)
+- Protein, Total: 6.4 g/dL (Ref: 6.4–8.3)
+- Phosphate: 2.3 mg/dL (Ref: 2.7–4.5)
+- Alanine Aminotransferase (ALT): 92 IU/L (Ref: 0–40)
+- Urea Nitrogen: 13 mg/dL (Ref: 6–20)
+- Serum Creatinine: 1.1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 75 mL/min/1.73m2
+- Glucose: 333 mg/dL (Ref: 70–100)
+- Lactate Dehydrogenase (LD): 248 IU/L (Ref: 94–250)
+- Potassium: 5.4 mEq/L (Ref: 3.5–5.4)
+- Alkaline Phosphatase: 99 IU/L (Ref: 40–130)
+- Asparate Aminotransferase (AST): 83 IU/L (Ref: 0–40)
+- Albumin: 3.9 g/dL (Ref: 3.5–5.2)
+- Sodium: 131 mEq/L (Ref: 135–147)
+- Calcium, Total: 8.4 mg/dL (Ref: 8.4–10.3)
+- Globulin: 2.5 g/dL (Ref: 2–4)
+- Bilirubin, Total: 0.2 mg/dL (Ref: 0–1.5)
+- Magnesium: 2.3 mg/dL (Ref: 1.6–2.6)
+- L: 13
+- Absolute Monocyte Count: 0.38 K/uL (Ref: 0.2–0.8)
+- Echinocytes: ___
+- Absolute Lymphocyte Count: 7.75 K/uL (Ref: 1.2–3.7)
+- Monocytes: 3 % (Ref: 5–13)
+- RBC Morphology: ___
+- Basophils: 0 % (Ref: 0–1)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Poikilocytosis: 2+*.
+- Neutrophils: 31 % (Ref: 34–71)
+- White Blood Cells: 12.7 K/uL (Ref: 4–10)
+- Eosinophils: 0 % (Ref: 1–7)
+- Anisocytosis: 1+*.
+- Lymphocytes: 52 % (Ref: 19–53)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Platelet Smear: NORMAL.
+- Atypical Lymphocytes: 9 % (Ref: 0–0)
+- Absolute Neutrophil Count: 3.94 K/uL (Ref: 1.6–6.1)
+- Ferritin: 22 ng/mL (Ref: 30–400)
+- Folate: 15 ng/mL (Ref: 2–20)
+- Vitamin B12: 682 pg/mL (Ref: 240–900)

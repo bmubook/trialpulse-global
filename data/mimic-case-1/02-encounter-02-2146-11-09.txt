@@ -1,0 +1,17 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/9a0e4708-7a43-57fb-b4c5-3ce5b4736dbc
+Period: 2146-11-09T01:53:00-05:00 to 2146-11-09T13:13:00-05:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+- [R001] Bradycardia, unspecified
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [E780] Pure hypercholesterolemia
+- [I272] Other secondary pulmonary hypertension
+- [Z9049] Acquired absence of other specified parts of digestive tract
+- [R079] Chest pain, unspecified
+- [E785] Hyperlipidemia, unspecified
+- [Z950] Presence of cardiac pacemaker
+- [E119] Type 2 diabetes mellitus without complications
+
+DOCUMENTED PROCEDURES:
+- None

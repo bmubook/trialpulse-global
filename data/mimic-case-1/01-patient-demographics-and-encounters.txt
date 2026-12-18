@@ -1,0 +1,53 @@
+REAL MIMIC-IV PATIENT RECORD | SUBJECT: Patient_10014354
+Sex: male | Approximate Age at First Encounter: 60 years (Shifted BirthDate: 2086-10-08)
+Total Hospital/ED/ICU Encounters: 47
+Total Diagnoses: 447 | Procedures: 10 | Medication Orders: 1442 | Lab Results: 9711 | Microbiology Results: 3
+
+CHRONOLOGICAL CLINICAL ENCOUNTERS:
+1. [Encounter/1f3904a0-8d2c-5062-86d6-f2980c37beae] 2146-10-08 to 2146-10-09 | Class: emergency | Type: Patient encounter procedure
+2. [Encounter/88d66cfd-40d3-587a-bd64-c3d0ed78a036] 2146-10-08 to 2146-10-12 | Class: emergency | Type: Patient encounter procedure
+3. [Encounter/4c99bd86-1131-541d-abc8-5ff860845b95] 2146-10-09 to 2146-10-09 | Class: ACUTE | Type: Patient encounter procedure
+4. [Encounter/c739b476-aa20-5959-b424-16aa6658057f] 2146-11-08 to 2146-11-09 | Class: emergency | Type: Patient encounter procedure
+5. [Encounter/9a0e4708-7a43-57fb-b4c5-3ce5b4736dbc] 2146-11-09 to 2146-11-09 | Class: observation encounter | Type: Hospital observation per hr
+6. [Encounter/dd177234-8553-535b-9607-16a6c5a7c8dd] 2147-04-26 to 2147-04-29 | Class: ambulatory | Type: Patient encounter procedure
+7. [Encounter/27c50271-6407-5993-953f-89ca035843cc] 2147-06-03 to 2147-06-04 | Class: emergency | Type: Patient encounter procedure
+8. [Encounter/c0e667d6-2e3a-5508-b210-3bd7b325525b] 2147-06-04 to 2147-06-04 | Class: observation encounter | Type: Hospital observation per hr
+9. [Encounter/35fb3ab5-faa6-5f28-8e97-c9f9386f79d2] 2147-09-12 to 2147-09-12 | Class: emergency | Type: Patient encounter procedure
+10. [Encounter/0ffd0d77-fef6-5fa8-8486-876643531afa] 2147-09-12 to 2147-09-12 | Class: observation encounter | Type: Hospital observation per hr
+11. [Encounter/8fabd705-3d23-54d8-bf18-348c440c5687] 2147-11-14 to 2147-11-14 | Class: emergency | Type: Patient encounter procedure
+12. [Encounter/6ce61c69-b795-576f-9674-65bd09c0c46a] 2147-11-14 to 2147-11-16 | Class: emergency | Type: Patient encounter procedure
+13. [Encounter/a1cac5fe-8d5b-5bb9-acd3-6c99a5f13610] 2147-11-25 to 2147-11-26 | Class: emergency | Type: Patient encounter procedure
+14. [Encounter/52cb999b-41d4-59c5-af7f-150bf6264f30] 2147-11-26 to 2147-11-30 | Class: observation encounter | Type: Patient encounter procedure
+15. [Encounter/d36d8de5-e0a1-5774-bb55-3b9d4ae6b47e] 2147-12-19 to 2147-12-20 | Class: emergency | Type: Patient encounter procedure
+16. [Encounter/45dba90f-2592-5e3e-b6dc-f90a3a3c0d64] 2148-05-10 to 2148-05-11 | Class: emergency | Type: Patient encounter procedure
+17. [Encounter/4c905222-eb4a-51a5-8f62-d329db7f35c8] 2148-05-10 to 2148-05-20 | Class: observation encounter | Type: Patient encounter procedure
+18. [Encounter/4140b335-8882-5b82-82cd-1a9909f3af07] 2148-06-24 to 2148-06-24 | Class: emergency | Type: Patient encounter procedure
+19. [Encounter/e7476ebe-7f73-5799-afef-6fbde7dfdc30] 2148-06-24 to 2148-06-28 | Class: observation encounter | Type: Patient encounter procedure
+20. [Encounter/24eaa7a8-b865-5eb6-b965-1358e293f778] 2148-06-29 to 2148-06-30 | Class: emergency | Type: Patient encounter procedure
+21. [Encounter/85949830-1cbc-596c-8af3-ad5e449cb958] 2148-06-30 to 2148-07-13 | Class: ambulatory | Type: Patient encounter procedure
+22. [Encounter/a8b92046-8df4-5d1e-8f97-8f26e7daa3d8] 2148-06-30 to 2148-07-01 | Class: ACUTE | Type: Patient encounter procedure
+23. [Encounter/cef76634-8b7f-5183-984c-701dc7bef41b] 2148-07-07 to 2148-07-10 | Class: ACUTE | Type: Patient encounter procedure
+24. [Encounter/944c4132-4675-565d-903e-7ce02ca56159] 2148-07-17 to 2148-07-18 | Class: emergency | Type: Patient encounter procedure
+25. [Encounter/7fe377f7-56cc-5dd4-8f2b-53710c7d04ab] 2148-07-18 to 2148-07-20 | Class: emergency | Type: Patient encounter procedure
+26. [Encounter/4867555c-a15c-5334-909e-01524ee309f6] 2148-08-14 to 2148-08-15 | Class: emergency | Type: Patient encounter procedure
+27. [Encounter/cf839c93-8b18-58e1-be0d-61e0581ccde7] 2148-08-14 to 2148-08-18 | Class: observation encounter | Type: Patient encounter procedure
+28. [Encounter/a177f272-1b67-538b-8207-ea427d7e4fa4] 2148-08-16 to 2148-08-17 | Class: ACUTE | Type: Patient encounter procedure
+29. [Encounter/b972ffce-45c0-56be-bd77-7aea978237d1] 2148-08-22 to 2148-09-08 | Class: observation encounter | Type: Patient encounter procedure
+30. [Encounter/8935cf52-55b6-52b5-a131-c437753c5263] 2148-12-01 to 2148-12-02 | Class: emergency | Type: Patient encounter procedure
+31. [Encounter/cd233ca8-8823-5b57-a18b-f9b31e88af29] 2149-03-04 to 2149-03-05 | Class: emergency | Type: Patient encounter procedure
+32. [Encounter/a69c7b33-a88f-5334-b9bd-6d5dd4161972] 2149-03-04 to 2149-03-05 | Class: observation encounter | Type: Hospital observation per hr
+33. [Encounter/c07a493e-f742-5e0b-8a9e-68b7c9d75e64] 2149-03-13 to 2149-03-14 | Class: emergency | Type: Patient encounter procedure
+34. [Encounter/61d35845-baab-50aa-bbe6-83bbeee079cc] 2149-06-19 to 2149-06-20 | Class: emergency | Type: Patient encounter procedure
+35. [Encounter/3dbd58bb-8d78-5e66-8b37-9711c2734cc4] 2149-06-19 to 2149-06-20 | Class: observation encounter | Type: Hospital observation per hr
+36. [Encounter/2bb86c4d-0131-516c-b40f-2678c6c3e1d8] 2149-09-17 to 2149-09-17 | Class: emergency | Type: Patient encounter procedure
+37. [Encounter/e5772a2d-7270-56b5-be88-12fdda9dfbc1] 2149-09-17 to 2149-09-18 | Class: observation encounter | Type: Hospital observation per hr
+38. [Encounter/6cc1e667-4dad-5026-bc50-544be11bb88f] 2149-09-19 to 2149-09-19 | Class: emergency | Type: Patient encounter procedure
+39. [Encounter/ffec16f0-fd51-50a2-b177-9e6609ac3bd8] 2150-02-04 to 2150-02-04 | Class: emergency | Type: Patient encounter procedure
+40. [Encounter/1305e31a-fe21-5a35-b140-bec39f82ac53] 2150-02-04 to 2150-02-08 | Class: observation encounter | Type: Patient encounter procedure
+41. [Encounter/af09daa2-5449-56cc-b633-237cc4ad9ff6] 2150-04-09 to 2150-04-10 | Class: emergency | Type: Patient encounter procedure
+42. [Encounter/33ae5e60-55bc-5c18-b6e8-e2e75840b615] 2150-04-10 to 2150-04-15 | Class: emergency | Type: Patient encounter procedure
+43. [Encounter/9ce360bb-69e4-5635-813c-c0b69f60c455] 2150-04-30 to 2150-04-30 | Class: emergency | Type: Patient encounter procedure
+44. [Encounter/44410628-97df-53a1-97db-07970a38a07d] 2150-04-30 to 2150-05-07 | Class: observation encounter | Type: Patient encounter procedure
+45. [Encounter/bc2cb9dd-afdf-535f-b29f-2644339edb51] 2150-05-08 to 2150-05-09 | Class: emergency | Type: Patient encounter procedure
+46. [Encounter/6837ee12-5814-5f82-9160-061c84ac0385] 2150-05-09 to 2150-05-10 | Class: emergency | Type: Patient encounter procedure
+47. [Encounter/ff7a94d2-b22d-5ff3-9a14-ce748de53e40] 2150-07-02 to 2150-07-02 | Class: emergency | Type: Patient encounter procedure

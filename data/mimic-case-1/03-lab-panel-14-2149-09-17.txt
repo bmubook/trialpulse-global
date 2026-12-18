@@ -1,0 +1,76 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2149-09-17
+- I: 1
+- L: 16
+- H: 10
+- Green Top Hold (plasma): HOLD.  DISCARD GREATER THAN 4 HOURS OLD.
+- Blue Top Hold: HOLD.  DISCARD GREATER THAN 24 HRS OLD.
+- Urea Nitrogen: 14 mg/dL (Ref: 6–20)
+- Estimated GFR (MDRD equation): Using this patient's age, gender, and serum creatinine value of 1.0, .  estimated GFR (eGFR) is likely between 75 and >75 mL/min/1.73 m2, .  provided the serum creatinine value is stable. .  (Patients with more muscle mass and better nutritional status are more .  likely to be at the higher end of this range.) .  An eGFR < 60 suggests kidney disease in those below the age of 65 .  and there may be kidney disease in those over 65..
+- Alanine Aminotransferase (ALT): 47 IU/L (Ref: 0–40)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 84.6 mL/min/1.73m2
+- L: 15
+- Potassium: 5.2 mEq/L (Ref: 3.5–5.4)
+- Sodium: 133 mEq/L (Ref: 135–147)
+- Lipase: 199 IU/L (Ref: 0–60)
+- Bicarbonate: 24 mEq/L (Ref: 22–32)
+- Alkaline Phosphatase: 99 IU/L (Ref: 40–130)
+- Chloride: 99 mEq/L (Ref: 96–108)
+- Asparate Aminotransferase (AST): 49 IU/L (Ref: 0–40)
+- Albumin: 4.2 g/dL (Ref: 3.5–5.2)
+- Anion Gap: 10 mEq/L (Ref: 10–18)
+- H: 22
+- Bilirubin, Total: 0.5 mg/dL (Ref: 0–1.5)
+- Glucose: 332 mg/dL (Ref: 70–100)
+- Troponin T: 0.05 ng/mL (Ref: 0–0.01)
+- Lymphocytes: 34.1 % (Ref: 19–53)
+- Hemoglobin: 11.9 g/dL (Ref: 13.7–17.5)
+- Eosinophils: 0 % (Ref: 1–7)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- MCH: 30.7 pg (Ref: 26–32)
+- RDW: 13.4 % (Ref: 10.5–15.5)
+- Red Blood Cells: 3.88 m/uL (Ref: 4.6–6.1)
+- Absolute Monocyte Count: 0.68 K/uL (Ref: 0.2–0.8)
+- MCHC: 32.8 g/dL (Ref: 32–37)
+- Hematocrit: 36.3 % (Ref: 40–51)
+- Immature Granulocytes: 0.4 % (Ref: 0–0.6)
+- White Blood Cells: 5.7 K/uL (Ref: 4–10)
+- Platelet Count: 158 K/uL (Ref: 150–400)
+- RDW-SD: 45.3 fL (Ref: 35.1–46.3)
+- Absolute Basophil Count: 0.02 K/uL (Ref: 0.01–0.08)
+- Neutrophils: 53.1 % (Ref: 34–71)
+- Absolute Neutrophil Count: 3.03 K/uL (Ref: 1.6–6.1)
+- Absolute Lymphocyte Count: 1.94 K/uL (Ref: 1.2–3.7)
+- Monocytes: 12 % (Ref: 5–13)
+- Basophils: 0.4 % (Ref: 0–1)
+- MCV: 94 fL (Ref: 82–98)
+- Creatine Kinase (CK): 407 IU/L (Ref: 47–322)
+- Creatine Kinase, MB Isoenzyme: 10 ng/mL (Ref: 0–10)
+- CK-MB Index: 2.5 % (Ref: 0–6)
+- Influenza A by PCR: ___
+- Influenza B by PCR: ___
+- H: 6
+- L: 19
+- H: 12
+- L: 14
+- Creatine Kinase (CK): 396 IU/L (Ref: 47–322)
+- EDTA Hold: HOLD.  DISCARD GREATER THAN 8 HOURS OLD.
+- WBC: <1. (Ref: 0–5)
+- Uhold: HOLD.
+- Length of Urine Collection: RANDOM.
+- Blood: NEG.
+- Bilirubin: NEG.
+- Bacteria: NONE.
+- Epithelial Cells: <1.
+- Nitrite: NEG.
+- Leukocytes: NEG.
+- Urine Appearance: Clear.
+- RBC: 1 #/hpf (Ref: 0–2)
+- Yeast: NONE
+- Ketone: NEG. (Ref: 0–0)
+- Specific Gravity: >1.050*. (Ref: 1.001–1.035)
+- Urobilinogen: NEG. (Ref: 0.2–1)
+- pH: 7 units (Ref: 5–8)
+- Urine Color: Yellow.
+- Protein: 30 mg/dL (Ref: 0–0)
+- Glucose: 300 mg/dL (Ref: 0–0)

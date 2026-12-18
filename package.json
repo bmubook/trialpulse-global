@@ -1,0 +1,17 @@
+{
+  "name": "trialpulse-global",
+  "version": "1.0.0",
+  "description": "Zero-dependency global longitudinal medical archive, clinical trial screening, and polypharmacy FDA safety agent powered by SubQ Snap 1.3 and SubQ Savant 1.4 (4M multimodal context + warm prompt cache).",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify.mjs",
+    "fetch-snapshot": "node -e \"import('./src/public-data.js').then(m => m.refreshBundledSnapshot())\""
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "dependencies": {}
+}

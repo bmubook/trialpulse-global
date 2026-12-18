@@ -1,0 +1,38 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/4c905222-eb4a-51a5-8f62-d329db7f35c8
+Period: 2148-05-10T23:29:00-04:00 to 2148-05-20T14:30:00-04:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [H409] Unspecified glaucoma
+- [F419] Anxiety disorder, unspecified
+- [E039] Hypothyroidism, unspecified
+- [Z6835] Body mass index (BMI) 35.0-35.9, adult
+- [E1136] Type 2 diabetes mellitus with diabetic cataract
+- [K635] Polyp of colon
+- [Z9884] Bariatric surgery status
+- [K625] Hemorrhage of anus and rectum
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [E871] Hypo-osmolality and hyponatremia
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [K648] Other hemorrhoids
+- [R791] Abnormal coagulation profile
+- [E11649] Type 2 diabetes mellitus with hypoglycemia without coma
+- [G4733] Obstructive sleep apnea (adult) (pediatric)
+- [Z950] Presence of cardiac pacemaker
+- [I5032] Chronic diastolic (congestive) heart failure
+- [M549] Dorsalgia, unspecified
+- [I129] Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+- [E669] Obesity, unspecified
+- [K6389] Other specified diseases of intestine
+- [Z8547] Personal history of malignant neoplasm of testis
+- [M25519] Pain in unspecified shoulder
+- [F329] Major depressive disorder, single episode, unspecified
+- [Z7901] Long term (current) use of anticoagulants
+- [I481] Persistent atrial fibrillation
+- [G8929] Other chronic pain
+- [D62] Acute posthemorrhagic anemia
+
+DOCUMENTED PROCEDURES:
+- (2148-05-19) [0DBH8ZX] Excision of Cecum, Via Natural or Artificial Opening Endoscopic, Diagnostic
+- (2148-05-19) [0DBM8ZX] Excision of Descending Colon, Via Natural or Artificial Opening Endoscopic, Diagnostic
+- (2148-05-18) [0DJD8ZZ] Inspection of Lower Intestinal Tract, Via Natural or Artificial Opening Endoscopic
+- (2148-05-12) [0DJD8ZZ] Inspection of Lower Intestinal Tract, Via Natural or Artificial Opening Endoscopic

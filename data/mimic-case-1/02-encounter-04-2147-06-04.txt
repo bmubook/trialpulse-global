@@ -1,0 +1,24 @@
+ENCOUNTER SUMMARY | Patient_10014354 | Encounter/c0e667d6-2e3a-5508-b210-3bd7b325525b
+Period: 2147-06-04T00:42:00-04:00 to 2147-06-04T15:00:00-04:00 | Class: observation encounter
+
+DOCUMENTED DIAGNOSES:
+- [Z7902] Long term (current) use of antithrombotics/antiplatelets
+- [G4733] Obstructive sleep apnea (adult) (pediatric)
+- [Z950] Presence of cardiac pacemaker
+- [E119] Type 2 diabetes mellitus without complications
+- [M7071] Other bursitis of hip, right hip
+- [E785] Hyperlipidemia, unspecified
+- [C9110] Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- [I2510] Atherosclerotic heart disease of native coronary artery without angina pectoris
+- [F329] Major depressive disorder, single episode, unspecified
+- [I10] Essential (primary) hypertension
+- [Z955] Presence of coronary angioplasty implant and graft
+- [E039] Hypothyroidism, unspecified
+- [F0390] Unspecified dementia without behavioral disturbance
+- [Z8673] Prsnl hx of TIA (TIA), and cereb infrc w/o resid deficits
+- [I4891] Unspecified atrial fibrillation
+- [R0789] Other chest pain
+- [Z794] Long term (current) use of insulin
+
+DOCUMENTED PROCEDURES:
+- None

@@ -1,0 +1,64 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2148-05-10
+- Light Green Top Hold: ___
+- Bands: 0 % (Ref: 0–5)
+- Macrocytes: NORMAL.
+- Ovalocytes: OCCASIONAL*.
+- Poikilocytosis: NORMAL.
+- Polychromasia: NORMAL.
+- White Blood Cells: 31.8 K/uL (Ref: 4–10)
+- H: 19
+- MCHC: 33 g/dL (Ref: 32–37)
+- Red Blood Cells: 3.59 m/uL (Ref: 4.6–6.1)
+- RDW: 13.5 % (Ref: 10.5–15.5)
+- MCH: 28.1 pg (Ref: 26–32)
+- RDW-SD: 41.8 fL (Ref: 35.1–46.3)
+- Hemoglobin: 10.1 g/dL (Ref: 13.7–17.5)
+- MCV: 85 fL (Ref: 82–98)
+- Hematocrit: 30.6 % (Ref: 40–51)
+- Platelet Count: 156 K/uL (Ref: 150–400)
+- Neutrophils: 16 % (Ref: 34–71)
+- Absolute Basophil Count: 0 K/uL (Ref: 0.01–0.08)
+- Lymphocytes: 84 % (Ref: 19–53)
+- Metamyelocytes: 0 % (Ref: 0–0)
+- Atypical Lymphocytes: 0 % (Ref: 0–0)
+- Absolute Lymphocyte Count: 26.71 K/uL (Ref: 1.2–3.7)
+- Eosinophils: 0 % (Ref: 1–7)
+- Absolute Monocyte Count: 0 K/uL (Ref: 0.2–0.8)
+- Monocytes: 0 % (Ref: 5–13)
+- Myelocytes: 0 % (Ref: 0–0)
+- Basophils: 0 % (Ref: 0–1)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Absolute Neutrophil Count: 5.09 K/uL (Ref: 1.6–6.1)
+- Platelet Smear: NORMAL.
+- Microcytes: OCCASIONAL*.
+- Hypochromia: NORMAL.
+- Anisocytosis: OCCASIONAL*.
+- INR(PT): 0.9 (Ref: 0.9–1.1)
+- PT: 10.1 sec (Ref: 9.4–12.5)
+- PTT: 36 sec (Ref: 25–36.5)
+- Bicarbonate: 26 mEq/L (Ref: 22–32)
+- L: 23
+- Anion Gap: 12 mEq/L (Ref: 10–18)
+- Urea Nitrogen: 17 mg/dL (Ref: 6–20)
+- I: 0
+- Potassium: 3.9 mEq/L (Ref: 3.3–5.1)
+- Chloride: 95 mEq/L (Ref: 96–108)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 85.1 mL/min/1.73m2
+- Sodium: 133 mEq/L (Ref: 135–147)
+- Glucose: 100 mg/dL (Ref: 70–100)
+- Lactate: 1.1 mmol/L (Ref: 0.5–2)
+- Protein: NEG. (Ref: 0–0)
+- Length of Urine Collection: RANDOM.
+- Uhold: HOLD.
+- Specific Gravity: 1.005 (Ref: 1.001–1.035)
+- Urine Appearance: Clear.
+- Bilirubin: NEG.
+- Nitrite: NEG.
+- Ketone: NEG. (Ref: 0–0)
+- Glucose: NEG. (Ref: 0–0)
+- pH: 7 units (Ref: 5–8)
+- Urobilinogen: NEG. (Ref: 0.2–1)
+- Leukocytes: NEG.
+- Blood: NEG.
+- Urine Color: Straw.

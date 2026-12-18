@@ -1,0 +1,17 @@
+MEDICATION ORDERS | Patient_10014354 | DATE=2147-06-04
+- [2147-06-04] Capsaicin 0.025% | Dose: 1 Appl | Route: TP | Status: completed
+- [2147-06-04] Clopidogrel | Dose: 75 mg | Route: PO/NG | Status: completed
+- [2147-06-04] FLUoxetine | Dose: 30 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Maalox/Lidocaine | Dose: 30 mL | Route: ORAL | Status: completed
+- [2147-06-04] Metoprolol Tartrate | Dose: 12.5 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Losartan Potassium | Dose: 50 mg | Route: PO/NG | Status: completed
+- [2147-06-04] Lidocaine 5% Patch | Dose: 1 PTCH | Route: TD | Status: completed
+- [2147-09-12] Clopidogrel | Dose: 75 mg | Route: PO/NG | Status: completed
+- [2147-09-12] Sodium Chloride 0.9%  Flush | Dose: 3 mL | Route: IV | Status: completed
+- [2147-09-12] Aspirin | Dose: 325 mg | Route: PO/NG | Status: stopped
+- [2147-09-12] Aspirin | Dose: 81 mg | Route: PO/NG | Status: completed
+- [2147-09-12] Atorvastatin | Dose: 80 mg | Route: PO/NG | Status: completed
+- [2147-09-12] Metoprolol Tartrate | Dose: 12.5 mg | Route: PO/NG | Status: completed
+- [2147-09-12] Glucose Gel | Dose: 15 g | Route: PO | Status: completed
+- [2147-09-12] Dextrose 50% | Dose: 12.5 gm | Route: IV | Status: completed
+- [2147-09-12] Acetaminophen | Dose: 500 mg | Route: PO/NG | Status: completed

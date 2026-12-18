@@ -1,0 +1,27 @@
+CLINICAL LABORATORY PANEL | Patient_10014354 | DATE=2147-11-10
+- H: 4
+- L: 22
+- I: 0
+- Basophils: 0.1 % (Ref: 0–1)
+- Immature Granulocytes: 1.5 % (Ref: 0–0.6)
+- Absolute Monocyte Count: 1.37 K/uL (Ref: 0.2–0.8)
+- Monocytes: 10 % (Ref: 5–13)
+- Red Blood Cells: 3.32 m/uL (Ref: 4.6–6.1)
+- Absolute Eosinophil Count: 0 K/uL (Ref: 0.04–0.54)
+- Absolute Lymphocyte Count: 3.99 K/uL (Ref: 1.2–3.7)
+- MCV: 81 fL (Ref: 82–98)
+- Platelet Count: 334 K/uL (Ref: 150–400)
+- RDW-SD: 42.5 fL (Ref: 35.1–46.3)
+- Lymphocytes: 29 % (Ref: 19–53)
+- Absolute Basophil Count: 0.01 K/uL (Ref: 0.01–0.08)
+- Neutrophils: 59.4 % (Ref: 34–71)
+- Hemoglobin: 8.8 g/dL (Ref: 13.7–17.5)
+- Absolute Neutrophil Count: 8.18 K/uL (Ref: 1.6–6.1)
+- RDW: 18.2 % (Ref: 10.5–15.5)
+- MCHC: 32.7 g/dL (Ref: 32–37)
+- Eosinophils: 0 % (Ref: 1–7)
+- MCH: 26.5 pg (Ref: 26–32)
+- White Blood Cells: 13.8 K/uL (Ref: 4–10)
+- Hematocrit: 26.9 % (Ref: 40–51)
+- Serum Creatinine: 1 mg/dL (Ref: 0.5–1.2)
+- eGFR (CKD-EPI 2021 calculated): 85.6 mL/min/1.73m2
