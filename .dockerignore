@@ -1,0 +1,13 @@
+.env
+.env.*
+reports/
+.git/
+node_modules/
+scripts/
+tests/
+*.zip
+*.log
+BENCHMARK.md
+README.md
+.DS_Store
+Thumbs.db

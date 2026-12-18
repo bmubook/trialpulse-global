@@ -1,11 +1,15 @@
 import fs from 'node:fs';
 import fsp from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const CASES_DIR = path.resolve(__dirname, '../reports/cases');
+const IS_HOSTED = process.env.PUBLIC_HOSTED === '1' || Boolean(process.env.K_SERVICE);
+export const CASES_DIR = IS_HOSTED
+  ? path.join(os.tmpdir(), 'trialpulse-reports', 'cases')
+  : path.resolve(__dirname, '../reports/cases');
 export const MAX_SAVED_CASES = 200;
 
 const CASE_ID_REGEX = /^case-[a-zA-Z0-9_-]{6,64}$/;

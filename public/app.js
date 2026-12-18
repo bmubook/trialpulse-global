@@ -2,8 +2,37 @@ import { I18N } from './i18n.js';
 
 const STORAGE_KEYS = {
   lang: 'tp_lang',
-  tourSeen: 'tp_tour_seen_v1'
+  tourSeen: 'tp_tour_seen_v1',
+  byokKey: 'tp_byok_key'
 };
+
+let hostedMode = false;
+let sampleReportsCount = 0;
+
+function getByokKey() {
+  try {
+    return String(sessionStorage.getItem(STORAGE_KEYS.byokKey) || '').trim();
+  } catch {
+    return '';
+  }
+}
+
+function setByokKey(key) {
+  try {
+    const clean = String(key || '').trim();
+    if (clean) sessionStorage.setItem(STORAGE_KEYS.byokKey, clean);
+    else sessionStorage.removeItem(STORAGE_KEYS.byokKey);
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function apiHeaders(extra = {}) {
+  const headers = { ...extra };
+  const key = getByokKey();
+  if (key) headers['X-SubQ-Api-Key'] = key;
+  return headers;
+}
 
 let lang = localStorage.getItem(STORAGE_KEYS.lang) === 'ar' ? 'ar' : 'en';
 let tourActive = false;
@@ -258,7 +287,15 @@ function updateViewedCaseBanner() {
   }
   banner.style.display = 'flex';
   if (badge) {
-    badge.textContent = viewedCaseMode === 'saved' ? t('viewedSavedCasePrefix') : t('viewedLiveCasePrefix');
+    badge.textContent = currentReport.isBundledSample
+      ? t('verifiedSampleBadge')
+      : viewedCaseMode === 'saved'
+        ? t('viewedSavedCasePrefix')
+        : t('viewedLiveCasePrefix');
+  }
+  const renameBtn = $('btn-viewed-rename');
+  if (renameBtn) {
+    renameBtn.style.display = currentReport.isBundledSample ? 'none' : '';
   }
   if (titleEl) {
     titleEl.textContent = currentReport.caseTitle || localizedArchiveTitle({ mode: currentReport.archiveMode, title: currentReport.archiveTitle });
@@ -529,10 +566,16 @@ function applyTranslations() {
     ['t-guideDrawerCases', 'guideDrawerCases'],
     ['t-snapPanelTitle', 'snapPanelTitle'],
     ['t-translateBarReady', 'translateBarReady'],
+    ['t-hostedBannerBadge', 'hostedBannerBadge'],
+    ['t-hostedBannerText', 'hostedBannerText'],
+    ['btn-instant-sample-mimic', 'instantSampleMimicBtn'],
+    ['btn-instant-sample-12yr', 'instantSample12YrBtn'],
+    ['btn-card-instant-mimic', 'cardInstantMimicBtn'],
     ['t-settingsTitle', 'settingsTitle'],
-    ['t-settingsKeyLabel', 'settingsKeyLabel'],
-    ['settings-key-hint', 'settingsKeyHint'],
-    ['btn-save-settings', 'settingsSave'],
+    ['t-settingsKeyLabel', hostedMode ? 'settingsKeyLabelHosted' : 'settingsKeyLabel'],
+    ['settings-key-hint', hostedMode ? 'settingsKeyHintHosted' : 'settingsKeyHint'],
+    ['btn-save-settings', hostedMode ? 'settingsSaveHosted' : 'settingsSave'],
+    ['btn-clear-api-key', 'settingsClearKeyBtn'],
     ['btn-close-settings', 'settingsClose'],
     ['t-countryLabel', 'countryLabel'],
     ['opt-scope-global', 'scopeGlobal'],
@@ -1314,11 +1357,29 @@ function renderChat() {
 
 async function refreshApiKeyBadge() {
   const dot = $('api-status-dot');
-  if (!dot) return;
   try {
-    const st = await fetch('/api/settings').then((r) => r.json());
-    dot.classList.remove('ok', 'missing');
-    dot.classList.add(st.hasApiKey ? 'ok' : 'missing');
+    const st = await fetch('/api/settings', { headers: apiHeaders() }).then((r) => r.json());
+    hostedMode = Boolean(st.hostedMode);
+    sampleReportsCount = Number(st.sampleReportsCount || 0);
+    if ($('drawer-folder-scan-field')) {
+      $('drawer-folder-scan-field').style.display = hostedMode ? 'none' : '';
+    }
+    if ($('hosted-demo-banner')) {
+      $('hosted-demo-banner').style.display = sampleReportsCount > 0 ? 'flex' : 'none';
+    }
+    if ($('btn-card-instant-mimic')) {
+      $('btn-card-instant-mimic').style.display = sampleReportsCount > 0 ? 'block' : 'none';
+    }
+    if ($('btn-clear-api-key')) {
+      $('btn-clear-api-key').style.display = hostedMode && getByokKey() ? 'inline-flex' : 'none';
+    }
+    if ($('t-settingsKeyLabel')) $('t-settingsKeyLabel').textContent = t(hostedMode ? 'settingsKeyLabelHosted' : 'settingsKeyLabel');
+    if ($('settings-key-hint')) $('settings-key-hint').textContent = t(hostedMode ? 'settingsKeyHintHosted' : 'settingsKeyHint');
+    if ($('btn-save-settings')) $('btn-save-settings').textContent = t(hostedMode ? 'settingsSaveHosted' : 'settingsSave');
+    if (dot) {
+      dot.classList.remove('ok', 'missing');
+      dot.classList.add(st.hasApiKey ? 'ok' : 'missing');
+    }
   } catch {
     // non-fatal
   }
@@ -1362,15 +1423,15 @@ function renderCasesList() {
       return `<div class="case-item-card ${isCurrent ? 'is-current' : ''}" data-case-id="${escapeHtml(c.caseId)}">
         <div class="case-item-head">
           <h3 class="case-item-title">${escapeHtml(c.title || c.caseId)}</h3>
-          ${isCurrent ? `<span class="badge badge-ok">${escapeHtml(t('caseActiveBadge'))}</span>` : ''}
+          ${c.isBundledSample ? `<span class="badge badge-ok">${escapeHtml(t('verifiedSampleBadge'))}</span>` : isCurrent ? `<span class="badge badge-ok">${escapeHtml(t('caseActiveBadge'))}</span>` : ''}
         </div>
         <div class="case-item-meta">${escapeHtml(dt)} • <span class="tabular">${escapeHtml(c.fileCount ?? 0)}</span> ${escapeHtml(
         t('filesUnitShort')
       )} • ${escapeHtml(scopeLabel)}${escapeHtml(egfrText)}${escapeHtml(critText)} • <span dir="ltr">${escapeHtml(langsText)}</span></div>
         <div class="case-item-actions">
           <button type="button" class="btn btn-primary" data-action="open" data-case-id="${escapeHtml(c.caseId)}">${escapeHtml(t('caseOpenBtn'))}</button>
-          <button type="button" class="btn btn-secondary" data-action="rename" data-case-id="${escapeHtml(c.caseId)}">${escapeHtml(t('caseRenameBtn'))}</button>
-          <button type="button" class="btn btn-danger-outline" data-action="delete" data-case-id="${escapeHtml(c.caseId)}">${escapeHtml(t('caseDeleteBtn'))}</button>
+          ${c.isBundledSample ? '' : `<button type="button" class="btn btn-secondary" data-action="rename" data-case-id="${escapeHtml(c.caseId)}">${escapeHtml(t('caseRenameBtn'))}</button>
+          <button type="button" class="btn btn-danger-outline" data-action="delete" data-case-id="${escapeHtml(c.caseId)}">${escapeHtml(t('caseDeleteBtn'))}</button>`}
         </div>
       </div>`;
     })
@@ -1405,6 +1466,41 @@ async function openSavedCase(caseId) {
   renderChat();
   renderCasesList();
   closeCasesDrawer();
+}
+
+async function openBundledSampleReport(sampleId) {
+  if (isRunning) {
+    setSourceFeedback('upload', 'err', 'cannotSwitchWhileRunning');
+    return;
+  }
+  const reqSeq = ++viewSeq;
+  setSourceFeedback('demo', 'info', 'loadingSampleNotice');
+  const res = await fetch(`/api/sample-reports/${encodeURIComponent(sampleId)}`);
+  const data = await safeReadJsonResponse(res);
+  if (!res.ok || !data.caseRecord) {
+    setSourceFeedback('demo', 'err', 'uploadFailedPrefix', data.error || 'Failed to load verified report.');
+    return;
+  }
+  if (reqSeq !== viewSeq) return;
+
+  viewedCaseMode = 'saved';
+  viewedChatMode = 'report-only';
+  chatHistory = [];
+  currentReport = { ...data.caseRecord, isBundledSample: true };
+  lastStreamState = null;
+  translateStatusState = null;
+
+  if (currentReport.language !== lang && switchCachedReportLanguage(lang)) {
+    translateStatusState = { kind: 'cached' };
+  }
+
+  closeDrawer();
+  closeCasesDrawer();
+  renderReport(currentReport);
+  renderChat();
+  renderCasesList();
+  setSourceFeedback('demo', 'ok', 'sampleLoadedNotice');
+  $('hero-dossier')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
 
 async function renameCaseInteractive(caseId) {
@@ -1565,7 +1661,7 @@ async function uploadFileList(fileList, { append = false } = {}) {
       const encoded = await Promise.all(batch.map(compressImageIfNeeded));
       const res = await fetch('/api/archive/upload', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: apiHeaders({ 'Content-Type': 'application/json' }),
         body: JSON.stringify({
           files: encoded,
           archiveId: targetArchiveId,
@@ -1657,7 +1753,7 @@ async function runAgentWorkflow() {
   try {
     const res = await fetch('/api/agent/run', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: apiHeaders({ 'Content-Type': 'application/json' }),
       body: JSON.stringify({
         archiveId: currentArchiveInfo?.archiveId || null,
         caseTitle: $('inp-case-title')?.value.trim() || '',
@@ -1818,7 +1914,7 @@ async function translateCurrentReport(targetLanguage, { auto = false } = {}) {
 
     const res = await fetch('/api/translate-report', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: apiHeaders({ 'Content-Type': 'application/json' }),
       signal: ac.signal,
       body: JSON.stringify(payload)
     });
@@ -1878,7 +1974,7 @@ async function sendChat(questionText) {
   try {
     const res = await fetch('/api/chat', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: apiHeaders({ 'Content-Type': 'application/json' }),
       body: JSON.stringify({
         caseId: currentReport.caseId || null,
         sessionId: currentReport.sessionId || null,
@@ -2286,6 +2382,15 @@ async function init() {
   $('btn-load-mimic-demo').addEventListener('click', () =>
     loadDemoArchive(true, 'mimic-1', { userInitiated: true }).catch((e) => setSourceFeedback('demo', 'err', 'uploadFailedPrefix', e.message))
   );
+  $('btn-instant-sample-mimic')?.addEventListener('click', () =>
+    openBundledSampleReport('case-sample-mimic-iv-10014354').catch((e) => setSourceFeedback('demo', 'err', 'uploadFailedPrefix', e.message))
+  );
+  $('btn-card-instant-mimic')?.addEventListener('click', () =>
+    openBundledSampleReport('case-sample-mimic-iv-10014354').catch((e) => setSourceFeedback('demo', 'err', 'uploadFailedPrefix', e.message))
+  );
+  $('btn-instant-sample-12yr')?.addEventListener('click', () =>
+    openBundledSampleReport('case-sample-12yr-renal').catch((e) => setSourceFeedback('demo', 'err', 'uploadFailedPrefix', e.message))
+  );
   $('btn-run-agent').addEventListener('click', runAgentWorkflow);
   $('btn-upload-protocol').addEventListener('click', () => handleProtocolUpload().catch((e) => setSourceFeedback('upload', 'err', 'uploadFailedPrefix', e.message)));
   $('btn-scan-folder').addEventListener('click', () => handleFolderScan().catch((e) => setSourceFeedback('upload', 'err', 'uploadFailedPrefix', e.message)));
@@ -2320,21 +2425,35 @@ async function init() {
 
   $('btn-open-settings').addEventListener('click', async () => {
     $('settings-modal').classList.add('open');
-    const st = await fetch('/api/settings').then((r) => r.json()).catch(() => ({}));
+    const st = await fetch('/api/settings', { headers: apiHeaders() }).then((r) => r.json()).catch(() => ({}));
+    hostedMode = Boolean(st.hostedMode);
+    if ($('btn-clear-api-key')) {
+      $('btn-clear-api-key').style.display = hostedMode && getByokKey() ? 'inline-flex' : 'none';
+    }
     $('settings-masked').textContent = st.hasApiKey ? `${t('keyCurrentPrefix')} ${st.maskedKey}` : t('keyNone');
+  });
+  $('btn-clear-api-key')?.addEventListener('click', () => {
+    setByokKey('');
+    $('inp-api-key').value = '';
+    $('settings-masked').textContent = t('keyClearedNotice');
+    if ($('btn-clear-api-key')) $('btn-clear-api-key').style.display = 'none';
+    refreshApiKeyBadge();
   });
   $('btn-close-settings').addEventListener('click', () => $('settings-modal').classList.remove('open'));
   $('btn-save-settings').addEventListener('click', async () => {
     const apiKey = $('inp-api-key').value.trim();
     const res = await fetch('/api/settings', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
+      headers: apiHeaders({ 'Content-Type': 'application/json' }),
       body: JSON.stringify({ apiKey })
     });
     const d = await safeReadJsonResponse(res);
     if (!res.ok) {
       $('settings-masked').textContent = d.error || t('keySaveError');
       return;
+    }
+    if (d.hostedByok || hostedMode) {
+      setByokKey(apiKey);
     }
     $('settings-masked').textContent = `${t('keySavedPrefix')} ${d.maskedKey}`;
     $('inp-api-key').value = '';

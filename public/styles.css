@@ -144,6 +144,43 @@ a:hover {
   padding: 22px 26px 56px;
 }
 
+/* Hosted Live Demo Banner */
+.hosted-demo-banner {
+  background: var(--bg-emerald-tint);
+  border: 1px solid var(--accent-emerald);
+  border-radius: var(--radius-lg);
+  padding: 15px 20px;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hosted-demo-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  flex: 1 1 380px;
+}
+
+.hosted-demo-text {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 500;
+  line-height: 1.62;
+  color: var(--ink-primary);
+}
+
+.hosted-demo-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 /* 2-Pillar Purpose Overview Strip */
 .mission-strip {
   background: var(--bg-card);

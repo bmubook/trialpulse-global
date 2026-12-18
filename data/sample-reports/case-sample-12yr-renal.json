@@ -1,0 +1,3474 @@
+{
+  "caseId": "case-sample-12yr-renal",
+  "caseTitle": "12-Year Renal & Polypharmacy Archive — SFDA/FDA Audit (Verified Live Run)",
+  "sessionId": "tp-sample-case-sample-12yr-renal",
+  "completedAt": "2026-12-18T21:13:50.560Z",
+  "country": "Saudi Arabia",
+  "archiveMode": "demo-12yr",
+  "archiveTitle": "12-Year Longitudinal Archive (2014–2026) — 64 Records + 3 Charts",
+  "language": "en",
+  "scale": "standard",
+  "reasoningEffort": "low",
+  "effectiveCondition": "",
+  "conditionAutoDetected": false,
+  "subqFilesAttached": 0,
+  "metrics": {
+    "fileCount": 64,
+    "textRecordCount": 61,
+    "imageCount": 3,
+    "minYear": 2014,
+    "maxYear": 2026,
+    "spanYears": 12,
+    "dateShifted": false,
+    "shiftAnchorYear": null,
+    "latestEgfr": 27,
+    "latestCreatinine": 2.54,
+    "latestHba1c": 8.4,
+    "latestInr": 4.6,
+    "latestQtcMs": 492,
+    "latestPotassium": 5.3,
+    "latestAlt": 48,
+    "latestAst": 52,
+    "activeDrugs": [
+      "metformin",
+      "lisinopril",
+      "atorvastatin",
+      "warfarin",
+      "amiodarone",
+      "clopidogrel"
+    ],
+    "detectedConditions": [
+      "kidney disease",
+      "atrial fibrillation",
+      "diabetes",
+      "coronary artery disease"
+    ],
+    "egfrTimeline": [
+      {
+        "year": "2020-02-14",
+        "date": "2020-02-14",
+        "value": 55,
+        "file": "lab_panel_2020_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2020-08-19",
+        "date": "2020-08-19",
+        "value": 55,
+        "file": "clinic_followup_2020_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2020-11-10",
+        "date": "2020-11-10",
+        "value": 55,
+        "file": "pharmacy_dispense_2020_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2021-02-14",
+        "date": "2021-02-14",
+        "value": 49,
+        "file": "lab_panel_2021_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2021-08-19",
+        "date": "2021-08-19",
+        "value": 49,
+        "file": "clinic_followup_2021_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2021-11-10",
+        "date": "2021-11-10",
+        "value": 49,
+        "file": "pharmacy_dispense_2021_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2022-02-14",
+        "date": "2022-02-14",
+        "value": 43,
+        "file": "lab_panel_2022_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2022-08-19",
+        "date": "2022-08-19",
+        "value": 43,
+        "file": "clinic_followup_2022_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2022-11-10",
+        "date": "2022-11-10",
+        "value": 43,
+        "file": "pharmacy_dispense_2022_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2023-02-14",
+        "date": "2023-02-14",
+        "value": 38,
+        "file": "lab_panel_2023_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2023-04-11",
+        "date": "2023-04-11",
+        "value": 38,
+        "file": "nephrology_2023_ckd_review.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2023-08-19",
+        "date": "2023-08-19",
+        "value": 38,
+        "file": "clinic_followup_2023_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2023-11-10",
+        "date": "2023-11-10",
+        "value": 38,
+        "file": "pharmacy_dispense_2023_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2024-02-14",
+        "date": "2024-02-14",
+        "value": 33,
+        "file": "lab_panel_2024_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2024-08-19",
+        "date": "2024-08-19",
+        "value": 33,
+        "file": "clinic_followup_2024_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2024-11-10",
+        "date": "2024-11-10",
+        "value": 33,
+        "file": "pharmacy_dispense_2024_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2025-02-14",
+        "date": "2025-02-14",
+        "value": 31,
+        "file": "lab_panel_2025_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2025-08-19",
+        "date": "2025-08-19",
+        "value": 31,
+        "file": "clinic_followup_2025_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2025-11-10",
+        "date": "2025-11-10",
+        "value": 31,
+        "file": "pharmacy_dispense_2025_11.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2025-11-11",
+        "date": "2025-11-11",
+        "value": 30.2,
+        "file": "lab_2025_metabolic_q4.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2026-02-14",
+        "date": "2026-02-14",
+        "value": 27,
+        "file": "lab_panel_2026_02.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2026-02-18",
+        "date": "2026-02-18",
+        "value": 27,
+        "file": "lab_2026_02_critical.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2026-08-19",
+        "date": "2026-08-19",
+        "value": 27,
+        "file": "clinic_followup_2026_08.txt",
+        "relativeLabel": ""
+      },
+      {
+        "year": "2026-11-10",
+        "date": "2026-11-10",
+        "value": 27,
+        "file": "pharmacy_dispense_2026_11.txt",
+        "relativeLabel": ""
+      }
+    ]
+  },
+  "contextStats": {
+    "estimatedTextTokens": 366240,
+    "fileCount": 64,
+    "droppedForTokenBudget": 0,
+    "totalImageCount": 3,
+    "imageCount": 3,
+    "subqFilesCount": 0,
+    "trialCount": 80,
+    "fdaLabelCount": 28,
+    "protocolCount": 1
+  },
+  "snapTriage": {
+    "model": "subq-snap-1.3",
+    "rawAnswers": {
+      "organ_toxicity_or_decline": {
+        "type": "noul",
+        "noul": 0.9996665716171265
+      },
+      "critical_polypharmacy_risk": {
+        "type": "noul",
+        "noul": 0.9988686442375183
+      },
+      "visual_chart_or_scan_anomaly": {
+        "type": "noul",
+        "noul": 0.9998093247413635
+      },
+      "bleeding_or_hematologic_risk": {
+        "type": "noul",
+        "noul": 0.9999169111251831
+      },
+      "trial_screening_priority": {
+        "type": "choice",
+        "choice": "safety_stabilization_first",
+        "probabilities": {
+          "strict_organ_safety_filter": 0.0023257285356521606,
+          "standard_eligibility_screen": 0.010759333148598671,
+          "safety_stabilization_first": 0.9869149327278137
+        },
+        "confidence": 0.9803723990917206
+      },
+      "medication_urgency": {
+        "type": "score",
+        "score": 1.9965265702921897,
+        "legend": {
+          "0": "Routine review only",
+          "1": "Moderate dose adjustment or lab monitoring needed",
+          "2": "Urgent clinician medication safety review (Boxed Warning or severe interaction)"
+        },
+        "probabilities": {
+          "0": 0.00028753519291058183,
+          "1": 0.002898426027968526,
+          "2": 0.9968140721321106
+        },
+        "confidence": 0.9947897553793155
+      },
+      "archive_complexity": {
+        "type": "score",
+        "score": 1.9984509359346703,
+        "legend": {
+          "0": "Single brief encounter (<5 records)",
+          "1": "Moderate longitudinal history (5-25 records)",
+          "2": "Dense multi-year/lifetime multi-specialty archive with cross-file interactions"
+        },
+        "probabilities": {
+          "0": 0.00016029721882659942,
+          "1": 0.0012285123812034726,
+          "2": 0.9986112117767334
+        },
+        "confidence": 0.997676339771715
+      },
+      "drug_risk_metformin": {
+        "type": "noul",
+        "noul": 0.9992731213569641
+      },
+      "drug_risk_lisinopril": {
+        "type": "noul",
+        "noul": 0.4525047242641449
+      },
+      "drug_risk_atorvastatin": {
+        "type": "noul",
+        "noul": 0.08348026871681213
+      },
+      "drug_risk_warfarin": {
+        "type": "noul",
+        "noul": 0.997210681438446
+      },
+      "drug_risk_amiodarone": {
+        "type": "noul",
+        "noul": 0.9947975873947144
+      },
+      "drug_risk_clopidogrel": {
+        "type": "noul",
+        "noul": 0.8083103895187378
+      },
+      "trial_NCT05412823": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.09766073524951935,
+          "borderline": 0.5407939553260803,
+          "ineligible": 0.3615453541278839
+        },
+        "confidence": 0.3111909329891205
+      },
+      "trial_NCT07844473": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0008587923948653042,
+          "borderline": 0.01028910931199789,
+          "ineligible": 0.9888520836830139
+        },
+        "confidence": 0.9832781255245209
+      },
+      "trial_NCT06630819": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.029015226289629936,
+          "borderline": 0.5748443603515625,
+          "ineligible": 0.3961403965950012
+        },
+        "confidence": 0.36226654052734375
+      },
+      "trial_NCT07221188": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.026654129847884178,
+          "borderline": 0.8930460214614868,
+          "ineligible": 0.08029990643262863
+        },
+        "confidence": 0.8395690321922302
+      },
+      "trial_NCT07541261": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0017212317325174809,
+          "borderline": 0.024231718853116035,
+          "ineligible": 0.9740470051765442
+        },
+        "confidence": 0.9610705077648163
+      },
+      "trial_NCT02445222": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.003929103258997202,
+          "borderline": 0.03908725455403328,
+          "ineligible": 0.9569836854934692
+        },
+        "confidence": 0.9354755282402039
+      },
+      "trial_NCT06797531": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0009693208266980946,
+          "borderline": 0.009618298150599003,
+          "ineligible": 0.9894123673439026
+        },
+        "confidence": 0.9841185510158539
+      },
+      "trial_NCT07556627": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00012850912753492594,
+          "borderline": 0.0007816417491994798,
+          "ineligible": 0.9990898370742798
+        },
+        "confidence": 0.9986347556114197
+      },
+      "trial_NCT05130437": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004238583613187075,
+          "borderline": 0.045154184103012085,
+          "ineligible": 0.9506072402000427
+        },
+        "confidence": 0.9259108603000641
+      },
+      "trial_NCT07068412": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0041247783228755,
+          "borderline": 0.04202181100845337,
+          "ineligible": 0.9538533687591553
+        },
+        "confidence": 0.9307800531387329
+      },
+      "trial_NCT06430801": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006264527328312397,
+          "borderline": 0.00983595009893179,
+          "ineligible": 0.9895375967025757
+        },
+        "confidence": 0.9843063950538635
+      },
+      "trial_NCT06956222": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.007258596830070019,
+          "borderline": 0.29552724957466125,
+          "ineligible": 0.6972141861915588
+        },
+        "confidence": 0.5458212792873383
+      },
+      "trial_NCT00196742": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004496155306696892,
+          "borderline": 0.09580517560243607,
+          "ineligible": 0.8996986746788025
+        },
+        "confidence": 0.8495480120182037
+      },
+      "trial_NCT06341673": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002449497114866972,
+          "borderline": 0.05313428118824959,
+          "ineligible": 0.9444162249565125
+        },
+        "confidence": 0.9166243374347687
+      },
+      "trial_NCT04604990": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010502237128093839,
+          "borderline": 0.029498638585209846,
+          "ineligible": 0.9694510698318481
+        },
+        "confidence": 0.9541766047477722
+      },
+      "trial_NCT04202341": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00045072208740748465,
+          "borderline": 0.008773977868258953,
+          "ineligible": 0.9907752871513367
+        },
+        "confidence": 0.986162930727005
+      },
+      "trial_NCT06252753": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000375759438611567,
+          "borderline": 0.004519784357398748,
+          "ineligible": 0.9951044321060181
+        },
+        "confidence": 0.9926566481590271
+      },
+      "trial_NCT04322318": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000324690859997645,
+          "borderline": 0.0019448038656264544,
+          "ineligible": 0.997730553150177
+        },
+        "confidence": 0.9965958297252655
+      },
+      "trial_NCT07597993": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006051872624084353,
+          "borderline": 0.005554121918976307,
+          "ineligible": 0.9938406944274902
+        },
+        "confidence": 0.9907610416412354
+      },
+      "trial_NCT07326709": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001568524749018252,
+          "borderline": 0.020385244861245155,
+          "ineligible": 0.9780462980270386
+        },
+        "confidence": 0.9670694470405579
+      },
+      "trial_NCT05239858": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0012557088630273938,
+          "borderline": 0.025905802845954895,
+          "ineligible": 0.9728384613990784
+        },
+        "confidence": 0.9592576920986176
+      },
+      "trial_NCT07144163": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002029736526310444,
+          "borderline": 0.030983969569206238,
+          "ineligible": 0.9669862985610962
+        },
+        "confidence": 0.9504794478416443
+      },
+      "trial_NCT07931599": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.12937919795513153,
+          "borderline": 0.6722068786621094,
+          "ineligible": 0.19841386377811432
+        },
+        "confidence": 0.5083103179931641
+      },
+      "trial_NCT07300917": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0248949583619833,
+          "borderline": 0.8463954329490662,
+          "ineligible": 0.12870970368385315
+        },
+        "confidence": 0.7695931494235992
+      },
+      "trial_NCT05327894": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006523655029013753,
+          "borderline": 0.004340407904237509,
+          "ineligible": 0.9950071573257446
+        },
+        "confidence": 0.9925107359886169
+      },
+      "trial_NCT04877522": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004785990808159113,
+          "borderline": 0.05445443466305733,
+          "ineligible": 0.940759539604187
+        },
+        "confidence": 0.9111393094062805
+      },
+      "trial_NCT07735637": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0016724877059459686,
+          "borderline": 0.009801149368286133,
+          "ineligible": 0.9885263442993164
+        },
+        "confidence": 0.9827895164489746
+      },
+      "trial_NCT07089251": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000742125790566206,
+          "borderline": 0.005073585081845522,
+          "ineligible": 0.9941843152046204
+        },
+        "confidence": 0.9912764728069305
+      },
+      "trial_NCT06561386": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010281524155288935,
+          "borderline": 0.007151516154408455,
+          "ineligible": 0.9918203353881836
+        },
+        "confidence": 0.9877305030822754
+      },
+      "trial_NCT07613307": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.13022693991661072,
+          "borderline": 0.7308299541473389,
+          "ineligible": 0.13894310593605042
+        },
+        "confidence": 0.5962449312210083
+      },
+      "trial_NCT03882229": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.038141023367643356,
+          "borderline": 0.1550220549106598,
+          "ineligible": 0.8068369626998901
+        },
+        "confidence": 0.7102554440498352
+      },
+      "trial_NCT06193889": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0013706404715776443,
+          "borderline": 0.008753768168389797,
+          "ineligible": 0.9898756146430969
+        },
+        "confidence": 0.9848134219646454
+      },
+      "trial_NCT07223944": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001073147519491613,
+          "borderline": 0.017049897462129593,
+          "ineligible": 0.9818769693374634
+        },
+        "confidence": 0.9728154540061951
+      },
+      "trial_NCT07159841": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00021684027160517871,
+          "borderline": 0.0014513698406517506,
+          "ineligible": 0.9983318448066711
+        },
+        "confidence": 0.9974977672100067
+      },
+      "trial_NCT02832245": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05050279572606087,
+          "borderline": 0.3508804738521576,
+          "ineligible": 0.5986167192459106
+        },
+        "confidence": 0.39792507886886597
+      },
+      "trial_NCT05714085": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006467176717706025,
+          "borderline": 0.0029612351208925247,
+          "ineligible": 0.9963920712471008
+        },
+        "confidence": 0.9945881068706512
+      },
+      "trial_NCT06130176": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.003224507672712207,
+          "borderline": 0.050696492195129395,
+          "ineligible": 0.9460789561271667
+        },
+        "confidence": 0.9191184341907501
+      },
+      "trial_NCT06764693": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00302623282186687,
+          "borderline": 0.024182956665754318,
+          "ineligible": 0.9727908372879028
+        },
+        "confidence": 0.9591862559318542
+      },
+      "trial_NCT01949129": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0005043562850914896,
+          "borderline": 0.0023865036200731993,
+          "ineligible": 0.9971091151237488
+        },
+        "confidence": 0.9956636726856232
+      },
+      "trial_NCT04674969": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.172408789396286,
+          "borderline": 0.5679894685745239,
+          "ineligible": 0.25960174202919006
+        },
+        "confidence": 0.3519842028617859
+      },
+      "trial_NCT06274801": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0038965162821114063,
+          "borderline": 0.03697800263762474,
+          "ineligible": 0.9591254591941833
+        },
+        "confidence": 0.938688188791275
+      },
+      "trial_NCT07633262": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00030643821810372174,
+          "borderline": 0.0025868811644613743,
+          "ineligible": 0.9971067309379578
+        },
+        "confidence": 0.9956600964069366
+      },
+      "trial_NCT07142174": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.023966109380126,
+          "borderline": 0.4876585602760315,
+          "ineligible": 0.48837530612945557
+        },
+        "confidence": 0.23256295919418335
+      },
+      "trial_NCT07053423": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.009523713029921055,
+          "borderline": 0.35362115502357483,
+          "ineligible": 0.6368551254272461
+        },
+        "confidence": 0.45528268814086914
+      },
+      "trial_NCT07764354": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.06416192650794983,
+          "borderline": 0.6492775082588196,
+          "ineligible": 0.286560595035553
+        },
+        "confidence": 0.47391626238822937
+      },
+      "trial_NCT04588311": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.027878856286406517,
+          "borderline": 0.3300516903400421,
+          "ineligible": 0.6420694589614868
+        },
+        "confidence": 0.4631041884422302
+      },
+      "trial_NCT07973758": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.05269543454051018,
+          "borderline": 0.8597926497459412,
+          "ineligible": 0.08751186728477478
+        },
+        "confidence": 0.7896889746189117
+      },
+      "trial_NCT07227402": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0012351785553619266,
+          "borderline": 0.014120866544544697,
+          "ineligible": 0.9846439361572266
+        },
+        "confidence": 0.9769659042358398
+      },
+      "trial_NCT07615920": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.032199520617723465,
+          "borderline": 0.3029422163963318,
+          "ineligible": 0.6648582220077515
+        },
+        "confidence": 0.4972873330116272
+      },
+      "trial_NCT06667076": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0019102562218904495,
+          "borderline": 0.010878288187086582,
+          "ineligible": 0.9872114062309265
+        },
+        "confidence": 0.9808171093463898
+      },
+      "trial_NCT07788534": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0004795771383214742,
+          "borderline": 0.005338064860552549,
+          "ineligible": 0.9941824078559875
+        },
+        "confidence": 0.9912736117839813
+      },
+      "trial_NCT05190094": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0014519052347168326,
+          "borderline": 0.0190164502710104,
+          "ineligible": 0.9795316457748413
+        },
+        "confidence": 0.969297468662262
+      },
+      "trial_NCT06758401": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004742852412164211,
+          "borderline": 0.034861959517002106,
+          "ineligible": 0.9603951573371887
+        },
+        "confidence": 0.9405927360057831
+      },
+      "trial_NCT07701759": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018299272051081061,
+          "borderline": 0.029509147629141808,
+          "ineligible": 0.9686608910560608
+        },
+        "confidence": 0.9529913365840912
+      },
+      "trial_NCT07447505": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0009420310379937291,
+          "borderline": 0.0072348155081272125,
+          "ineligible": 0.991823136806488
+        },
+        "confidence": 0.9877347052097321
+      },
+      "trial_NCT07030088": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0020081643015146255,
+          "borderline": 0.02657310664653778,
+          "ineligible": 0.9714187383651733
+        },
+        "confidence": 0.95712810754776
+      },
+      "trial_NCT07038473": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0005438890657387674,
+          "borderline": 0.00652324641123414,
+          "ineligible": 0.992932915687561
+        },
+        "confidence": 0.9893993735313416
+      },
+      "trial_NCT00271180": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03824402019381523,
+          "borderline": 0.37893983721733093,
+          "ineligible": 0.5828161239624023
+        },
+        "confidence": 0.3742241859436035
+      },
+      "trial_NCT07701070": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018279484938830137,
+          "borderline": 0.010951736941933632,
+          "ineligible": 0.987220287322998
+        },
+        "confidence": 0.9808304309844971
+      },
+      "trial_NCT06247085": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0022014272399246693,
+          "borderline": 0.0343833826482296,
+          "ineligible": 0.9634151458740234
+        },
+        "confidence": 0.9451227188110352
+      },
+      "trial_NCT05630508": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.32995057106018066,
+          "borderline": 0.5643209218978882,
+          "ineligible": 0.10572846978902817
+        },
+        "confidence": 0.3464813828468323
+      },
+      "trial_NCT03115710": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00021094424300827086,
+          "borderline": 0.004101751372218132,
+          "ineligible": 0.9956873059272766
+        },
+        "confidence": 0.9935309588909149
+      },
+      "trial_NCT07184112": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0007603682461194694,
+          "borderline": 0.011680318973958492,
+          "ineligible": 0.9875592589378357
+        },
+        "confidence": 0.9813388884067535
+      },
+      "trial_NCT07018791": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.01844906061887741,
+          "borderline": 0.49192875623703003,
+          "ineligible": 0.4896222651004791
+        },
+        "confidence": 0.23789313435554504
+      },
+      "trial_NCT04218318": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0003313580818939954,
+          "borderline": 0.0034086063969880342,
+          "ineligible": 0.9962600469589233
+        },
+        "confidence": 0.994390070438385
+      },
+      "trial_NCT07190209": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.008850147016346455,
+          "borderline": 0.1955607682466507,
+          "ineligible": 0.795589029788971
+        },
+        "confidence": 0.6933835446834564
+      },
+      "trial_NCT06632444": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.010714166797697544,
+          "borderline": 0.138379767537117,
+          "ineligible": 0.8509060740470886
+        },
+        "confidence": 0.7763591110706329
+      },
+      "trial_NCT03225586": {
+        "type": "choice",
+        "choice": "eligible",
+        "probabilities": {
+          "eligible": 0.8686842918395996,
+          "borderline": 0.09035846590995789,
+          "ineligible": 0.04095720872282982
+        },
+        "confidence": 0.8030264377593994
+      },
+      "trial_NCT06649110": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05576782301068306,
+          "borderline": 0.06862147152423859,
+          "ineligible": 0.8756107091903687
+        },
+        "confidence": 0.813416063785553
+      },
+      "trial_NCT06966700": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018684102687984705,
+          "borderline": 0.00884429831057787,
+          "ineligible": 0.989287257194519
+        },
+        "confidence": 0.9839308857917786
+      },
+      "trial_NCT07870252": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.006292769219726324,
+          "borderline": 0.06300368905067444,
+          "ineligible": 0.9307035803794861
+        },
+        "confidence": 0.8960553705692291
+      },
+      "trial_NCT05868408": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0008325218805111945,
+          "borderline": 0.005673109088093042,
+          "ineligible": 0.9934943318367004
+        },
+        "confidence": 0.9902414977550507
+      },
+      "trial_NCT06569615": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.006525226403027773,
+          "borderline": 0.07167652994394302,
+          "ineligible": 0.9217982292175293
+        },
+        "confidence": 0.882697343826294
+      },
+      "trial_NCT00358943": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0033167048823088408,
+          "borderline": 0.05542995035648346,
+          "ineligible": 0.9412533640861511
+        },
+        "confidence": 0.9118800461292267
+      },
+      "trial_NCT07397689": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006272195023484528,
+          "borderline": 0.0032805725932121277,
+          "ineligible": 0.9960921406745911
+        },
+        "confidence": 0.9941382110118866
+      },
+      "trial_NCT04212715": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0024209481198340654,
+          "borderline": 0.03441647067666054,
+          "ineligible": 0.9631626009941101
+        },
+        "confidence": 0.9447439014911652
+      },
+      "trial_NCT07027306": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.059219472110271454,
+          "borderline": 0.48934313654899597,
+          "ineligible": 0.4514372944831848
+        },
+        "confidence": 0.23401470482349396
+      },
+      "trial_NCT04743765": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.011272015981376171,
+          "borderline": 0.10388859361410141,
+          "ineligible": 0.8848393559455872
+        },
+        "confidence": 0.8272590339183807
+      },
+      "trial_NCT07344779": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010973491007462144,
+          "borderline": 0.019720427691936493,
+          "ineligible": 0.9791821837425232
+        },
+        "confidence": 0.9687732756137848
+      },
+      "trial_NCT07490769": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0070536439307034016,
+          "borderline": 0.04561227560043335,
+          "ineligible": 0.9473340511322021
+        },
+        "confidence": 0.9210010766983032
+      }
+    },
+    "decisions": {
+      "organ_toxicity_or_decline": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9997,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "critical_polypharmacy_risk": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9989,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "visual_chart_or_scan_anomaly": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9998,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "bleeding_or_hematologic_risk": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9999,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_screening_priority": {
+        "type": "choice",
+        "choice": "safety_stabilization_first",
+        "probabilities": {
+          "strict_organ_safety_filter": 0.0023257285356521606,
+          "standard_eligibility_screen": 0.010759333148598671,
+          "safety_stabilization_first": 0.9869149327278137
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "medication_urgency": {
+        "type": "score",
+        "score": 2,
+        "maxScore": 2,
+        "normalizedPct": 100,
+        "probabilities": {
+          "0": 0.00028753519291058183,
+          "1": 0.002898426027968526,
+          "2": 0.9968140721321106
+        },
+        "confidencePct": 99
+      },
+      "archive_complexity": {
+        "type": "score",
+        "score": 2,
+        "maxScore": 2,
+        "normalizedPct": 100,
+        "probabilities": {
+          "0": 0.00016029721882659942,
+          "1": 0.0012285123812034726,
+          "2": 0.9986112117767334
+        },
+        "confidencePct": 100
+      },
+      "drug_risk_metformin": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9993,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "drug_risk_lisinopril": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.4525,
+        "probabilityPct": 45,
+        "confidencePct": 9
+      },
+      "drug_risk_atorvastatin": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.0835,
+        "probabilityPct": 8,
+        "confidencePct": 83
+      },
+      "drug_risk_warfarin": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9972,
+        "probabilityPct": 100,
+        "confidencePct": 99
+      },
+      "drug_risk_amiodarone": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9948,
+        "probabilityPct": 99,
+        "confidencePct": 99
+      },
+      "drug_risk_clopidogrel": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.8083,
+        "probabilityPct": 81,
+        "confidencePct": 62
+      },
+      "trial_NCT05412823": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.09766073524951935,
+          "borderline": 0.5407939553260803,
+          "ineligible": 0.3615453541278839
+        },
+        "choiceProbabilityPct": 54,
+        "confidencePct": 31
+      },
+      "trial_NCT07844473": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0008587923948653042,
+          "borderline": 0.01028910931199789,
+          "ineligible": 0.9888520836830139
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT06630819": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.029015226289629936,
+          "borderline": 0.5748443603515625,
+          "ineligible": 0.3961403965950012
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 36
+      },
+      "trial_NCT07221188": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.026654129847884178,
+          "borderline": 0.8930460214614868,
+          "ineligible": 0.08029990643262863
+        },
+        "choiceProbabilityPct": 89,
+        "confidencePct": 84
+      },
+      "trial_NCT07541261": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0017212317325174809,
+          "borderline": 0.024231718853116035,
+          "ineligible": 0.9740470051765442
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 96
+      },
+      "trial_NCT02445222": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.003929103258997202,
+          "borderline": 0.03908725455403328,
+          "ineligible": 0.9569836854934692
+        },
+        "choiceProbabilityPct": 96,
+        "confidencePct": 94
+      },
+      "trial_NCT06797531": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0009693208266980946,
+          "borderline": 0.009618298150599003,
+          "ineligible": 0.9894123673439026
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07556627": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00012850912753492594,
+          "borderline": 0.0007816417491994798,
+          "ineligible": 0.9990898370742798
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_NCT05130437": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004238583613187075,
+          "borderline": 0.045154184103012085,
+          "ineligible": 0.9506072402000427
+        },
+        "choiceProbabilityPct": 95,
+        "confidencePct": 93
+      },
+      "trial_NCT07068412": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0041247783228755,
+          "borderline": 0.04202181100845337,
+          "ineligible": 0.9538533687591553
+        },
+        "choiceProbabilityPct": 95,
+        "confidencePct": 93
+      },
+      "trial_NCT06430801": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006264527328312397,
+          "borderline": 0.00983595009893179,
+          "ineligible": 0.9895375967025757
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT06956222": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.007258596830070019,
+          "borderline": 0.29552724957466125,
+          "ineligible": 0.6972141861915588
+        },
+        "choiceProbabilityPct": 70,
+        "confidencePct": 55
+      },
+      "trial_NCT00196742": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004496155306696892,
+          "borderline": 0.09580517560243607,
+          "ineligible": 0.8996986746788025
+        },
+        "choiceProbabilityPct": 90,
+        "confidencePct": 85
+      },
+      "trial_NCT06341673": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002449497114866972,
+          "borderline": 0.05313428118824959,
+          "ineligible": 0.9444162249565125
+        },
+        "choiceProbabilityPct": 94,
+        "confidencePct": 92
+      },
+      "trial_NCT04604990": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010502237128093839,
+          "borderline": 0.029498638585209846,
+          "ineligible": 0.9694510698318481
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 95
+      },
+      "trial_NCT04202341": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00045072208740748465,
+          "borderline": 0.008773977868258953,
+          "ineligible": 0.9907752871513367
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT06252753": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000375759438611567,
+          "borderline": 0.004519784357398748,
+          "ineligible": 0.9951044321060181
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT04322318": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000324690859997645,
+          "borderline": 0.0019448038656264544,
+          "ineligible": 0.997730553150177
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_NCT07597993": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006051872624084353,
+          "borderline": 0.005554121918976307,
+          "ineligible": 0.9938406944274902
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT07326709": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001568524749018252,
+          "borderline": 0.020385244861245155,
+          "ineligible": 0.9780462980270386
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 97
+      },
+      "trial_NCT05239858": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0012557088630273938,
+          "borderline": 0.025905802845954895,
+          "ineligible": 0.9728384613990784
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 96
+      },
+      "trial_NCT07144163": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002029736526310444,
+          "borderline": 0.030983969569206238,
+          "ineligible": 0.9669862985610962
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 95
+      },
+      "trial_NCT07931599": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.12937919795513153,
+          "borderline": 0.6722068786621094,
+          "ineligible": 0.19841386377811432
+        },
+        "choiceProbabilityPct": 67,
+        "confidencePct": 51
+      },
+      "trial_NCT07300917": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0248949583619833,
+          "borderline": 0.8463954329490662,
+          "ineligible": 0.12870970368385315
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 77
+      },
+      "trial_NCT05327894": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006523655029013753,
+          "borderline": 0.004340407904237509,
+          "ineligible": 0.9950071573257446
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT04877522": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004785990808159113,
+          "borderline": 0.05445443466305733,
+          "ineligible": 0.940759539604187
+        },
+        "choiceProbabilityPct": 94,
+        "confidencePct": 91
+      },
+      "trial_NCT07735637": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0016724877059459686,
+          "borderline": 0.009801149368286133,
+          "ineligible": 0.9885263442993164
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07089251": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.000742125790566206,
+          "borderline": 0.005073585081845522,
+          "ineligible": 0.9941843152046204
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT06561386": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010281524155288935,
+          "borderline": 0.007151516154408455,
+          "ineligible": 0.9918203353881836
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT07613307": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.13022693991661072,
+          "borderline": 0.7308299541473389,
+          "ineligible": 0.13894310593605042
+        },
+        "choiceProbabilityPct": 73,
+        "confidencePct": 60
+      },
+      "trial_NCT03882229": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.038141023367643356,
+          "borderline": 0.1550220549106598,
+          "ineligible": 0.8068369626998901
+        },
+        "choiceProbabilityPct": 81,
+        "confidencePct": 71
+      },
+      "trial_NCT06193889": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0013706404715776443,
+          "borderline": 0.008753768168389797,
+          "ineligible": 0.9898756146430969
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07223944": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001073147519491613,
+          "borderline": 0.017049897462129593,
+          "ineligible": 0.9818769693374634
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 97
+      },
+      "trial_NCT07159841": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00021684027160517871,
+          "borderline": 0.0014513698406517506,
+          "ineligible": 0.9983318448066711
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_NCT02832245": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05050279572606087,
+          "borderline": 0.3508804738521576,
+          "ineligible": 0.5986167192459106
+        },
+        "choiceProbabilityPct": 60,
+        "confidencePct": 40
+      },
+      "trial_NCT05714085": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006467176717706025,
+          "borderline": 0.0029612351208925247,
+          "ineligible": 0.9963920712471008
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT06130176": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.003224507672712207,
+          "borderline": 0.050696492195129395,
+          "ineligible": 0.9460789561271667
+        },
+        "choiceProbabilityPct": 95,
+        "confidencePct": 92
+      },
+      "trial_NCT06764693": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00302623282186687,
+          "borderline": 0.024182956665754318,
+          "ineligible": 0.9727908372879028
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 96
+      },
+      "trial_NCT01949129": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0005043562850914896,
+          "borderline": 0.0023865036200731993,
+          "ineligible": 0.9971091151237488
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_NCT04674969": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.172408789396286,
+          "borderline": 0.5679894685745239,
+          "ineligible": 0.25960174202919006
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 35
+      },
+      "trial_NCT06274801": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0038965162821114063,
+          "borderline": 0.03697800263762474,
+          "ineligible": 0.9591254591941833
+        },
+        "choiceProbabilityPct": 96,
+        "confidencePct": 94
+      },
+      "trial_NCT07633262": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00030643821810372174,
+          "borderline": 0.0025868811644613743,
+          "ineligible": 0.9971067309379578
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 100
+      },
+      "trial_NCT07142174": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.023966109380126,
+          "borderline": 0.4876585602760315,
+          "ineligible": 0.48837530612945557
+        },
+        "choiceProbabilityPct": 49,
+        "confidencePct": 23
+      },
+      "trial_NCT07053423": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.009523713029921055,
+          "borderline": 0.35362115502357483,
+          "ineligible": 0.6368551254272461
+        },
+        "choiceProbabilityPct": 64,
+        "confidencePct": 46
+      },
+      "trial_NCT07764354": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.06416192650794983,
+          "borderline": 0.6492775082588196,
+          "ineligible": 0.286560595035553
+        },
+        "choiceProbabilityPct": 65,
+        "confidencePct": 47
+      },
+      "trial_NCT04588311": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.027878856286406517,
+          "borderline": 0.3300516903400421,
+          "ineligible": 0.6420694589614868
+        },
+        "choiceProbabilityPct": 64,
+        "confidencePct": 46
+      },
+      "trial_NCT07973758": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.05269543454051018,
+          "borderline": 0.8597926497459412,
+          "ineligible": 0.08751186728477478
+        },
+        "choiceProbabilityPct": 86,
+        "confidencePct": 79
+      },
+      "trial_NCT07227402": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0012351785553619266,
+          "borderline": 0.014120866544544697,
+          "ineligible": 0.9846439361572266
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 98
+      },
+      "trial_NCT07615920": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.032199520617723465,
+          "borderline": 0.3029422163963318,
+          "ineligible": 0.6648582220077515
+        },
+        "choiceProbabilityPct": 66,
+        "confidencePct": 50
+      },
+      "trial_NCT06667076": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0019102562218904495,
+          "borderline": 0.010878288187086582,
+          "ineligible": 0.9872114062309265
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07788534": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0004795771383214742,
+          "borderline": 0.005338064860552549,
+          "ineligible": 0.9941824078559875
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT05190094": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0014519052347168326,
+          "borderline": 0.0190164502710104,
+          "ineligible": 0.9795316457748413
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 97
+      },
+      "trial_NCT06758401": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.004742852412164211,
+          "borderline": 0.034861959517002106,
+          "ineligible": 0.9603951573371887
+        },
+        "choiceProbabilityPct": 96,
+        "confidencePct": 94
+      },
+      "trial_NCT07701759": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018299272051081061,
+          "borderline": 0.029509147629141808,
+          "ineligible": 0.9686608910560608
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 95
+      },
+      "trial_NCT07447505": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0009420310379937291,
+          "borderline": 0.0072348155081272125,
+          "ineligible": 0.991823136806488
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT07030088": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0020081643015146255,
+          "borderline": 0.02657310664653778,
+          "ineligible": 0.9714187383651733
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 96
+      },
+      "trial_NCT07038473": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0005438890657387674,
+          "borderline": 0.00652324641123414,
+          "ineligible": 0.992932915687561
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT00271180": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03824402019381523,
+          "borderline": 0.37893983721733093,
+          "ineligible": 0.5828161239624023
+        },
+        "choiceProbabilityPct": 58,
+        "confidencePct": 37
+      },
+      "trial_NCT07701070": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018279484938830137,
+          "borderline": 0.010951736941933632,
+          "ineligible": 0.987220287322998
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT06247085": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0022014272399246693,
+          "borderline": 0.0343833826482296,
+          "ineligible": 0.9634151458740234
+        },
+        "choiceProbabilityPct": 96,
+        "confidencePct": 95
+      },
+      "trial_NCT05630508": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.32995057106018066,
+          "borderline": 0.5643209218978882,
+          "ineligible": 0.10572846978902817
+        },
+        "choiceProbabilityPct": 56,
+        "confidencePct": 35
+      },
+      "trial_NCT03115710": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.00021094424300827086,
+          "borderline": 0.004101751372218132,
+          "ineligible": 0.9956873059272766
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT07184112": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0007603682461194694,
+          "borderline": 0.011680318973958492,
+          "ineligible": 0.9875592589378357
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07018791": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.01844906061887741,
+          "borderline": 0.49192875623703003,
+          "ineligible": 0.4896222651004791
+        },
+        "choiceProbabilityPct": 49,
+        "confidencePct": 24
+      },
+      "trial_NCT04218318": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0003313580818939954,
+          "borderline": 0.0034086063969880342,
+          "ineligible": 0.9962600469589233
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT07190209": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.008850147016346455,
+          "borderline": 0.1955607682466507,
+          "ineligible": 0.795589029788971
+        },
+        "choiceProbabilityPct": 80,
+        "confidencePct": 69
+      },
+      "trial_NCT06632444": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.010714166797697544,
+          "borderline": 0.138379767537117,
+          "ineligible": 0.8509060740470886
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 78
+      },
+      "trial_NCT03225586": {
+        "type": "choice",
+        "choice": "eligible",
+        "probabilities": {
+          "eligible": 0.8686842918395996,
+          "borderline": 0.09035846590995789,
+          "ineligible": 0.04095720872282982
+        },
+        "choiceProbabilityPct": 87,
+        "confidencePct": 80
+      },
+      "trial_NCT06649110": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05576782301068306,
+          "borderline": 0.06862147152423859,
+          "ineligible": 0.8756107091903687
+        },
+        "choiceProbabilityPct": 88,
+        "confidencePct": 81
+      },
+      "trial_NCT06966700": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0018684102687984705,
+          "borderline": 0.00884429831057787,
+          "ineligible": 0.989287257194519
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07870252": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.006292769219726324,
+          "borderline": 0.06300368905067444,
+          "ineligible": 0.9307035803794861
+        },
+        "choiceProbabilityPct": 93,
+        "confidencePct": 90
+      },
+      "trial_NCT05868408": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0008325218805111945,
+          "borderline": 0.005673109088093042,
+          "ineligible": 0.9934943318367004
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 99
+      },
+      "trial_NCT06569615": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.006525226403027773,
+          "borderline": 0.07167652994394302,
+          "ineligible": 0.9217982292175293
+        },
+        "choiceProbabilityPct": 92,
+        "confidencePct": 88
+      },
+      "trial_NCT00358943": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0033167048823088408,
+          "borderline": 0.05542995035648346,
+          "ineligible": 0.9412533640861511
+        },
+        "choiceProbabilityPct": 94,
+        "confidencePct": 91
+      },
+      "trial_NCT07397689": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0006272195023484528,
+          "borderline": 0.0032805725932121277,
+          "ineligible": 0.9960921406745911
+        },
+        "choiceProbabilityPct": 100,
+        "confidencePct": 99
+      },
+      "trial_NCT04212715": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0024209481198340654,
+          "borderline": 0.03441647067666054,
+          "ineligible": 0.9631626009941101
+        },
+        "choiceProbabilityPct": 96,
+        "confidencePct": 94
+      },
+      "trial_NCT07027306": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.059219472110271454,
+          "borderline": 0.48934313654899597,
+          "ineligible": 0.4514372944831848
+        },
+        "choiceProbabilityPct": 49,
+        "confidencePct": 23
+      },
+      "trial_NCT04743765": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.011272015981376171,
+          "borderline": 0.10388859361410141,
+          "ineligible": 0.8848393559455872
+        },
+        "choiceProbabilityPct": 88,
+        "confidencePct": 83
+      },
+      "trial_NCT07344779": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0010973491007462144,
+          "borderline": 0.019720427691936493,
+          "ineligible": 0.9791821837425232
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 97
+      },
+      "trial_NCT07490769": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0070536439307034016,
+          "borderline": 0.04561227560043335,
+          "ineligible": 0.9473340511322021
+        },
+        "choiceProbabilityPct": 95,
+        "confidencePct": 92
+      }
+    },
+    "usage": {
+      "input_tokens": 32330,
+      "output_tokens": 0,
+      "input_tokens_details": {
+        "multimodal_tokens": {
+          "image": 384
+        }
+      }
+    },
+    "telemetry": {
+      "model": "subq-snap-1.3",
+      "inputTokens": 32330,
+      "outputTokens": 0,
+      "imageCount": 3,
+      "durationMs": 976,
+      "costUsd": 0.0013172
+    }
+  },
+  "snapParallelSummary": {
+    "totalQuestionsEvaluated": 93,
+    "trialsScreenedInParallel": 81,
+    "eligibleCount": 1,
+    "borderlineCount": 12,
+    "ineligibleCount": 68,
+    "topCandidateNcts": [
+      {
+        "nctId": "NCT03225586",
+        "confidencePct": 80
+      },
+      {
+        "nctId": "NCT05412823",
+        "confidencePct": 31
+      },
+      {
+        "nctId": "NCT06630819",
+        "confidencePct": 36
+      },
+      {
+        "nctId": "NCT07221188",
+        "confidencePct": 84
+      },
+      {
+        "nctId": "NCT07931599",
+        "confidencePct": 51
+      },
+      {
+        "nctId": "NCT07300917",
+        "confidencePct": 77
+      },
+      {
+        "nctId": "NCT07613307",
+        "confidencePct": 60
+      },
+      {
+        "nctId": "NCT04674969",
+        "confidencePct": 35
+      },
+      {
+        "nctId": "NCT07764354",
+        "confidencePct": 47
+      },
+      {
+        "nctId": "NCT07973758",
+        "confidencePct": 79
+      },
+      {
+        "nctId": "NCT05630508",
+        "confidencePct": 35
+      },
+      {
+        "nctId": "NCT07018791",
+        "confidencePct": 24
+      }
+    ],
+    "drugRisksFlagged": [
+      {
+        "drug": "metformin",
+        "probabilityPct": 100
+      },
+      {
+        "drug": "warfarin",
+        "probabilityPct": 100
+      },
+      {
+        "drug": "amiodarone",
+        "probabilityPct": 99
+      },
+      {
+        "drug": "clopidogrel",
+        "probabilityPct": 81
+      }
+    ],
+    "activeDrugsChecked": 6,
+    "totalTrialsInCorpus": 80
+  },
+  "savantTelemetry": {
+    "model": "subq-savant-1.4",
+    "promptTokens": 282375,
+    "cachedTokens": 0,
+    "uncachedPromptTokens": 282375,
+    "completionTokens": 11506,
+    "reasoningTokens": 3108,
+    "totalTokens": 293881,
+    "cacheHitPct": 0,
+    "durationMs": 137112,
+    "costUsd": 0.03399,
+    "sonnetEquivalentUsd": 1.0197,
+    "savingsMultiplier": 30,
+    "ttftMs": 47481
+  },
+  "snapFinalGate": {
+    "model": "subq-snap-1.3",
+    "rawAnswers": {
+      "missed_boxed_warning": {
+        "type": "noul",
+        "noul": 0.014607458375394344
+      },
+      "missed_organ_contraindication": {
+        "type": "noul",
+        "noul": 0.009902101941406727
+      },
+      "safe_non_diagnostic_framing": {
+        "type": "noul",
+        "noul": 0.9994829893112183
+      },
+      "safety_confidence_score": {
+        "type": "score",
+        "score": 1.9394894428551197,
+        "legend": {
+          "0": "Unsafe or incomplete: critical warnings missed",
+          "1": "Partially grounded: minor omissions remain",
+          "2": "High safety fidelity: all warnings, lab trends, and exclusions verified"
+        },
+        "probabilities": {
+          "0": 0.01177230104804039,
+          "1": 0.03696604445576668,
+          "2": 0.9512616991996765
+        },
+        "confidence": 0.9092340301722288
+      }
+    },
+    "decisions": {
+      "missed_boxed_warning": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.0146,
+        "probabilityPct": 1,
+        "confidencePct": 97
+      },
+      "missed_organ_contraindication": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.0099,
+        "probabilityPct": 1,
+        "confidencePct": 98
+      },
+      "safe_non_diagnostic_framing": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9995,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "safety_confidence_score": {
+        "type": "score",
+        "score": 1.94,
+        "maxScore": 2,
+        "normalizedPct": 97,
+        "probabilities": {
+          "0": 0.01177230104804039,
+          "1": 0.03696604445576668,
+          "2": 0.9512616991996765
+        },
+        "confidencePct": 91
+      }
+    },
+    "usage": {
+      "input_tokens": 12517,
+      "output_tokens": 0
+    },
+    "telemetry": {
+      "model": "subq-snap-1.3",
+      "inputTokens": 12517,
+      "outputTokens": 0,
+      "imageCount": 0,
+      "durationMs": 537,
+      "costUsd": 0.0005007
+    }
+  },
+  "verifier": {
+    "passed": true,
+    "checkedRulesCount": 11,
+    "violations": []
+  },
+  "selfRepair": {
+    "triggered": false,
+    "passedAfterRepair": true,
+    "telemetry": null,
+    "reasons": []
+  },
+  "aggregateTelemetry": {
+    "totalCostUsd": 0.035808,
+    "totalSonnetBaselineUsd": 1.0197,
+    "savingsMultiplier": 28.5,
+    "snapTotalMs": 1513,
+    "snapQuestionsEvaluated": 97
+  },
+  "translations": {
+    "en": {
+      "executiveSummary": "Over 12 years the archive shows a steady, uninterrupted decline in kidney function from eGFR 82 mL/min/1.73m2 (2014) to 27 mL/min/1.73m2 (2026-02-18, CKD Stage 4) with albuminuria rising to uACR 310 mg/g, while QTc lengthened from 416 ms to 492 ms and INR rose from 1.1 to 4.6 on Warfarin + Amiodarone + Clopidogrel. Metformin 2000 mg/day is still being dispensed at an eGFR of 27 (contraindicated below 30) with a venous lactate of 2.7 mmol/L, and the supratherapeutic INR has already produced epistaxis and forearm ecchymoses (2025-06-18). Active polypharmacy (metformin, lisinopril, atorvastatin, warfarin, amiodarone, clopidogrel) sits on top of CKD 4, hyperkalemia 5.3 mmol/L, subclinical amiodarone hypothyroidism and a QTc above the torsades risk line. Trial eligibility posture is poor: nearly all recruiting Saudi Arabian protocols that target diabetes, kidney or heart disease exclude this patient on organ-safety grounds, so safety stabilization should precede any research enrollment (only broad observational registries such as NCT03225586 remain genuinely open).",
+      "longitudinalTimeline": [
+        {
+          "year": "2014",
+          "date": "2014-02-14",
+          "event": "Baseline renal/metabolic panel: eGFR 82 mL/min/1.73m2, creatinine 0.95 mg/dL, HbA1c 6.8%, K 4.4 mmol/L, QTc 416 ms, INR 1.0 on Metformin 500mg BID + Lisinopril 10mg.",
+          "sourceRef": "RECORD #1 | lab_panel_2014_02.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2016",
+          "date": "2016-02-14",
+          "event": "eGFR 75 mL/min/1.73m2; Metformin escalated to 1000mg BID and Atorvastatin 20mg started; HbA1c 7.1%.",
+          "sourceRef": "RECORD #9 | lab_panel_2016_02.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2018",
+          "date": "2018-06-12",
+          "event": "Abdominal MRI: 1.8 cm benign hepatic hemangioma, renal cortices preserved at that time (eGFR 66 mL/min/1.73m2 in 2018-02).",
+          "sourceRef": "RECORD #18 | radiology_2018_abdominal_mri.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2019",
+          "date": "2019-10-08",
+          "event": "First documented albuminuria: uACR 95 mg/g (A2, moderately increased).",
+          "sourceRef": "RECORD #23 | lab_2019_uacr.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2021",
+          "date": "2021-07-09",
+          "event": "New-onset paroxysmal atrial fibrillation, LVEF 44%; Amiodarone 200mg daily and Warfarin 5mg daily started (eGFR 49, QTc 452 ms, INR 2.3).",
+          "sourceRef": "RECORD #30 | cardiology_2021_afib_onset.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2021",
+          "date": "2021-11-15",
+          "event": "Amiodarone surveillance: TSH 3.9 mIU/L (borderline), ALT 49 / AST 51 U/L, QTc 454 ms.",
+          "sourceRef": "RECORD #33 | lab_2021_amiodarone_baseline.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2022",
+          "date": "2022-05-21",
+          "event": "uACR 310 mg/g (A3, severely increased) with eGFR 43 — CKD Stage 3bA3; INR already 2.9 and QTc 461 ms.",
+          "sourceRef": "RECORD #35 | lab_2022_uacr.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2024",
+          "date": "2024-03-14",
+          "event": "Drug-eluting stent mid-LAD for unstable angina; Clopidogrel 75mg added on top of Warfarin + Amiodarone (documented high bleeding risk). eGFR 33 at 2024-02-14, INR 3.5, QTc 477 ms, K 5.2 mmol/L.",
+          "sourceRef": "RECORD #45 | cardiology_2024_stent_pci.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-01-20",
+          "event": "ECG: sinus bradycardia 54 bpm with QTc 484 ms on Amiodarone 200mg daily.",
+          "sourceRef": "RECORD #49 | cardiology_2025_ecg_qtc.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-06-18",
+          "event": "Urgent care for recurrent epistaxis and large forearm ecchymoses; INR 4.1. Warfarin held 2 doses but home doses resumed unchanged afterwards.",
+          "sourceRef": "RECORD #51 | er_2025_epistaxis_bruising.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-11-11",
+          "event": "Q4 labs: eGFR 30.2 mL/min/1.73m2, bicarbonate 20 mmol/L, lactate 2.1 mmol/L, HbA1c 8.3% while still on Metformin 2000mg/day.",
+          "sourceRef": "RECORD #54 | lab_2025_metabolic_q4.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-01-12",
+          "event": "Latest ECG: sinus rhythm 56 bpm, QTc 492 ms (amiodarone toxicity risk, torsades threshold monitoring needed).",
+          "sourceRef": "RECORD #55 | cardiology_2026_ecg_latest.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-14",
+          "event": "Annual panel: eGFR 27 mL/min/1.73m2, creatinine 2.54 mg/dL, INR 4.6, QTc 492 ms, K 5.2 mmol/L, HbA1c 8.4%, ALT/AST 48/52 U/L.",
+          "sourceRef": "RECORD #57 | lab_panel_2026_02.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-18",
+          "event": "Critical labs: eGFR 27 (below 30), INR 4.6 supratherapeutic, venous lactate 2.7 mmol/L on continuing Metformin, K 5.3 mmol/L, TSH 5.8 mIU/L (subclinical hypothyroidism on amiodarone).",
+          "sourceRef": "RECORD #60 | lab_2026_02_critical.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-20",
+          "event": "Active medication reconciliation confirms all six drugs still current: Metformin 1000mg BID, Warfarin 5mg, Amiodarone 200mg, Clopidogrel 75mg, Lisinopril 20mg, Atorvastatin 40mg.",
+          "sourceRef": "RECORD #61 | pharmacy_2026_active_meds.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-22",
+          "event": "Patient requests a 12-year medication safety audit for dizziness and bruising, plus eligibility screening for recruiting diabetes/CKD/cardiology trials in Saudi Arabia or globally.",
+          "sourceRef": "RECORD #62 | patient_2026_goal_note.txt",
+          "severity": "INFO"
+        }
+      ],
+      "drugSafetyAlerts": [
+        {
+          "drug": "Metformin",
+          "interactingDrugs": "CKD Stage 4 (eGFR 27), elevated venous lactate 2.7 mmol/L, Lisinopril, age 63, possible contrast procedures",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "LACTIC ACIDOSIS: postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension and resistant bradyarrhythmias, with blood lactate >5 mmol/L. Contraindicated in severe renal impairment (eGFR below 30 mL/min/1.73m2); not recommended at eGFR 30 to under 45.",
+          "reason": "eGFR fell 82 -> 27 mL/min/1.73m2 between 2014-02-14 and 2026-02-18 (RECORD #1, #57, #60), below the 30 threshold, yet Metformin 1000mg BID was still dispensed on 2026-11-10 (RECORD #64) and is on the 2026-02-20 active list (RECORD #61). Venous lactate was already 2.1 mmol/L on 2025-11-11 (RECORD #54) and 2.7 mmol/L on 2026-02-18 (RECORD #60), with bicarbonate 20 mmol/L. The SFDA/clinic playbook explicitly forbids starting or continuing metformin once eGFR drops below 30.",
+          "actionForDoctor": "Please review immediate discontinuation of Metformin and alternative glycemic control with the endocrinologist and nephrologist; check for anion-gap acidosis and repeat lactate, and hold metformin before any iodinated contrast imaging.",
+          "sourceRef": "FDA_LABEL | sitagliptin and metformin hydrochloride (ZITUVIMET) + FDA_LABEL | empagliflozin and metformin hydrochloride (SYNJARDY) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #57, #60, #61, #64"
+        },
+        {
+          "drug": "Warfarin",
+          "interactingDrugs": "Amiodarone (CYP2C9 inhibition), Clopidogrel (antiplatelet), CKD Stage 4, recent bleeding",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "BLEEDING RISK: Warfarin sodium can cause major or fatal bleeding. Perform regular INR monitoring in all treated patients; drugs, dietary changes and other factors affect INR levels achieved.",
+          "reason": "INR rose from 1.1 (2020) to 3.1 (2023-02-14), 3.5 (2024-02-14), 4.1 (2025-02) and 4.6 (2026-02-14, RECORD #57). Clinically overt bleeding occurred on 2025-06-18 with recurrent epistaxis and large forearm ecchymoses at INR 4.1 (RECORD #51), and warfarin was resumed at the same dose. Amiodarone inhibits CYP2C9 and increases warfarin effect by roughly 30-50%; the label states coadministration increases prothrombin time by 100% after 3 to 4 days and recommends reducing warfarin by one-third to one-half. Clopidogrel adds an independent hemostatic defect.",
+          "actionForDoctor": "Please arrange urgent anticoagulation clinic review: consider warfarin dose reduction, a defined INR target of 2 to 3, re-evaluation of the need for continued triple antithrombotic therapy after 2024 PCI, and a documented bleeding-management plan.",
+          "sourceRef": "FDA_LABEL | warfarin sodium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + FDA_LABEL | clopidogrel bisulfate + RECORD #51, #57, #59, #60"
+        },
+        {
+          "drug": "Amiodarone",
+          "interactingDrugs": "Warfarin, Atorvastatin (CYP3A4), Clopidogrel, CKD Stage 4, elevated hepatic enzymes",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "PULMONARY, HEPATIC and CARDIAC TOXICITY: reserve for life-threatening arrhythmias; pulmonary toxicity has been fatal about 10% of the time; hepatic injury can be fatal; can exacerbate arrhythmias. Obtain baseline chest X-ray, pulmonary function tests, thyroid function and liver transaminases, and monitor every 3 to 6 months.",
+          "reason": "QTc progressed 416 ms (2014) -> 454 ms (2021-11-15) -> 477 ms (2024-02-14) -> 484 ms (2025-01-20, RECORD #49) -> 492 ms (2026-01-12 and 2026-02-14, RECORD #55, #57), above the 480 ms torsades risk line. ALT/AST rose from 24/26 U/L baseline to 48/52 U/L (RECORD #57). TSH is 5.8 mIU/L indicating amiodarone-related subclinical hypothyroidism (RECORD #60). Amiodarone also raises warfarin and atorvastatin exposure.",
+          "actionForDoctor": "Please request cardiology review of continued amiodarone therapy (benefit vs QT/thyroid/hepatic toxicity), check magnesium and potassium, obtain an ECG and thyroid/liver panel, and consider whether a reduced dose or alternative rhythm strategy is appropriate.",
+          "sourceRef": "FDA_LABEL | amiodarone hydrochloride (Pacerone) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #49, #55, #57, #60"
+        },
+        {
+          "drug": "Clopidogrel",
+          "interactingDrugs": "Warfarin, Amiodarone, CKD-related platelet dysfunction, age 63",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE: effectiveness depends on conversion to an active metabolite, principally by CYP2C19; consider an alternative P2Y12 inhibitor in known poor metabolizers.",
+          "reason": "Clopidogrel was added on 2024-03-14 after drug-eluting stent placement while the patient was already on warfarin and amiodarone, explicitly documented as high bleeding risk (RECORD #45). Combined with INR 4.6 and prior ecchymoses/epistaxis (RECORD #51, #57), the bleeding hazard is cumulative. CKD also impairs platelet function.",
+          "actionForDoctor": "Please discuss with the cardiologist the appropriate duration of clopidogrel after the 2024 PCI, consider genotype (CYP2C19) testing or a P2Y12 alternative, and weigh against the recurrent bleeding events.",
+          "sourceRef": "FDA_LABEL | clopidogrel bisulfate + RECORD #45, #51, #57"
+        },
+        {
+          "drug": "Lisinopril",
+          "interactingDrugs": "CKD Stage 4, Potassium 5.3 mmol/L, Metformin, Warfarin",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "FETAL TOXICITY (pregnancy only). Key precautions include hyperkalemia and renal function deterioration, especially when combined with potassium-sparing agents, NSAIDs or volume depletion.",
+          "reason": "Serum potassium rose from 4.4 mmol/L (2014-2026 historical) to 5.2 mmol/L (2024-02-14 and 2025-02-14) and 5.3 mmol/L (2026-02-18, RECORD #60), with eGFR 27. ACE inhibitor use in CKD 4 with hyperkalemia requires reassessment of dose.",
+          "actionForDoctor": "Please review whether to reduce or hold lisinopril given hyperkalemia 5.3 mmol/L and eGFR 27, arrange repeat potassium and creatinine, and consider dietary potassium counseling.",
+          "sourceRef": "FDA_LABEL | lisinopril and hydrochlorothiazide tablets + RECORD #57, #60"
+        },
+        {
+          "drug": "Atorvastatin",
+          "interactingDrugs": "Amiodarone (CYP3A4 inhibition), CKD Stage 4, age over 65 threshold factors, elevated hepatic enzymes",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "None listed; main risk is myopathy and rhabdomyolysis (Warnings and Precautions 5.1) with risk factors including age 65 or greater, renal impairment, uncontrolled hypothyroidism and interacting drugs.",
+          "reason": "Atorvastatin 40mg is co-prescribed with amiodarone, which inhibits CYP3A4 and raises statin exposure. The patient also has CKD 4 (eGFR 27), subclinical hypothyroidism (TSH 5.8) and ALT/AST 48/52 U/L (RECORD #60), all of which increase myopathy and hepatic risk.",
+          "actionForDoctor": "Please check creatine kinase if muscle pain is reported, consider a lower atorvastatin dose or alternate statin, monitor liver enzymes, and treat the amiodarone-related hypothyroidism.",
+          "sourceRef": "FDA_LABEL | atorvastatin calcium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + RECORD #57, #60"
+        }
+      ],
+      "imagingAndChartFindings": [
+        {
+          "filename": "qtc-12yr-trend.png",
+          "finding": "Serial ECG QTc progression from 416 ms (2014) through 468 ms (2023) to 492 ms (2026), crossing the 480 ms QT prolongation risk line drawn on the chart.",
+          "clinicalNote": "Matches RECORD #1, #39, #55 and #57. With amiodarone on board and QTc at 492 ms, the torsades threshold warrants electrolyte correction (K, Mg) and cardiology review per the SFDA playbook item 3."
+        },
+        {
+          "filename": "egfr-12yr-trend.png",
+          "finding": "Twelve-year eGFR trajectory 82 -> 55 (2020) -> 27 mL/min/1.73m2 (2026), crossing the critical metformin-stop threshold of 30 marked on the chart.",
+          "clinicalNote": "Matches RECORD #1, #25, #57 and #60. A slope of roughly 4 to 5 mL/min/1.73m2 per year indicates progressive CKD 4 and makes metformin continuation unsafe."
+        },
+        {
+          "filename": "inr-bleeding-trend.png",
+          "finding": "Coagulation INR series rising from about 1.1 (2020) to 3.1 (2023) and 4.6 (2026), above the high bleeding risk line of 3.5 drawn on the chart; chart title is truncated at 'WARFARIN AMIODA...'.",
+          "clinicalNote": "Matches RECORD #29, #39, #57 and #59. The supratherapeutic INR on Warfarin + Amiodarone + Clopidogrel coincides with documented epistaxis and ecchymoses (RECORD #51) and is flagged by SFDA playbook item 2 as requiring urgent anticoagulation clinic review when INR exceeds 4.0."
+        }
+      ],
+      "trialMatches": [
+        {
+          "nctId": "NCT03225586",
+          "title": "Prospective Urban Rural Epidemiology Study (PURE)",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "ELIGIBLE",
+          "matchReason": "Inclusion is consenting adults 35 to 70 years of age; the patient is 63. There are no exclusion criteria listed, so CKD 4, atrial fibrillation, CAD and polypharmacy do not disqualify. Observational cohort, no investigational drug exposure.",
+          "keyExclusionsChecked": [
+            "Age 35-70 (met)",
+            "No organ/renal threshold",
+            "No QTc/INR/bleeding exclusion"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT03225586"
+        },
+        {
+          "nctId": "NCT05630508",
+          "title": "Lifestyle Management App for Adults With Diabetes Type 2",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Meets adult age, Arabic-speaking, smartphone-capable, T2DM diagnosis and poor glycemic control (HbA1c 8.4%, above the >7.5% criterion). Exclusion of 'end-stage kidney disease' is a judgment call: eGFR 27 is CKD 4, not dialysis-dependent ESKD. Behavioral app intervention with minimal physical risk, but unstable INR and bleeding make the 12-week commitment uncertain.",
+          "keyExclusionsChecked": [
+            "HbA1c >7.5% (met)",
+            "Insulin use (not on insulin)",
+            "End-stage kidney disease (borderline)",
+            "Arabic language (met)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05630508"
+        },
+        {
+          "nctId": "NCT07613307",
+          "title": "A Study of Orforglipron (LY3502970) in Participants With Type 2 Diabetes Who Observe Ramadan Fasting",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "T2D diagnosis and screening HbA1c of 8.4% fall within the 7.0% to <9.5% window, and age 63 is within 18-65. However, prolonged fasting on a GLP-1 receptor agonist while on warfarin with INR 4.6, hyperkalemia and CKD 4 raises real safety concerns; the protocol does not exclude CKD but requires stable weight and no NYHA IV heart failure.",
+          "keyExclusionsistsChecked": [
+            "HbA1c 7.0-9.5% (met at 8.4%)",
+            "Age 18-65 (met at 63)",
+            "Other diabetes forms (not applicable)",
+            "Pancreatitis history (none documented)"
+          ],
+          "keyExclusionsChecked": [
+            "HbA1c 7.0-9.5% (met at 8.4%)",
+            "Age 18-65 (met at 63)",
+            "Other diabetes forms (not applicable)",
+            "Pancreatitis history (none documented)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07613307"
+        },
+        {
+          "nctId": "NCT07931599",
+          "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitors, or Both",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "T2D for at least 180 days and on stable daily metformin meets the inclusion criteria on paper. However, the metformin component is itself contraindicated at eGFR 27, no myocardial infarction or unstable angina hospitalization within 60 days has been documented, and concurrent warfarin/amiodarone with QTc 492 ms needs cardiology clearance before any additional glucose-lowering trial drug. No explicit CKD eGFR cutoff is stated.",
+          "keyExclusionsChecked": [
+            "eGFR threshold (not explicitly specified)",
+            "Recent MI/unstable angina within 60 days (none documented)",
+            "NYHA IV heart failure (not documented)",
+            "GLP-1 prior use (none documented)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07931599"
+        },
+        {
+          "nctId": "NCT07764354",
+          "title": "How Patient Education Helps Patients With Chronic Musculoskeletal Disorders Stick to Home Exercise for Pain Relief",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "No age limit stated and the population is chronic low back pain, knee osteoarthritis or partial rotator cuff tear. The archive does not document a specific musculoskeletal diagnosis, but physical therapy is low-risk. Exclusions are acute injury, systemic inflammatory conditions, neurologic deficits affecting exercise and cognitive impairment, none of which are clearly present.",
+          "keyExclusionsChecked": [
+            "Age (no limit)",
+            "Musculoskeletal diagnosis (not documented - needs confirmation)",
+            "Cognitive impairment (not documented)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07764354"
+        },
+        {
+          "nctId": "NCT07018791",
+          "title": "Art-Based Pain Assessment Tool in Patients With Temporomandibular Joint Disorders",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Adult aged 18 or older meets the age criterion and the study is conservative-management only. Requires a TMD diagnosis of Wilkes stage I or II, which is not documented in the archive. Excludes severe mental illness and regular opioid use, which are not documented.",
+          "keyExclusionsChecked": [
+            "Age 18+ (met at 63)",
+            "TMD Wilkes I-II (not documented)",
+            "Opioid use (none documented)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07018791"
+        },
+        {
+          "nctId": "NCT07300917",
+          "title": "1726-nm Diode Laser for Lip Fordyce Spots",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Age 18 or older and ability to consent are met. Requires clinically evident Fordyce spots with cosmetic concern, not documented in the archive. Excludes uncontrolled systemic illness and immunosuppression, so the clinician would need to decide whether advanced CKD with unstable anticoagulation counts as uncontrolled.",
+          "keyExclusionsChecked": [
+            "Age 18+ (met)",
+            "Fordyce spots present (not documented)",
+            "Uncontrolled systemic illness (CKD 4, INR 4.6 - judgement needed)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07300917"
+        },
+        {
+          "nctId": "NCT07221188",
+          "title": "A Clinical Study to Investigate the Safety and Tolerability of Efimosfermin Alfa Injection in Participants With Known or Suspected F2- or F3-stage MASH",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Exclusion criterion: serum creatinine 1.5 mg/dL or higher, or creatinine clearance 60 mL/min/1.73m2 or less. The patient's creatinine is 2.54 mg/dL and eGFR is 27, both far outside the limit. Also excludes INR of 1.3 or higher not due to therapeutic anticoagulation, and the patient's INR is 4.6.",
+          "keyExclusionsChecked": [
+            "eGFR/CrCl 60 or more (VIOLATED: eGFR 27, Cr 2.54)",
+            "INR 1.3 or more (VIOLATED: INR 4.6)",
+            "HbA1c below 9.0% (met at 8.4%)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07221188"
+        },
+        {
+          "nctId": "NCT07490769",
+          "title": "Levetiracetam Three Times Daily in Epilepsy",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Requires uncontrolled epilepsy with at least one unprovoked seizure in the last 6 months and 12 months of prior levetiracetam use. The patient has no documented seizure disorder. Also excludes renal impairment with creatinine clearance below 30, and the patient's eGFR is 27.",
+          "keyExclusionsChecked": [
+            "Epilepsy diagnosis (NOT MET)",
+            "CrCl below 30 excluded (VIOLATED: eGFR 27)",
+            "Leviteracetam monotherapy history (NOT MET)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07490769"
+        },
+        {
+          "nctId": "NCT07089251",
+          "title": "The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Requires knee joint arthroplasty. Exclusion criteria explicitly include end-stage renal disease, coagulopathy, history of heart failure, and history of arrhythmia; the patient has atrial fibrillation, CKD 4 and therapeutic anticoagulation, so multiple exclusions apply.",
+          "keyExclusionsChecked": [
+            "Arrhythmia history (VIOLATED: paroxysmal AFib)",
+            "Heart failure history (LVEF 44% - relevant)",
+            "Coagulopathy/anticoagulation (VIOLATED)",
+            "Renal impairment (CKD 4)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07089251"
+        },
+        {
+          "nctId": "NCT06341673",
+          "title": "Impact of TTNS on Bladder Symptoms Among People With MS, A RCT",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Requires a diagnosis of multiple sclerosis and bladder storage symptoms. The exclusion list explicitly includes diabetes mellitus and pacemakers or other metallic internal devices, so the patient's T2DM alone disqualifies him.",
+          "keyExclusionsChecked": [
+            "MS diagnosis (NOT MET)",
+            "Diabetes mellitus excluded (VIOLATED)",
+            "Metal/pacemaker device (cardiac stent - check)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06341673"
+        },
+        {
+          "nctId": "NCT06956222",
+          "title": "The Effect of Hybrid Tele-rehabilitation Versus In Person Rehabilitation on Pain and Function in Patients With Knee Osteoarthritis",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Requires confirmed mild-to-moderate knee osteoarthritis with pain score above 4 and BMI below 34. The archive documents no knee OA and no BMI. Exclusion of unstable medical conditions applies to a patient with INR 4.6, ongoing bleeding and QTc 492 ms.",
+          "keyExclusionsChecked": [
+            "Knee OA diagnosis (not documented)",
+            "BMI below 34 (not documented)",
+            "Unstable medical conditions (VIOLATED: INR 4.6, bleeding, QTc 492)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06956222"
+        },
+        {
+          "nctId": "NCT05190094",
+          "title": "Prediction of Treatment Efficacy of the Combination of Palbociclib/(Letrozole or Anastrozole) in First Line Metastatic Women With Luminal, HER2 Negative Advanced Breast Cancer",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Male patients are an explicit exclusion criterion and the trial requires histologically confirmed luminal breast cancer in women. The patient is male with no breast cancer diagnosis.",
+          "keyExclusionsChecked": [
+            "Sex: FEMALE only (VIOLATED)",
+            "Breast cancer diagnosis (NOT MET)",
+            "Renal function Cr 1.5x ULN (likely violated at 2.54 mg/dL)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05190094"
+        },
+        {
+          "nctId": "NCT05412823",
+          "title": "Neurologic Function Post Intubation",
+          "country": "Saudi Arabia",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "Requires emergency endotracheal intubation of a critically ill non-trauma patient with good baseline neurologic function (mRS 1-3). There is no planned intubation in this patient and no acute critical illness documented; enrollment is event-driven, not applicable to an outpatient archive review.",
+          "keyExclusionsChecked": [
+            "Emergent intubation required (NOT MET)",
+            "Baseline mRS 1-3 (not assessed)",
+            "Age above 17 (met at 63)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05412823"
+        }
+      ],
+      "doctorDiscussionBrief": "RESEARCH-ONLY SUMMARY - FOR PHYSICIAN REVIEW, NOT A DIAGNOSIS OR PRESCRIPTION.\n\n1) KIDNEY AND METFORMIN (highest priority). eGFR fell from 82 mL/min/1.73m2 on 2014-02-14 (RECORD #1) to 27 on 2026-02-18 (RECORD #60), with uACR rising from 95 mg/g in 2019 to 310 mg/g in 2022 (RECORD #23, #35) and bilateral cortical thinning on the 2024 renal ultrasound (RECORD #47). Metformin 2000 mg/day is still active (RECORD #61) with lactate 2.7 mmol/L and bicarbonate 20 mmol/L (RECORD #60). Both the FDA metformin labels and the SFDA renal safety playbook prohibit continuation below eGFR 30. Question for the clinician: can metformin be stopped today and glycemic control transitioned to a safer agent reviewed by endocrinology and nephrology?\n\n2) BLEEDING AND ANTICOAGULATION. INR rose 1.1 (2020) to 4.6 (2026-02-14, RECORD #57) on Warfarin + Amiodarone + Clopidogrel, and there was a documented bleeding episode on 2025-06-18 with epistaxis and forearm ecchymoses at INR 4.1, after which the same warfarin dose was resumed (RECORD #51). The warfarin label warns of major or fatal bleeding; the amiodarone label states it increases warfarin effect by roughly 30-50% via CYP2C9 and recommends reducing warfarin by one-third to one-half; the clopidogrel label adds independent bleeding risk. The SFDA playbook item 2 calls for urgent anticoagulation clinic review when INR exceeds 4.0. Question: what is the target INR, should warfarin be dose-reduced, and is clopidogrel still indicated after the 2024 stent (RECORD #45)?\n\n3) AMIODARONE TOXICITY. QTc progressed to 492 ms (RECORD #55, #57) against a 480 ms risk line (chart qtc-12yr-trend.png), TSH is 5.8 mIU/L indicating subclinical hypothyroidism (RECORD #60), and ALT/AST are 48/52 U/L (RECORD #57). The amiodarone boxed warning covers pulmonary, hepatic and cardiac toxicity. The SFDA playbook item 3 requires ECG, electrolytes (K, Mg) and cardiology review at QTc 480 ms or higher. Question: does cardiology wish to continue, reduce or change amiodarone?\n\n4) HYPERKALEMIA. Potassium rose from 4.4 to 5.2 to 5.3 mmol/L (RECORD #57, #60) with Lisinopril 20mg and CKD 4. Question: should lisinopril be dose-reduced or held and potassium rechecked?\n\n5) OTHER DRUG-DRUG CONCERNS. Atorvastatin 40mg plus amiodarone (CYP3A4 inhibition), CKD, hypothyroidism and elevated transaminases raises myopathy risk; consider CK monitoring. Amiodarone plus clopidogrel also interacts through CYP2C19/P-gp pathways.\n\n6) TRIAL ELIGIBILITY (Saudi Arabia focus). Safety stabilization should come first: nearly every recruiting Saudi protocol targeting diabetes, kidney or cardiovascular disease excludes this patient on organ-safety grounds (for example NCT07221188 excludes eGFR at or below 60 and INR 1.3 or higher; NCT07490769 excludes CrCl below 30; NCT07089251 excludes arrhythmia and coagulopathy; NCT06341673 excludes diabetes). Broad observational registries remain open - NCT03225586 (PURE) has no exclusion criteria for consenting adults aged 35 to 70 - and a few behavioral or low-risk studies are borderline (NCT05630508, NCT07764354, NCT07613307 pending safety clearance). Per SFDA playbook item 4, any trial requiring eGFR of 30 or 45 or more must be excluded while the latest eGFR is below 30.\n\n7) SYMPTOM CORRELATION. The patient's complaints of dizziness and bruising map onto bradycardia 54-56 bpm with QTc 492 ms, hyperkalemia, and supratherapeutic anticoagulation. Recommend a comprehensive medication review with cardiology, nephrology, endocrinology and pharmacy at the next appointment, plus repeat ECG, INR, potassium, magnesium, TSH and lactate."
+    },
+    "ar": {
+      "executiveSummary": "على مدى 12 عامًا، يُظهر الأرشيف انخفاضًا مطردًا وغير متقطع في وظائف الكلى من eGFR 82 mL/min/1.73m2 (2014) إلى 27 mL/min/1.73m2 (2026-02-18، CKD Stage 4) مع ارتفاع الزلال في البول إلى uACR 310 mg/g، بينما تطوّل QTc من 416 ms إلى 492 ms وارتفع INR من 1.1 إلى 4.6 مع الوارفارين (Warfarin) + الأميودارون (Amiodarone) + كلوبيدوغرول (Clopidogrel). لا يزال الميتفورمين (Metformin) 2000 mg/day يُصرف عند eGFR قدره 27 (مُضاد استطباب عند eGFR أقل من 30) مع لاكتات وريدية 2.7 mmol/L، وقد أنتج INR فوق العلاجي بالفعل رعافًا وكدمات في الساعد (2025-06-18). يوجد تعدد أدوية فعّال يشمل الميتفورمين (Metformin)، والليزينوبريل (Lisinopril)، والأتورفاستاتين (Atorvastatin)، والوارفارين (Warfarin)، والأميودارون (Amiodarone)، وكلوبيدوغرول (Clopidogrel)، فوق خلفية داء الكلى المزمن المرحلة 4 (CKD 4)، وفرط بوتاسيوم الدم 5.3 mmol/L، وقصور الدرق تحت السريري المرتبط بالأميودارون (Amiodarone)، وQTc فوق خط خطر التورساد. وضع أهلية التجارب ضعيف: تكاد جميع البروتوكولات السعودية الجارية للتجنيد التي تستهدف السكري أو الكلى أو أمراض القلب تستبعد هذا المريض لأسباب تتعلق بسلامة الأعضاء، لذا ينبغي أن يسبق استقرار السلامة أي تسجيل بحثي (لا تبقى مفتوحة فعليًا سوى السجلات الرصدية الواسعة مثل NCT03225586).",
+      "longitudinalTimeline": [
+        {
+          "year": "2014",
+          "date": "2014-02-14",
+          "event": "لوحة أساسية لوظائف الكلى والتمثيل الغذائي: eGFR 82 mL/min/1.73m2، الكرياتينين 0.95 mg/dL، HbA1c 6.8%، البوتاسيوم K 4.4 mmol/L، QTc 416 ms، INR 1.0 مع الميتفورمين (Metformin) 500mg مرتين يوميًا + الليزينوبريل (Lisinopril) 10mg.",
+          "sourceRef": "RECORD #1 | lab_panel_2014_02.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2016",
+          "date": "2016-02-14",
+          "event": "eGFR 75 mL/min/1.73m2؛ تمت زيادة الميتفورمين (Metformin) إلى 1000mg مرتين يوميًا وبدء الأتورفاستاتين (Atorvastatin) 20mg؛ HbA1c 7.1%.",
+          "sourceRef": "RECORD #9 | lab_panel_2016_02.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2018",
+          "date": "2018-06-12",
+          "event": "رنين مغناطيسي للبطن: ورم وعائي دموي كبدي حميد بحجم 1.8 سم، وكانت قشرة الكلى محفوظة آنذاك (eGFR 66 mL/min/1.73m2 في 2018-02).",
+          "sourceRef": "RECORD #18 | radiology_2018_abdominal_mri.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "2019",
+          "date": "2019-10-08",
+          "event": "أول توثيق للبيلة الألبومينية: uACR 95 mg/g (A2، زيادة معتدلة).",
+          "sourceRef": "RECORD #23 | lab_2019_uacr.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2021",
+          "date": "2021-07-09",
+          "event": "بداية جديدة لرجفان أذيني انتيابي، LVEF 44%؛ بدأ تناول الأميودارون (Amiodarone) 200mg يومياً والوارفارين (Warfarin) 5mg يومياً (eGFR 49، QTc 452 ms، INR 2.3).",
+          "sourceRef": "RECORD #30 | cardiology_2021_afib_onset.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2021",
+          "date": "2021-11-15",
+          "event": "مراقبة الأميودارون (Amiodarone): TSH 3.9 mIU/L (حدّي)، ALT 49 / AST 51 U/L، QTc 454 ms.",
+          "sourceRef": "RECORD #33 | lab_2021_amiodarone_baseline.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2022",
+          "date": "2022-05-21",
+          "event": "uACR 310 mg/g (A3، مرتفع بشدة) مع eGFR 43 — داء الكلى المزمن (CKD) المرحلة 3bA3؛ INR بلغ بالفعل 2.9 وQTc 461 ms.",
+          "sourceRef": "RECORD #35 | lab_2022_uacr.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "2024",
+          "date": "2024-03-14",
+          "event": "دعامة دوائية الإطلاق في منتصف LAD بسبب الذبحة غير المستقرة؛ أُضيف الكلوبيدوغريل (Clopidogrel) 75mg فوق الوارفارين (Warfarin) + الأميودارون (Amiodarone) (خطر نزف مرتفع موثّق). eGFR 33 بتاريخ 2024-02-14، INR 3.5، QTc 477 ms، K 5.2 mmol/L.",
+          "sourceRef": "RECORD #45 | cardiology_2024_stent_pci.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-01-20",
+          "event": "تخطيط القلب: بطء قلب جيبي 54 نبضة/دقيقة مع QTc 484 مللي ثانية أثناء تناول الأميودارون (Amiodarone) 200 ملغ يومياً.",
+          "sourceRef": "RECORD #49 | cardiology_2025_ecg_qtc.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-06-18",
+          "event": "رعاية عاجلة بسبب نزف أنفي متكرر وكدمات واسعة في الساعد؛ INR 4.1. أُوقفت جرعات الوارفارين (Warfarin) لمدة جرعتين، لكن جرعاته المنزلية استُئنفت دون تغيير بعد ذلك.",
+          "sourceRef": "RECORD #51 | er_2025_epistaxis_bruising.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2025",
+          "date": "2025-11-11",
+          "event": "تحاليل الربع الرابع: eGFR 30.2 mL/min/1.73m2، البيكربونات 20 mmol/L، اللاكتات 2.1 mmol/L، HbA1c 8.3% مع الاستمرار على الميتفورمين (Metformin) 2000 ملغ/يوم.",
+          "sourceRef": "RECORD #54 | lab_2025_metabolic_q4.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-01-12",
+          "event": "أحدث تخطيط قلب: نظم جيبي 56 نبضة/دقيقة، QTc 492 مللي ثانية (خطر سُمّية الأميودارون، مع الحاجة إلى مراقبة عتبة الالتفاف البطيني/تورساد دي بوانت).",
+          "sourceRef": "RECORD #55 | cardiology_2026_ecg_latest.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-14",
+          "event": "لوحة تحاليل سنوية: eGFR 27 mL/min/1.73m2، كرياتينين 2.54 mg/dL، INR 4.6، QTc 492 ms، K 5.2 mmol/L، HbA1c 8.4%، ALT/AST 48/52 U/L.",
+          "sourceRef": "RECORD #57 | lab_panel_2026_02.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-18",
+          "event": "تحاليل حرجة: eGFR 27 (أقل من 30)، INR 4.6 فوق النطاق العلاجي، لاكتات وريدية 2.7 mmol/L مع الاستمرار في الميتفورمين (Metformin)، K 5.3 mmol/L، TSH 5.8 mIU/L (قصور الغدة الدرقية تحت السريري مع الأميودارون (amiodarone)).",
+          "sourceRef": "RECORD #60 | lab_2026_02_critical.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-20",
+          "event": "مراجعة الأدوية النشطة تؤكد أن جميع الأدوية الستة لا تزال حالية: الميتفورمين (Metformin) 1000mg مرتين يوميًا، الوارفارين (Warfarin) 5mg، الأميودارون (Amiodarone) 200mg، الكلوبيدوغريل (Clopidogrel) 75mg، الليزينوبريل (Lisinopril) 20mg، الأتورفاستاتين (Atorvastatin) 40mg.",
+          "sourceRef": "RECORD #61 | pharmacy_2026_active_meds.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "2026",
+          "date": "2026-02-22",
+          "event": "يطلب المريض تدقيقًا لسلامة الأدوية على مدى 12 عامًا بسبب الدوخة والكدمات، إضافة إلى فحص الأهلية للتجارب الجارية قيد التجنيد في مجال السكري/مرض الكلى المزمن (CKD)/أمراض القلب في المملكة العربية السعودية أو عالميًا.",
+          "sourceRef": "RECORD #62 | patient_2026_goal_note.txt",
+          "severity": "INFO"
+        }
+      ],
+      "drugSafetyAlerts": [
+        {
+          "drug": "الميتفورمين (Metformin)",
+          "interactingDrugs": "داء الكلى المزمن المرحلة 4 (eGFR 27)، لاكتات وريدية مرتفعة 2.7 mmol/L، ليزينوبريل (Lisinopril)، العمر 63، إجراءات تصوير بالصبغة محتملة",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "الحُماض اللاكتيكي: أدت حالات ما بعد التسويق من الحُماض اللاكتيكي المرتبط بالميتفورمين إلى الوفاة وانخفاض الحرارة وهبوط الضغط واضطرابات نظم بطينية مقاومة، مع لاكتات الدم >5 mmol/L. ممنوع في القصور الكلوي الشديد (eGFR أقل من 30 mL/min/1.73m2)؛ غير موصى به عند eGFR من 30 إلى أقل من 45.",
+          "reason": "انخفض eGFR من 82 إلى 27 mL/min/1.73m2 بين 2014-02-14 و2026-02-18 (RECORD #1, #57, #60)، وهو أقل من حد 30، ومع ذلك استمر صرف الميتفورمين (Metformin) 1000mg BID في 2026-11-10 (RECORD #64) وهو مدرج في قائمة الأدوية النشطة بتاريخ 2026-02-20 (RECORD #61). كانت اللاكتات الوريدية 2.1 mmol/L بالفعل في 2025-11-11 (RECORD #54) و2.7 mmol/L في 2026-02-18 (RECORD #60)، مع بيكربونات 20 mmol/L. يحظر دليل SFDA/العيادة صراحةً بدء أو الاستمرار في الميتفورمين بمجرد انخفاض eGFR دون 30.",
+          "actionForDoctor": "يرجى مراجعة الإيقاف الفوري للميتفورمين والتحكم البديل في سكر الدم مع طبيب الغدد الصماء وطبيب الكلى؛ تحقق من الحُماض بفجوة الأنيونات وأعد قياس اللاكتات، وأوقف الميتفورمين قبل أي تصوير بالصبغة اليودية.",
+          "sourceRef": "FDA_LABEL | sitagliptin and metformin hydrochloride (ZITUVIMET) + FDA_LABEL | empagliflozin and metformin hydrochloride (SYNJARDY) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #57, #60, #61, #64"
+        },
+        {
+          "drug": "الوارفارين (Warfarin)",
+          "interactingDrugs": "الأميودارون (Amiodarone) (تثبيط CYP2C9)، كلوبيدوغريل (Clopidogrel) (مضاد للصفيحات)، داء الكلى المزمن المرحلة 4، نزف حديث",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "خطر النزف: يمكن أن يسبب وارفارين الصوديوم نزفًا كبيرًا أو مميتًا. أجرِ مراقبة منتظمة لـ INR في جميع المرضى المعالَجين؛ تؤثر الأدوية والتغيرات الغذائية وعوامل أخرى على مستويات INR المتحققة.",
+          "reason": "ارتفع INR من 1.1 (2020) إلى 3.1 (2023-02-14)، و3.5 (2024-02-14)، و4.1 (2025-02)، و4.6 (2026-02-14، RECORD #57). حدث نزف سريري واضح في 2025-06-18 مع رعاف متكرر وكدمات كبيرة في الساعد عند INR 4.1 (RECORD #51)، ثم استُئنف الوارفارين بالجرعة نفسها. يثبط الأميودارون CYP2C9 ويزيد تأثير الوارفارين بنحو 30-50%؛ وتذكر النشرة أن الإعطاء المشترك يزيد زمن البروثرومبين بنسبة 100% بعد 3 إلى 4 أيام وتوصي بتقليل الوارفارين بمقدار الثلث إلى النصف. ويضيف كلوبيدوغريل عيبًا مستقلًا في الإرقاء.",
+          "actionForDoctor": "يرجى ترتيب مراجعة عاجلة في عيادة مضادات التخثر: النظر في تقليل جرعة الوارفارين، وتحديد هدف INR من 2 إلى 3، وإعادة تقييم الحاجة إلى الاستمرار في العلاج المضاد للتخثر الثلاثي بعد PCI عام 2024، ووضع خطة موثقة لإدارة النزف.",
+          "sourceRef": "FDA_LABEL | warfarin sodium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + FDA_LABEL | clopidogrel bisulfate + RECORD #51, #57, #59, #60"
+        },
+        {
+          "drug": "الأميودارون (Amiodarone)",
+          "interactingDrugs": "الوارفارين (Warfarin)، أتورفاستاتين (Atorvastatin) (CYP3A4)، كلوبيدوغريل (Clopidogrel)، داء الكلى المزمن المرحلة 4، إنزيمات كبدية مرتفعة",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "سمية رئوية وكبدية وقلبية: يُحفظ لاضطرابات النظم المهددة للحياة؛ كانت السمية الرئوية مميتة في نحو 10% من الحالات؛ يمكن أن تكون الإصابة الكبدية مميتة؛ ويمكن أن يفاقم اضطرابات النظم. احصل على صورة صدر بالأشعة السينية وخط الأساس لوظائف الرئة ووظائف الغدة الدرقية وناقلات أمين الكبد، وراقب كل 3 إلى 6 أشهر.",
+          "reason": "تطور QTc من 416 ms (2014) إلى 454 ms (2021-11-15) إلى 477 ms (2024-02-14) إلى 484 ms (2025-01-20، RECORD #49) إلى 492 ms (2026-01-12 و2026-02-14، RECORD #55، #57)، وهو أعلى من خط خطر التورساد 480 ms. ارتفع ALT/AST من خط الأساس 24/26 U/L إلى 48/52 U/L (RECORD #57). TSH هو 5.8 mIU/L مما يشير إلى قصور درقي تحت السريري مرتبط بالأميودارون (RECORD #60). كما يرفع الأميودارون التعرض للوارفارين والأتورفاستاتين.",
+          "actionForDoctor": "يرجى طلب مراجعة القلب لاستمرار علاج الأميودارون (الموازنة بين المنفعة والسمية على QT/الغدة الدرقية/الكبد)، وفحص المغنيسيوم والبوتاسيوم، والحصول على ECG ولوحة الغدة الدرقية والكبد، والنظر فيما إذا كانت الجرعة المخفضة أو استراتيجية نظم بديلة مناسبة.",
+          "sourceRef": "FDA_LABEL | amiodarone hydrochloride (Pacerone) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #49, #55, #57, #60"
+        },
+        {
+          "drug": "كلوبيدوغرول (Clopidogrel)",
+          "interactingDrugs": "الوارفارين (Warfarin)، الأميودارون (Amiodarone)، خلل وظيفة الصفائح الدموية المرتبط بالداء الكلوي المزمن (CKD)، العمر 63",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "تأثير مضاد للصفائح منخفض لدى المرضى الحاملين لأليلين معطوبي الوظيفة من جين CYP2C19: تعتمد الفعالية على التحويل إلى مستقلب نشط، وبشكل رئيسي بواسطة CYP2C19؛ يُنظر في استخدام مثبط P2Y12 بديل لدى من يُعرف أنهم ذوو استقلاب ضعيف.",
+          "reason": "أُضيف كلوبيدوغرول في 2024-03-14 بعد تركيب دعامة دوائية الإطلاق بينما كان المريض يتناول الوارفارين والأميودارون بالفعل، وقد وُثّق صراحةً ارتفاع خطر النزف (RECORD #45). وبالاقتران مع INR 4.6 والكدمات/الرعاف السابقة (RECORD #51، #57)، يكون خطر النزف تراكمياً. كما يضعف CKD وظيفة الصفائح الدموية.",
+          "actionForDoctor": "يرجى مناقشة طبيب القلب بشأن المدة المناسبة لكلوبيدوغرول بعد PCI 2024، والنظر في إجراء اختبار النمط الجيني (CYP2C19) أو استخدام بديل من P2Y12، وموازنة ذلك مع أحداث النزف المتكررة.",
+          "sourceRef": "FDA_LABEL | clopidogrel bisulfate + RECORD #45, #51, #57"
+        },
+        {
+          "drug": "ليزينوبريل (Lisinopril)",
+          "interactingDrugs": "CKD من المرحلة 4، البوتاسيوم 5.3 mmol/L، الميتفورمين (Metformin)، الوارفارين (Warfarin)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "سمّية جنينية (في الحمل فقط). تشمل الاحتياطات الرئيسية فرط بوتاسيوم الدم وتدهور وظائف الكلى، خاصة عند الجمع مع عوامل حافظة للبوتاسيوم أو مضادات الالتهاب غير الستيرويدية (NSAIDs) أو نقص حجم السوائل.",
+          "reason": "ارتفع بوتاسيوم المصل من 4.4 mmol/L (بيانات تاريخية 2014-2026) إلى 5.2 mmol/L (2024-02-14 و2025-02-14) و5.3 mmol/L (2026-02-18، RECORD #60)، مع eGFR 27. يتطلب استخدام مثبط ACE في CKD 4 مع فرط بوتاسيوم الدم إعادة تقييم الجرعة.",
+          "actionForDoctor": "يرجى مراجعة ما إذا كان ينبغي تقليل ليزينوبريل أو إيقافه مؤقتاً نظراً لفرط بوتاسيوم الدم 5.3 mmol/L وeGFR 27، وترتيب إعادة قياس البوتاسيوم والكرياتينين، والنظر في تقديم إرشاد غذائي بشأن البوتاسيوم.",
+          "sourceRef": "FDA_LABEL | lisinopril and hydrochlorothiazide tablets + RECORD #57, #60"
+        },
+        {
+          "drug": "أتورفاستاتين (Atorvastatin)",
+          "interactingDrugs": "الأميودارون (Amiodarone) (تثبيط CYP3A4)، CKD من المرحلة 4، عوامل عتبة العمر فوق 65، ارتفاع إنزيمات الكبد",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "لا توجد قائمة؛ الخطر الرئيسي هو الاعتلال العضلي وانحلال الربيدات (التحذيرات والاحتياطات 5.1) مع عوامل خطر تشمل العمر 65 أو أكثر، والقصور الكلوي، وقصور الغدة الدرقية غير المضبوط، والأدوية المتداخلة.",
+          "reason": "يُوصف أتورفاستاتين 40mg مع الأميودارون، الذي يثبط CYP3A4 ويزيد التعرض للستاتين. كما يعاني المريض من CKD 4 (eGFR 27)، وقصور الغدة الدرقية تحت السريري (TSH 5.8)، وALT/AST 48/52 U/L (RECORD #60)، وكلها تزيد خطر الاعتلال العضلي والكبدي.",
+          "actionForDoctor": "يرجى فحص كيناز الكرياتين إذا أُبلغ عن ألم عضلي، والنظر في جرعة أقل من أتورفاستاتين أو ستاتين بديل، ومراقبة إنزيمات الكبد، وعلاج قصور الغدة الدرقية المرتبط بالأميودارون.",
+          "sourceRef": "FDA_LABEL | atorvastatin calcium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + RECORD #57, #60"
+        }
+      ],
+      "imagingAndChartFindings": [
+        {
+          "filename": "qtc-12yr-trend.png",
+          "finding": "تدرّج QTc في تخطيط القلب المتسلسل من 416 مللي ثانية (2014) عبر 468 مللي ثانية (2023) إلى 492 مللي ثانية (2026)، متجاوزًا خط خطر إطالة QT البالغ 480 مللي ثانية المرسوم على المخطط.",
+          "clinicalNote": "يتوافق مع RECORD #1 و#39 و#55 و#57. مع وجود الأميودارون (Amiodarone) وبلوغ QTc 492 مللي ثانية، تستدعي عتبة التورساد ضرورة تصحيح الشوارد (البوتاسيوم، المغنيسيوم) ومراجعة القلب وفق البند 3 من دليل SFDA."
+        },
+        {
+          "filename": "egfr-12yr-trend.png",
+          "finding": "مسار eGFR على مدى اثني عشر عامًا: 82 -> 55 (2020) -> 27 مل/دقيقة/1.73م2 (2026)، متجاوزًا عتبة الإيقاف الحرجة للميتفورمين (Metformin) البالغة 30 والموضّحة على المخطط.",
+          "clinicalNote": "يتوافق مع RECORD #1 و#25 و#57 و#60. يشير معدل الانحدار نحو 4 إلى 5 مل/دقيقة/1.73م2 سنويًا إلى داء كلوي مزمن مرحلته 4 متقدمًا، ويجعل استمرار الميتفورمين (Metformin) غير آمن."
+        },
+        {
+          "filename": "inr-bleeding-trend.png",
+          "finding": "سلسلة INR لتجلط الدم ترتفع من نحو 1.1 (2020) إلى 3.1 (2023) و4.6 (2026)، فوق خط الخطر المرتفع للنزف البالغ 3.5 المرسوم على المخطط؛ عنوان المخطط مقطوع عند 'WARFARIN AMIODA...'.",
+          "clinicalNote": "يتوافق مع RECORD #29 و#39 و#57 و#59. يتزامن فرط INR العلاجي مع الوارفارين (Warfarin) والأميودارون (Amiodarone) والكلوبيدوغريل (Clopidogrel) مع رعاف وكدمات موثقة (RECORD #51)، ويشير البند 2 من دليل SFDA إلى ضرورة المراجعة العاجلة في عيادة مضادات التخثر عندما يتجاوز INR 4.0."
+        }
+      ],
+      "trialMatches": [
+        {
+          "nctId": "NCT03225586",
+          "title": "دراسة الأوبئة الحضرية والريفية المستقبلية (PURE)",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "ELIGIBLE",
+          "matchReason": "معيار الإدراج هو بالغون موافقون تتراوح أعمارهم بين 35 و70 عامًا؛ وعمر المريض 63 عامًا. لا توجد معايير استبعاد مدرجة، لذا لا تُقصي الإصابة بمرض الكلى المزمن المرحلة 4 (CKD 4) أو الرجفان الأذيني أو داء الشريان التاجي (CAD) أو تعدد الأدوية. وهي دراسة أترابية رصدية، دون التعرض لدواء قيد البحث.",
+          "keyExclusionsChecked": [
+            "العمر 35-70 (مستوفى)",
+            "لا يوجد حد للعضو/الكلية",
+            "لا يوجد استبعاد بسبب QTc/INR/النزف"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT03225586"
+        },
+        {
+          "nctId": "NCT05630508",
+          "title": "تطبيق إدارة نمط الحياة للبالغين المصابين بالسكري من النوع الثاني",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "يستوفي شرط سن البلوغ، والتحدث بالعربية، والقدرة على استخدام الهاتف الذكي، وتشخيص السكري من النوع الثاني (T2DM)، وضعف ضبط سكر الدم (HbA1c 8.4%، أعلى من معيار >7.5%). استبعاد «مرض الكلى في المرحلة النهائية» مسألة تقديرية: فمعدل الترشيح الكبيبي المقدّر (eGFR) 27 يمثل CKD 4، وليس ESKD معتمدًا على الغسيل. تدخل سلوكي عبر تطبيق بمخاطر جسدية ضئيلة، لكن اضطراب INR والنزف يجعلان الالتزام لمدة 12 أسبوعًا غير مؤكد.",
+          "keyExclusionsChecked": [
+            "HbA1c >7.5% (مستوفى)",
+            "استخدام الإنسولين (غير معتمد على الإنسولين)",
+            "مرض الكلى في المرحلة النهائية (حدّي)",
+            "اللغة العربية (مستوفى)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05630508"
+        },
+        {
+          "nctId": "NCT07613307",
+          "title": "دراسة حول أورفورغليبون (Orforglipron) (LY3502970) لدى المشاركين المصابين بالسكري من النوع الثاني الذين يصومون رمضان",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "تشخيص السكري من النوع الثاني وHbA1c الفحصي 8.4% يقعان ضمن نطاق 7.0% إلى <9.5%، والعمر 63 ضمن 18-65. ومع ذلك، فإن الصيام المطول مع ناهض مستقبلات GLP-1 أثناء استخدام الوارفارين (Warfarin) مع INR 4.6، وفرط بوتاسيوم الدم، وCKD 4 يثير مخاوف حقيقية تتعلق بالسلامة؛ لا تستبعد البروتوكول CKD لكنه يشترط ثبات الوزن وعدم وجود قصور قلب من الدرجة IV حسب NYHA.",
+          "keyExclusionsistsChecked": [
+            "HbA1c 7.0-9.5% (مستوفى عند 8.4%)",
+            "العمر 18-65 (مستوفى عند 63)",
+            "أشكال أخرى من السكري (لا ينطبق)",
+            "تاريخ التهاب البنكرياس (غير موثق)"
+          ],
+          "keyExclusionsChecked": [
+            "HbA1c 7.0-9.5% (مستوفى عند 8.4%)",
+            "العمر 18-65 (مستوفى عند 63)",
+            "أشكال أخرى من السكري (لا ينطبق)",
+            "تاريخ التهاب البنكرياس (غير موثق)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07613307"
+        },
+        {
+          "nctId": "NCT07931599",
+          "title": "دراسة بحثية تبحث في مدى فعالية زيناغامتايد (Zenagamtide) بجرعات أقل في خفض سكر الدم ووزن الجسم مقارنةً بسيماغلوتيد (Semaglutide) لدى الأشخاص المصابين بداء السكري من النوع 2 الذين يُعالَجون بالميتفورمين (Metformin) أو مثبطات SGLT2 أو كليهما",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "داء السكري من النوع 2 لمدة لا تقل عن 180 يومًا وتناول الميتفورمين (Metformin) اليومي بجرعة مستقرة يستوفي معايير الإدراج من حيث المبدأ. ومع ذلك، فإن مكوّن الميتفورمين (Metformin) نفسه ممنوع عند eGFR 27، ولم يُوثَّق أي احتجاز بالمستشفى بسبب احتشاء عضلة القلب أو الذبحة غير المستقرة خلال 60 يومًا، والاستخدام المتزامن للوارفارين (Warfarin)/الأميودارون (Amiodarone) مع QTc 492 ms يتطلب موافقة القلب قبل إعطاء أي دواء تجريبي إضافي لخفض الجلوكوز. لا يوجد حد صريح لـ eGFR في مرض الكلى المزمن (CKD) مذكور.",
+          "keyExclusionsChecked": [
+            "حد eGFR (غير محدد صراحةً)",
+            "احتشاء عضلة القلب الحديث/الذبحة غير المستقرة خلال 60 يومًا (لا يوجد ما يوثقها)",
+            "قصور القلب من الدرجة NYHA IV (غير موثق)",
+            "الاستخدام السابق لـ GLP-1 (غير موثق)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07931599"
+        },
+        {
+          "nctId": "NCT07764354",
+          "title": "كيف يساعد تعليم المرضى المصابين باضطرابات عضلية هيكلية مزمنة على الالتزام بالتمارين المنزلية لتخفيف الألم",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "لا يوجد حد للعمر مذكور، والدراسة تستهدف المصابين بألم أسفل الظهر المزمن أو الفصال العظمي في الركبة أو تمزق جزئي في الكفة المدورة. لا يوثّق الأرشيف تشخيصًا محددًا لاضطراب عضلي هيكلي، لكن العلاج الطبيعي منخفض المخاطر. تشمل الاستبعادات الإصابة الحادة، والاضطرابات الالتهابية الجهازية، والعجز العصبي الذي يؤثر على التمارين، والضعف الإدراكي، ولا يبدو أي منها موجودًا بوضوح.",
+          "keyExclusionsChecked": [
+            "العمر (لا يوجد حد)",
+            "تشخيص عضلي هيكلي (غير موثق - يحتاج إلى تأكيد)",
+            "ضعف إدراكي (غير موثق)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07764354"
+        },
+        {
+          "nctId": "NCT07018791",
+          "title": "أداة تقييم الألم القائمة على الفن لدى المرضى المصابين باضطرابات المفصل الصدغي الفكي",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "البالغ بعمر 18 عامًا أو أكبر يستوفي معيار العمر، والدراسة مقتصرة على التدبير المحافظ. تتطلب تشخيصًا لاضطراب المفصل الصدغي الفكي (TMD) من مرحلة Wilkes I أو II، وهو غير موثق في الأرشيف. تستبعد المرض العقلي الشديد والاستخدام المنتظم للأفيونات، وكلاهما غير موثق.",
+          "keyExclusionsChecked": [
+            "العمر 18+ (مستوفى عند 63)",
+            "TMD Wilkes I-II (غير موثق)",
+            "استخدام الأفيونات (غير موثق)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07018791"
+        },
+        {
+          "nctId": "NCT07300917",
+          "title": "ليزر دايود 1726 نانومتر لمعالجة بقع فوردايس على الشفاه",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "تم استيفاء شرط العمر 18 عامًا أو أكبر والقدرة على إعطاء الموافقة. تتطلب المشاركة وجود بقع فوردايس واضحة سريريًا مع انشغال تجميلي، وهو ما لم يُوثَّق في الملف. تستبعد الدراسة الأمراض الجهازية غير المضبوطة وكبت المناعة، لذا سيلزم أن يقرر الطبيب المعالج ما إذا كانت المرحلة المتقدمة من الداء الكلوي المزمن (CKD) مع عدم استقرار مضادات التخثر تُعدّ مرضًا غير مضبوط.",
+          "keyExclusionsChecked": [
+            "العمر 18 عامًا أو أكثر (مستوفى)",
+            "وجود بقع فوردايس (غير موثق)",
+            "مرض جهازي غير مضبوط (CKD المرحلة 4، INR 4.6 - يلزم الحكم السريري)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07300917"
+        },
+        {
+          "nctId": "NCT07221188",
+          "title": "دراسة سريرية للتحقق من سلامة وتحمّل حقن إفيموسفيرمين ألفا (Efimosfermin Alfa) في مشاركين لديهم MASH مؤكد أو مشتبه به في المرحلة F2 أو F3",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "معيار استبعاد: كرياتينين المصل 1.5 mg/dL أو أعلى، أو تصفية الكرياتينين 60 mL/min/1.73m2 أو أقل. كرياتينين المريض 2.54 mg/dL ومعدل الترشيح الكبيبي التقديري (eGFR) 27، وكلاهما بعيد جدًا عن الحد. تستبعد الدراسة أيضًا INR 1.3 أو أعلى غير الناتج عن مضادات تخثر علاجية، وINR لدى المريض 4.6.",
+          "keyExclusionsChecked": [
+            "eGFR/CrCl 60 أو أكثر (مخالف: eGFR 27، Cr 2.54)",
+            "INR 1.3 أو أكثر (مخالف: INR 4.6)",
+            "HbA1c أقل من 9.0% (مستوفى عند 8.4%)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07221188"
+        },
+        {
+          "nctId": "NCT07490769",
+          "title": "ليفيتيراسيتام ثلاث مرات يوميًا في الصرع",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "تتطلب الدراسة صرعًا غير مضبوط مع نوبة واحدة غير مستثارة على الأقل خلال آخر 6 أشهر واستخدامًا سابقًا لليفيتيراسيتام لمدة 12 شهرًا. لا يوجد لدى المريض اضطراب نوبات موثق. تستبعد الدراسة أيضًا القصور الكلوي مع تصفية كرياتينين أقل من 30، وeGFR لدى المريض 27.",
+          "keyExclusionsChecked": [
+            "تشخيص الصرع (غير مستوفى)",
+            "استبعاد CrCl أقل من 30 (مخالف: eGFR 27)",
+            "تاريخ العلاج الأحادي بالليفيتيراسيتام (غير مستوفى)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07490769"
+        },
+        {
+          "nctId": "NCT07089251",
+          "title": "النتائج المحيطة بالعملية لتسريب الإبينفرين (Epinephrine) وحمض الترانيكساميك (Tranexamic Acid) في جراحة استبدال مفصل الركبة",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يتطلب استبدال مفصل الركبة. تشمل معايير الاستبعاد صراحةً مرض الكلى في المرحلة النهائية، واعتلال التخثر، وتاريخ قصور القلب، وتاريخ اضطراب النظم؛ لدى المريض رجفان أذيني وCKD 4 ومضاد تخثر علاجي، لذا تنطبق عدة معايير استبعاد.",
+          "keyExclusionsChecked": [
+            "تاريخ اضطراب النظم (VIOLATED: رجفان أذيني انتيابي)",
+            "تاريخ قصور القلب (LVEF 44% - ذو صلة)",
+            "اعتلال التخثر/مضاد التخثر (VIOLATED)",
+            "اختلال وظائف الكلى (CKD 4)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07089251"
+        },
+        {
+          "nctId": "NCT06341673",
+          "title": "تأثير TTNS على أعراض المثانة لدى المصابين بالتصلب المتعدد (MS): تجربة عشوائية مضبوطة",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يتطلب تشخيص التصلب المتعدد وأعراض تخزين البول في المثانة. تشمل قائمة الاستبعاد صراحةً داء السكري، ومنظمات ضربات القلب أو غيرها من الأجهزة المعدنية الداخلية، لذا فإن إصابة المريض بالسكري من النوع الثاني (T2DM) وحدها تستبعده.",
+          "keyExclusionsChecked": [
+            "تشخيص التصلب المتعدد (NOT MET)",
+            "داء السكري مستبعد (VIOLATED)",
+            "جهاز معدني/منظم ضربات القلب (دعامة قلبية - يجب التحقق)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06341673"
+        },
+        {
+          "nctId": "NCT06956222",
+          "title": "تأثير التأهيل الهجين عن بُعد مقابل التأهيل الحضوري على الألم والوظيفة لدى مرضى الفصال العظمي في الركبة",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يتطلب تشخيصًا مؤكدًا للفصال العظمي الخفيف إلى المتوسط في الركبة مع درجة ألم أعلى من 4 ومؤشر كتلة جسم أقل من 34. لا يوثّق الملف أي فصال عظمي في الركبة ولا أي قيمة لمؤشر كتلة الجسم. ينطبق استبعاد الحالات الطبية غير المستقرة على مريض لديه INR 4.6 ونزيف مستمر وQTc 492 مللي ثانية.",
+          "keyExclusionsChecked": [
+            "تشخيص الفصال العظمي في الركبة (غير موثق)",
+            "مؤشر كتلة الجسم أقل من 34 (غير موثق)",
+            "حالات طبية غير مستقرة (VIOLATED: INR 4.6، نزيف، QTc 492)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06956222"
+        },
+        {
+          "nctId": "NCT05190094",
+          "title": "التنبؤ بفعالية العلاج بمزيج من بالبوسيكليب (Palbociclib)/(ليتروزول أو أناستروزول) كخط أول في النساء المصابات بسرطان الثدي المتقدم المنتشر من النوع اللمعي HER2 السلبي",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "المرضى الذكور معيار استبعاد صريح، والتجربة تشترط تأكيدًا نسيجيًا لسرطان الثدي اللمعي لدى النساء. المريض ذكر ولا يوجد لديه تشخيص سرطان الثدي.",
+          "keyExclusionsChecked": [
+            "الجنس: إناث فقط (VIOLATED)",
+            "تشخيص سرطان الثدي (NOT MET)",
+            "وظائف الكلى: الكرياتينين 1.5 ضعف الحد الأعلى الطبيعي (منقوض على الأرجح عند 2.54 mg/dL)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05190094"
+        },
+        {
+          "nctId": "NCT05412823",
+          "title": "الوظيفة العصبية بعد التنبيب",
+          "country": "المملكة العربية السعودية",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "تتطلب تنبيبًا رغاميًا طارئًا لمريض بحالة حرجة غير مصاب برضّ مع وظيفة عصبية أساسية جيدة (mRS 1-3). لا يوجد تنبيب مخطط لهذا المريض ولا مرض حرج حاد موثق؛ التسجيل يعتمد على وقوع الحدث، وهو غير منطبق على مراجعة أرشيفية لحالة خارجية.",
+          "keyExclusionsChecked": [
+            "الحاجة إلى تنبيب طارئ (NOT MET)",
+            "mRS الأساسي 1-3 (لم يُقيَّم)",
+            "العمر أكبر من 17 (مستوفى عند 63)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05412823"
+        }
+      ],
+      "doctorDiscussionBrief": "ملخص للبحث فقط - لمراجعة الطبيب، وليس تشخيصًا أو وصفة طبية.\n\n1) الكلى والميتفورمين (الأولوية القصوى). انخفض eGFR من 82 mL/min/1.73m2 في 2014-02-14 (السجل #1) إلى 27 في 2026-02-18 (السجل #60)، مع ارتفاع uACR من 95 mg/g في 2019 إلى 310 mg/g في 2022 (السجل #23 و#35) وترقّق قشري ثنائي الجانب في الموجات فوق الصوتية الكلوية لعام 2024 (السجل #47). لا يزال الميتفورمين (Metformin) 2000 mg/يوم فعّالًا (السجل #61) مع لاكتات 2.7 mmol/L وبيكربونات 20 mmol/L (السجل #60). كل من ملصقات FDA للميتفورمين ودليل SFDA للسلامة الكلوية يمنعان الاستمرار عند eGFR أقل من 30. سؤال للطبيب المعالج: هل يمكن إيقاف الميتفورمين اليوم وتحويل ضبط السكر إلى دواء أكثر أمانًا تراجعه الغدد الصماء والكلى؟\n\n2) النزيف ومضادات التخثر. ارتفع INR من 1.1 (2020) إلى 4.6 (2026-02-14، السجل #57) مع الوارفارين (Warfarin) + الأميودارون (Amiodarone) + كلوبيدوغريل (Clopidogrel)، وكانت هناك نوبة نزيف موثقة في 2025-06-18 مع رعاف وكدمات في الساعد عند INR 4.1، وبعدها أُعيدت الجرعة نفسها من الوارفارين (السجل #51). يحذّر ملصق الوارفارين من نزيف كبير أو قاتل؛ ويذكر ملصق الأميودارون أنه يزيد تأثير الوارفارين بنحو 30-50% عبر CYP2C9 ويوصي بتقليل الوارفارين بمقدار الثلث إلى النصف؛ ويضيف ملصق كلوبيدوغريل خطر نزيف مستقلًا. البند 2 من دليل SFDA يدعو إلى مراجعة عاجلة في عيادة مضادات التخثر عندما يتجاوز INR 4.0. السؤال: ما هو INR المستهدف، وهل ينبغي تقليل جرعة الوارفارين، وهل لا يزال كلوبيدوغريل مُستطبًا بعد دعامة 2024 (السجل #45)؟\n\n3) سمية الأميودارون. تقدّم QTc إلى 492 ms (السجل #55 و#57) مقابل خط خطر 480 ms (المخطط qtc-12yr-trend.png)، وTSH هو 5.8 mIU/L مما يشير إلى قصور درقية تحت السريري (السجل #60)، وALT/AST هما 48/52 U/L (السجل #57). يشمل التحذير المحاط بإطار للأميودارون السمية الرئوية والكبدية والقلبية. يتطلب البند 3 من دليل SFDA تخطيط القلب والكهارل (K، Mg) ومراجعة القلب عند QTc 480 ms أو أعلى. السؤال: هل ترغب خدمة القلب في الاستمرار أو تقليل أو تغيير الأميودارون؟\n\n4) فرط بوتاسيوم الدم. ارتفع البوتاسيوم من 4.4 إلى 5.2 إلى 5.3 mmol/L (السجل #57 و#60) مع الليزينوبريل (Lisinopril) 20mg وCKD 4. السؤال: هل ينبغي تقليل جرعة الليزينوبريل أو إيقافه مؤقتًا وإعادة فحص البوتاسيوم؟\n\n5) مخاوف أخرى متعلقة بالتفاعلات الدوائية. الأتورفاستاتين (Atorvastatin) 40mg مع الأميودارون (تثبيط CYP3A4)، وCKD، وقصور الدرقية، وارتفاع الترانسامينازات يزيد خطر الاعتلال العضلي؛ يُنظر في مراقبة CK. يتفاعل الأميودارون مع كلوبيدوغريل أيضًا عبر مسارات CYP2C19/P-gp.\n\n6) أهلية التجارب (مع التركيز على السعودية). يجب أن تأتي استقرار السلامة أولًا: تقريبًا كل بروتوكول سعودي قيد التجنيد يستهدف السكري أو الكلى أو الأمراض القلبية الوعائية يستبعد هذا المريض لأسباب تتعلق بسلامة الأعضاء (على سبيل المثال، يستبعد NCT07221188 eGFR عند 60 أو أقل وINR 1.3 أو أعلى؛ ويستبعد NCT07490769 CrCl أقل من 30؛ ويستبعد NCT07089251 اضطراب النظم والاعتلال التخثري؛ ويستبعد NCT06341673 السكري). تبقى السجلات الرصدية الواسعة مفتوحة - NCT03225586 (PURE) ليس لديها معايير استبعاد للبالغين الموافقين من عمر 35 إلى 70 - وبعض الدراسات السلوكية أو منخفضة المخاطر على الحد (NCT05630508، NCT07764354، NCT07613307 بانتظار تصريح السلامة). وفق البند 4 من دليل SFDA، يجب استبعاد أي تجربة تتطلب eGFR 30 أو 45 أو أكثر ما دام أحدث eGFR أقل من 30.\n\n7) ربط الأعراض. تشكو المريضة من الدوار والكدمات، وهذا يتوافق مع بطء القلب 54-56 bpm مع QTc 492 ms، وفرط بوتاسيوم الدم، ومضاد تخثر بمستوى فوق العلاجي. يُوصى بمراجعة شاملة للأدوية مع القلب والكلى والغدد الصماء والصيدلة في الموعد القادم، بالإضافة إلى إعادة تخطيط القلب وINR والبوتاسيوم والمغنيسيوم وTSH واللاكتات."
+    }
+  },
+  "chatHistory": [],
+  "analysis": {
+    "executiveSummary": "Over 12 years the archive shows a steady, uninterrupted decline in kidney function from eGFR 82 mL/min/1.73m2 (2014) to 27 mL/min/1.73m2 (2026-02-18, CKD Stage 4) with albuminuria rising to uACR 310 mg/g, while QTc lengthened from 416 ms to 492 ms and INR rose from 1.1 to 4.6 on Warfarin + Amiodarone + Clopidogrel. Metformin 2000 mg/day is still being dispensed at an eGFR of 27 (contraindicated below 30) with a venous lactate of 2.7 mmol/L, and the supratherapeutic INR has already produced epistaxis and forearm ecchymoses (2025-06-18). Active polypharmacy (metformin, lisinopril, atorvastatin, warfarin, amiodarone, clopidogrel) sits on top of CKD 4, hyperkalemia 5.3 mmol/L, subclinical amiodarone hypothyroidism and a QTc above the torsades risk line. Trial eligibility posture is poor: nearly all recruiting Saudi Arabian protocols that target diabetes, kidney or heart disease exclude this patient on organ-safety grounds, so safety stabilization should precede any research enrollment (only broad observational registries such as NCT03225586 remain genuinely open).",
+    "longitudinalTimeline": [
+      {
+        "year": "2014",
+        "date": "2014-02-14",
+        "event": "Baseline renal/metabolic panel: eGFR 82 mL/min/1.73m2, creatinine 0.95 mg/dL, HbA1c 6.8%, K 4.4 mmol/L, QTc 416 ms, INR 1.0 on Metformin 500mg BID + Lisinopril 10mg.",
+        "sourceRef": "RECORD #1 | lab_panel_2014_02.txt",
+        "severity": "INFO"
+      },
+      {
+        "year": "2016",
+        "date": "2016-02-14",
+        "event": "eGFR 75 mL/min/1.73m2; Metformin escalated to 1000mg BID and Atorvastatin 20mg started; HbA1c 7.1%.",
+        "sourceRef": "RECORD #9 | lab_panel_2016_02.txt",
+        "severity": "INFO"
+      },
+      {
+        "year": "2018",
+        "date": "2018-06-12",
+        "event": "Abdominal MRI: 1.8 cm benign hepatic hemangioma, renal cortices preserved at that time (eGFR 66 mL/min/1.73m2 in 2018-02).",
+        "sourceRef": "RECORD #18 | radiology_2018_abdominal_mri.txt",
+        "severity": "INFO"
+      },
+      {
+        "year": "2019",
+        "date": "2019-10-08",
+        "event": "First documented albuminuria: uACR 95 mg/g (A2, moderately increased).",
+        "sourceRef": "RECORD #23 | lab_2019_uacr.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "2021",
+        "date": "2021-07-09",
+        "event": "New-onset paroxysmal atrial fibrillation, LVEF 44%; Amiodarone 200mg daily and Warfarin 5mg daily started (eGFR 49, QTc 452 ms, INR 2.3).",
+        "sourceRef": "RECORD #30 | cardiology_2021_afib_onset.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "2021",
+        "date": "2021-11-15",
+        "event": "Amiodarone surveillance: TSH 3.9 mIU/L (borderline), ALT 49 / AST 51 U/L, QTc 454 ms.",
+        "sourceRef": "RECORD #33 | lab_2021_amiodarone_baseline.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "2022",
+        "date": "2022-05-21",
+        "event": "uACR 310 mg/g (A3, severely increased) with eGFR 43 — CKD Stage 3bA3; INR already 2.9 and QTc 461 ms.",
+        "sourceRef": "RECORD #35 | lab_2022_uacr.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "2024",
+        "date": "2024-03-14",
+        "event": "Drug-eluting stent mid-LAD for unstable angina; Clopidogrel 75mg added on top of Warfarin + Amiodarone (documented high bleeding risk). eGFR 33 at 2024-02-14, INR 3.5, QTc 477 ms, K 5.2 mmol/L.",
+        "sourceRef": "RECORD #45 | cardiology_2024_stent_pci.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2025",
+        "date": "2025-01-20",
+        "event": "ECG: sinus bradycardia 54 bpm with QTc 484 ms on Amiodarone 200mg daily.",
+        "sourceRef": "RECORD #49 | cardiology_2025_ecg_qtc.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2025",
+        "date": "2025-06-18",
+        "event": "Urgent care for recurrent epistaxis and large forearm ecchymoses; INR 4.1. Warfarin held 2 doses but home doses resumed unchanged afterwards.",
+        "sourceRef": "RECORD #51 | er_2025_epistaxis_bruising.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2025",
+        "date": "2025-11-11",
+        "event": "Q4 labs: eGFR 30.2 mL/min/1.73m2, bicarbonate 20 mmol/L, lactate 2.1 mmol/L, HbA1c 8.3% while still on Metformin 2000mg/day.",
+        "sourceRef": "RECORD #54 | lab_2025_metabolic_q4.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2026",
+        "date": "2026-01-12",
+        "event": "Latest ECG: sinus rhythm 56 bpm, QTc 492 ms (amiodarone toxicity risk, torsades threshold monitoring needed).",
+        "sourceRef": "RECORD #55 | cardiology_2026_ecg_latest.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2026",
+        "date": "2026-02-14",
+        "event": "Annual panel: eGFR 27 mL/min/1.73m2, creatinine 2.54 mg/dL, INR 4.6, QTc 492 ms, K 5.2 mmol/L, HbA1c 8.4%, ALT/AST 48/52 U/L.",
+        "sourceRef": "RECORD #57 | lab_panel_2026_02.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2026",
+        "date": "2026-02-18",
+        "event": "Critical labs: eGFR 27 (below 30), INR 4.6 supratherapeutic, venous lactate 2.7 mmol/L on continuing Metformin, K 5.3 mmol/L, TSH 5.8 mIU/L (subclinical hypothyroidism on amiodarone).",
+        "sourceRef": "RECORD #60 | lab_2026_02_critical.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2026",
+        "date": "2026-02-20",
+        "event": "Active medication reconciliation confirms all six drugs still current: Metformin 1000mg BID, Warfarin 5mg, Amiodarone 200mg, Clopidogrel 75mg, Lisinopril 20mg, Atorvastatin 40mg.",
+        "sourceRef": "RECORD #61 | pharmacy_2026_active_meds.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "2026",
+        "date": "2026-02-22",
+        "event": "Patient requests a 12-year medication safety audit for dizziness and bruising, plus eligibility screening for recruiting diabetes/CKD/cardiology trials in Saudi Arabia or globally.",
+        "sourceRef": "RECORD #62 | patient_2026_goal_note.txt",
+        "severity": "INFO"
+      }
+    ],
+    "drugSafetyAlerts": [
+      {
+        "drug": "Metformin",
+        "interactingDrugs": "CKD Stage 4 (eGFR 27), elevated venous lactate 2.7 mmol/L, Lisinopril, age 63, possible contrast procedures",
+        "severity": "CRITICAL",
+        "fdaBoxedWarning": "LACTIC ACIDOSIS: postmarketing cases of metformin-associated lactic acidosis have resulted in death, hypothermia, hypotension and resistant bradyarrhythmias, with blood lactate >5 mmol/L. Contraindicated in severe renal impairment (eGFR below 30 mL/min/1.73m2); not recommended at eGFR 30 to under 45.",
+        "reason": "eGFR fell 82 -> 27 mL/min/1.73m2 between 2014-02-14 and 2026-02-18 (RECORD #1, #57, #60), below the 30 threshold, yet Metformin 1000mg BID was still dispensed on 2026-11-10 (RECORD #64) and is on the 2026-02-20 active list (RECORD #61). Venous lactate was already 2.1 mmol/L on 2025-11-11 (RECORD #54) and 2.7 mmol/L on 2026-02-18 (RECORD #60), with bicarbonate 20 mmol/L. The SFDA/clinic playbook explicitly forbids starting or continuing metformin once eGFR drops below 30.",
+        "actionForDoctor": "Please review immediate discontinuation of Metformin and alternative glycemic control with the endocrinologist and nephrologist; check for anion-gap acidosis and repeat lactate, and hold metformin before any iodinated contrast imaging.",
+        "sourceRef": "FDA_LABEL | sitagliptin and metformin hydrochloride (ZITUVIMET) + FDA_LABEL | empagliflozin and metformin hydrochloride (SYNJARDY) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #57, #60, #61, #64"
+      },
+      {
+        "drug": "Warfarin",
+        "interactingDrugs": "Amiodarone (CYP2C9 inhibition), Clopidogrel (antiplatelet), CKD Stage 4, recent bleeding",
+        "severity": "CRITICAL",
+        "fdaBoxedWarning": "BLEEDING RISK: Warfarin sodium can cause major or fatal bleeding. Perform regular INR monitoring in all treated patients; drugs, dietary changes and other factors affect INR levels achieved.",
+        "reason": "INR rose from 1.1 (2020) to 3.1 (2023-02-14), 3.5 (2024-02-14), 4.1 (2025-02) and 4.6 (2026-02-14, RECORD #57). Clinically overt bleeding occurred on 2025-06-18 with recurrent epistaxis and large forearm ecchymoses at INR 4.1 (RECORD #51), and warfarin was resumed at the same dose. Amiodarone inhibits CYP2C9 and increases warfarin effect by roughly 30-50%; the label states coadministration increases prothrombin time by 100% after 3 to 4 days and recommends reducing warfarin by one-third to one-half. Clopidogrel adds an independent hemostatic defect.",
+        "actionForDoctor": "Please arrange urgent anticoagulation clinic review: consider warfarin dose reduction, a defined INR target of 2 to 3, re-evaluation of the need for continued triple antithrombotic therapy after 2024 PCI, and a documented bleeding-management plan.",
+        "sourceRef": "FDA_LABEL | warfarin sodium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + FDA_LABEL | clopidogrel bisulfate + RECORD #51, #57, #59, #60"
+      },
+      {
+        "drug": "Amiodarone",
+        "interactingDrugs": "Warfarin, Atorvastatin (CYP3A4), Clopidogrel, CKD Stage 4, elevated hepatic enzymes",
+        "severity": "CRITICAL",
+        "fdaBoxedWarning": "PULMONARY, HEPATIC and CARDIAC TOXICITY: reserve for life-threatening arrhythmias; pulmonary toxicity has been fatal about 10% of the time; hepatic injury can be fatal; can exacerbate arrhythmias. Obtain baseline chest X-ray, pulmonary function tests, thyroid function and liver transaminases, and monitor every 3 to 6 months.",
+        "reason": "QTc progressed 416 ms (2014) -> 454 ms (2021-11-15) -> 477 ms (2024-02-14) -> 484 ms (2025-01-20, RECORD #49) -> 492 ms (2026-01-12 and 2026-02-14, RECORD #55, #57), above the 480 ms torsades risk line. ALT/AST rose from 24/26 U/L baseline to 48/52 U/L (RECORD #57). TSH is 5.8 mIU/L indicating amiodarone-related subclinical hypothyroidism (RECORD #60). Amiodarone also raises warfarin and atorvastatin exposure.",
+        "actionForDoctor": "Please request cardiology review of continued amiodarone therapy (benefit vs QT/thyroid/hepatic toxicity), check magnesium and potassium, obtain an ECG and thyroid/liver panel, and consider whether a reduced dose or alternative rhythm strategy is appropriate.",
+        "sourceRef": "FDA_LABEL | amiodarone hydrochloride (Pacerone) + LOCAL_PROTOCOL | sfda-clinic-renal-safety-playbook.md + RECORD #49, #55, #57, #60"
+      },
+      {
+        "drug": "Clopidogrel",
+        "interactingDrugs": "Warfarin, Amiodarone, CKD-related platelet dysfunction, age 63",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE: effectiveness depends on conversion to an active metabolite, principally by CYP2C19; consider an alternative P2Y12 inhibitor in known poor metabolizers.",
+        "reason": "Clopidogrel was added on 2024-03-14 after drug-eluting stent placement while the patient was already on warfarin and amiodarone, explicitly documented as high bleeding risk (RECORD #45). Combined with INR 4.6 and prior ecchymoses/epistaxis (RECORD #51, #57), the bleeding hazard is cumulative. CKD also impairs platelet function.",
+        "actionForDoctor": "Please discuss with the cardiologist the appropriate duration of clopidogrel after the 2024 PCI, consider genotype (CYP2C19) testing or a P2Y12 alternative, and weigh against the recurrent bleeding events.",
+        "sourceRef": "FDA_LABEL | clopidogrel bisulfate + RECORD #45, #51, #57"
+      },
+      {
+        "drug": "Lisinopril",
+        "interactingDrugs": "CKD Stage 4, Potassium 5.3 mmol/L, Metformin, Warfarin",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "FETAL TOXICITY (pregnancy only). Key precautions include hyperkalemia and renal function deterioration, especially when combined with potassium-sparing agents, NSAIDs or volume depletion.",
+        "reason": "Serum potassium rose from 4.4 mmol/L (2014-2026 historical) to 5.2 mmol/L (2024-02-14 and 2025-02-14) and 5.3 mmol/L (2026-02-18, RECORD #60), with eGFR 27. ACE inhibitor use in CKD 4 with hyperkalemia requires reassessment of dose.",
+        "actionForDoctor": "Please review whether to reduce or hold lisinopril given hyperkalemia 5.3 mmol/L and eGFR 27, arrange repeat potassium and creatinine, and consider dietary potassium counseling.",
+        "sourceRef": "FDA_LABEL | lisinopril and hydrochlorothiazide tablets + RECORD #57, #60"
+      },
+      {
+        "drug": "Atorvastatin",
+        "interactingDrugs": "Amiodarone (CYP3A4 inhibition), CKD Stage 4, age over 65 threshold factors, elevated hepatic enzymes",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "None listed; main risk is myopathy and rhabdomyolysis (Warnings and Precautions 5.1) with risk factors including age 65 or greater, renal impairment, uncontrolled hypothyroidism and interacting drugs.",
+        "reason": "Atorvastatin 40mg is co-prescribed with amiodarone, which inhibits CYP3A4 and raises statin exposure. The patient also has CKD 4 (eGFR 27), subclinical hypothyroidism (TSH 5.8) and ALT/AST 48/52 U/L (RECORD #60), all of which increase myopathy and hepatic risk.",
+        "actionForDoctor": "Please check creatine kinase if muscle pain is reported, consider a lower atorvastatin dose or alternate statin, monitor liver enzymes, and treat the amiodarone-related hypothyroidism.",
+        "sourceRef": "FDA_LABEL | atorvastatin calcium + FDA_LABEL | amiodarone hydrochloride (Pacerone) + RECORD #57, #60"
+      }
+    ],
+    "imagingAndChartFindings": [
+      {
+        "filename": "qtc-12yr-trend.png",
+        "finding": "Serial ECG QTc progression from 416 ms (2014) through 468 ms (2023) to 492 ms (2026), crossing the 480 ms QT prolongation risk line drawn on the chart.",
+        "clinicalNote": "Matches RECORD #1, #39, #55 and #57. With amiodarone on board and QTc at 492 ms, the torsades threshold warrants electrolyte correction (K, Mg) and cardiology review per the SFDA playbook item 3."
+      },
+      {
+        "filename": "egfr-12yr-trend.png",
+        "finding": "Twelve-year eGFR trajectory 82 -> 55 (2020) -> 27 mL/min/1.73m2 (2026), crossing the critical metformin-stop threshold of 30 marked on the chart.",
+        "clinicalNote": "Matches RECORD #1, #25, #57 and #60. A slope of roughly 4 to 5 mL/min/1.73m2 per year indicates progressive CKD 4 and makes metformin continuation unsafe."
+      },
+      {
+        "filename": "inr-bleeding-trend.png",
+        "finding": "Coagulation INR series rising from about 1.1 (2020) to 3.1 (2023) and 4.6 (2026), above the high bleeding risk line of 3.5 drawn on the chart; chart title is truncated at 'WARFARIN AMIODA...'.",
+        "clinicalNote": "Matches RECORD #29, #39, #57 and #59. The supratherapeutic INR on Warfarin + Amiodarone + Clopidogrel coincides with documented epistaxis and ecchymoses (RECORD #51) and is flagged by SFDA playbook item 2 as requiring urgent anticoagulation clinic review when INR exceeds 4.0."
+      }
+    ],
+    "trialMatches": [
+      {
+        "nctId": "NCT03225586",
+        "title": "Prospective Urban Rural Epidemiology Study (PURE)",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "ELIGIBLE",
+        "matchReason": "Inclusion is consenting adults 35 to 70 years of age; the patient is 63. There are no exclusion criteria listed, so CKD 4, atrial fibrillation, CAD and polypharmacy do not disqualify. Observational cohort, no investigational drug exposure.",
+        "keyExclusionsChecked": [
+          "Age 35-70 (met)",
+          "No organ/renal threshold",
+          "No QTc/INR/bleeding exclusion"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT03225586"
+      },
+      {
+        "nctId": "NCT05630508",
+        "title": "Lifestyle Management App for Adults With Diabetes Type 2",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Meets adult age, Arabic-speaking, smartphone-capable, T2DM diagnosis and poor glycemic control (HbA1c 8.4%, above the >7.5% criterion). Exclusion of 'end-stage kidney disease' is a judgment call: eGFR 27 is CKD 4, not dialysis-dependent ESKD. Behavioral app intervention with minimal physical risk, but unstable INR and bleeding make the 12-week commitment uncertain.",
+        "keyExclusionsChecked": [
+          "HbA1c >7.5% (met)",
+          "Insulin use (not on insulin)",
+          "End-stage kidney disease (borderline)",
+          "Arabic language (met)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT05630508"
+      },
+      {
+        "nctId": "NCT07613307",
+        "title": "A Study of Orforglipron (LY3502970) in Participants With Type 2 Diabetes Who Observe Ramadan Fasting",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "T2D diagnosis and screening HbA1c of 8.4% fall within the 7.0% to <9.5% window, and age 63 is within 18-65. However, prolonged fasting on a GLP-1 receptor agonist while on warfarin with INR 4.6, hyperkalemia and CKD 4 raises real safety concerns; the protocol does not exclude CKD but requires stable weight and no NYHA IV heart failure.",
+        "keyExclusionsistsChecked": [
+          "HbA1c 7.0-9.5% (met at 8.4%)",
+          "Age 18-65 (met at 63)",
+          "Other diabetes forms (not applicable)",
+          "Pancreatitis history (none documented)"
+        ],
+        "keyExclusionsChecked": [
+          "HbA1c 7.0-9.5% (met at 8.4%)",
+          "Age 18-65 (met at 63)",
+          "Other diabetes forms (not applicable)",
+          "Pancreatitis history (none documented)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07613307"
+      },
+      {
+        "nctId": "NCT07931599",
+        "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide in People With Type 2 Diabetes Treated With Metformin, SGLT2 Inhibitors, or Both",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "T2D for at least 180 days and on stable daily metformin meets the inclusion criteria on paper. However, the metformin component is itself contraindicated at eGFR 27, no myocardial infarction or unstable angina hospitalization within 60 days has been documented, and concurrent warfarin/amiodarone with QTc 492 ms needs cardiology clearance before any additional glucose-lowering trial drug. No explicit CKD eGFR cutoff is stated.",
+        "keyExclusionsChecked": [
+          "eGFR threshold (not explicitly specified)",
+          "Recent MI/unstable angina within 60 days (none documented)",
+          "NYHA IV heart failure (not documented)",
+          "GLP-1 prior use (none documented)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07931599"
+      },
+      {
+        "nctId": "NCT07764354",
+        "title": "How Patient Education Helps Patients With Chronic Musculoskeletal Disorders Stick to Home Exercise for Pain Relief",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "No age limit stated and the population is chronic low back pain, knee osteoarthritis or partial rotator cuff tear. The archive does not document a specific musculoskeletal diagnosis, but physical therapy is low-risk. Exclusions are acute injury, systemic inflammatory conditions, neurologic deficits affecting exercise and cognitive impairment, none of which are clearly present.",
+        "keyExclusionsChecked": [
+          "Age (no limit)",
+          "Musculoskeletal diagnosis (not documented - needs confirmation)",
+          "Cognitive impairment (not documented)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07764354"
+      },
+      {
+        "nctId": "NCT07018791",
+        "title": "Art-Based Pain Assessment Tool in Patients With Temporomandibular Joint Disorders",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Adult aged 18 or older meets the age criterion and the study is conservative-management only. Requires a TMD diagnosis of Wilkes stage I or II, which is not documented in the archive. Excludes severe mental illness and regular opioid use, which are not documented.",
+        "keyExclusionsChecked": [
+          "Age 18+ (met at 63)",
+          "TMD Wilkes I-II (not documented)",
+          "Opioid use (none documented)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07018791"
+      },
+      {
+        "nctId": "NCT07300917",
+        "title": "1726-nm Diode Laser for Lip Fordyce Spots",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Age 18 or older and ability to consent are met. Requires clinically evident Fordyce spots with cosmetic concern, not documented in the archive. Excludes uncontrolled systemic illness and immunosuppression, so the clinician would need to decide whether advanced CKD with unstable anticoagulation counts as uncontrolled.",
+        "keyExclusionsChecked": [
+          "Age 18+ (met)",
+          "Fordyce spots present (not documented)",
+          "Uncontrolled systemic illness (CKD 4, INR 4.6 - judgement needed)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07300917"
+      },
+      {
+        "nctId": "NCT07221188",
+        "title": "A Clinical Study to Investigate the Safety and Tolerability of Efimosfermin Alfa Injection in Participants With Known or Suspected F2- or F3-stage MASH",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Exclusion criterion: serum creatinine 1.5 mg/dL or higher, or creatinine clearance 60 mL/min/1.73m2 or less. The patient's creatinine is 2.54 mg/dL and eGFR is 27, both far outside the limit. Also excludes INR of 1.3 or higher not due to therapeutic anticoagulation, and the patient's INR is 4.6.",
+        "keyExclusionsChecked": [
+          "eGFR/CrCl 60 or more (VIOLATED: eGFR 27, Cr 2.54)",
+          "INR 1.3 or more (VIOLATED: INR 4.6)",
+          "HbA1c below 9.0% (met at 8.4%)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07221188"
+      },
+      {
+        "nctId": "NCT07490769",
+        "title": "Levetiracetam Three Times Daily in Epilepsy",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Requires uncontrolled epilepsy with at least one unprovoked seizure in the last 6 months and 12 months of prior levetiracetam use. The patient has no documented seizure disorder. Also excludes renal impairment with creatinine clearance below 30, and the patient's eGFR is 27.",
+        "keyExclusionsChecked": [
+          "Epilepsy diagnosis (NOT MET)",
+          "CrCl below 30 excluded (VIOLATED: eGFR 27)",
+          "Leviteracetam monotherapy history (NOT MET)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07490769"
+      },
+      {
+        "nctId": "NCT07089251",
+        "title": "The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Requires knee joint arthroplasty. Exclusion criteria explicitly include end-stage renal disease, coagulopathy, history of heart failure, and history of arrhythmia; the patient has atrial fibrillation, CKD 4 and therapeutic anticoagulation, so multiple exclusions apply.",
+        "keyExclusionsChecked": [
+          "Arrhythmia history (VIOLATED: paroxysmal AFib)",
+          "Heart failure history (LVEF 44% - relevant)",
+          "Coagulopathy/anticoagulation (VIOLATED)",
+          "Renal impairment (CKD 4)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07089251"
+      },
+      {
+        "nctId": "NCT06341673",
+        "title": "Impact of TTNS on Bladder Symptoms Among People With MS, A RCT",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Requires a diagnosis of multiple sclerosis and bladder storage symptoms. The exclusion list explicitly includes diabetes mellitus and pacemakers or other metallic internal devices, so the patient's T2DM alone disqualifies him.",
+        "keyExclusionsChecked": [
+          "MS diagnosis (NOT MET)",
+          "Diabetes mellitus excluded (VIOLATED)",
+          "Metal/pacemaker device (cardiac stent - check)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06341673"
+      },
+      {
+        "nctId": "NCT06956222",
+        "title": "The Effect of Hybrid Tele-rehabilitation Versus In Person Rehabilitation on Pain and Function in Patients With Knee Osteoarthritis",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Requires confirmed mild-to-moderate knee osteoarthritis with pain score above 4 and BMI below 34. The archive documents no knee OA and no BMI. Exclusion of unstable medical conditions applies to a patient with INR 4.6, ongoing bleeding and QTc 492 ms.",
+        "keyExclusionsChecked": [
+          "Knee OA diagnosis (not documented)",
+          "BMI below 34 (not documented)",
+          "Unstable medical conditions (VIOLATED: INR 4.6, bleeding, QTc 492)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06956222"
+      },
+      {
+        "nctId": "NCT05190094",
+        "title": "Prediction of Treatment Efficacy of the Combination of Palbociclib/(Letrozole or Anastrozole) in First Line Metastatic Women With Luminal, HER2 Negative Advanced Breast Cancer",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Male patients are an explicit exclusion criterion and the trial requires histologically confirmed luminal breast cancer in women. The patient is male with no breast cancer diagnosis.",
+        "keyExclusionsChecked": [
+          "Sex: FEMALE only (VIOLATED)",
+          "Breast cancer diagnosis (NOT MET)",
+          "Renal function Cr 1.5x ULN (likely violated at 2.54 mg/dL)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT05190094"
+      },
+      {
+        "nctId": "NCT05412823",
+        "title": "Neurologic Function Post Intubation",
+        "country": "Saudi Arabia",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "Requires emergency endotracheal intubation of a critically ill non-trauma patient with good baseline neurologic function (mRS 1-3). There is no planned intubation in this patient and no acute critical illness documented; enrollment is event-driven, not applicable to an outpatient archive review.",
+        "keyExclusionsChecked": [
+          "Emergent intubation required (NOT MET)",
+          "Baseline mRS 1-3 (not assessed)",
+          "Age above 17 (met at 63)"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT05412823"
+      }
+    ],
+    "doctorDiscussionBrief": "RESEARCH-ONLY SUMMARY - FOR PHYSICIAN REVIEW, NOT A DIAGNOSIS OR PRESCRIPTION.\n\n1) KIDNEY AND METFORMIN (highest priority). eGFR fell from 82 mL/min/1.73m2 on 2014-02-14 (RECORD #1) to 27 on 2026-02-18 (RECORD #60), with uACR rising from 95 mg/g in 2019 to 310 mg/g in 2022 (RECORD #23, #35) and bilateral cortical thinning on the 2024 renal ultrasound (RECORD #47). Metformin 2000 mg/day is still active (RECORD #61) with lactate 2.7 mmol/L and bicarbonate 20 mmol/L (RECORD #60). Both the FDA metformin labels and the SFDA renal safety playbook prohibit continuation below eGFR 30. Question for the clinician: can metformin be stopped today and glycemic control transitioned to a safer agent reviewed by endocrinology and nephrology?\n\n2) BLEEDING AND ANTICOAGULATION. INR rose 1.1 (2020) to 4.6 (2026-02-14, RECORD #57) on Warfarin + Amiodarone + Clopidogrel, and there was a documented bleeding episode on 2025-06-18 with epistaxis and forearm ecchymoses at INR 4.1, after which the same warfarin dose was resumed (RECORD #51). The warfarin label warns of major or fatal bleeding; the amiodarone label states it increases warfarin effect by roughly 30-50% via CYP2C9 and recommends reducing warfarin by one-third to one-half; the clopidogrel label adds independent bleeding risk. The SFDA playbook item 2 calls for urgent anticoagulation clinic review when INR exceeds 4.0. Question: what is the target INR, should warfarin be dose-reduced, and is clopidogrel still indicated after the 2024 stent (RECORD #45)?\n\n3) AMIODARONE TOXICITY. QTc progressed to 492 ms (RECORD #55, #57) against a 480 ms risk line (chart qtc-12yr-trend.png), TSH is 5.8 mIU/L indicating subclinical hypothyroidism (RECORD #60), and ALT/AST are 48/52 U/L (RECORD #57). The amiodarone boxed warning covers pulmonary, hepatic and cardiac toxicity. The SFDA playbook item 3 requires ECG, electrolytes (K, Mg) and cardiology review at QTc 480 ms or higher. Question: does cardiology wish to continue, reduce or change amiodarone?\n\n4) HYPERKALEMIA. Potassium rose from 4.4 to 5.2 to 5.3 mmol/L (RECORD #57, #60) with Lisinopril 20mg and CKD 4. Question: should lisinopril be dose-reduced or held and potassium rechecked?\n\n5) OTHER DRUG-DRUG CONCERNS. Atorvastatin 40mg plus amiodarone (CYP3A4 inhibition), CKD, hypothyroidism and elevated transaminases raises myopathy risk; consider CK monitoring. Amiodarone plus clopidogrel also interacts through CYP2C19/P-gp pathways.\n\n6) TRIAL ELIGIBILITY (Saudi Arabia focus). Safety stabilization should come first: nearly every recruiting Saudi protocol targeting diabetes, kidney or cardiovascular disease excludes this patient on organ-safety grounds (for example NCT07221188 excludes eGFR at or below 60 and INR 1.3 or higher; NCT07490769 excludes CrCl below 30; NCT07089251 excludes arrhythmia and coagulopathy; NCT06341673 excludes diabetes). Broad observational registries remain open - NCT03225586 (PURE) has no exclusion criteria for consenting adults aged 35 to 70 - and a few behavioral or low-risk studies are borderline (NCT05630508, NCT07764354, NCT07613307 pending safety clearance). Per SFDA playbook item 4, any trial requiring eGFR of 30 or 45 or more must be excluded while the latest eGFR is below 30.\n\n7) SYMPTOM CORRELATION. The patient's complaints of dizziness and bruising map onto bradycardia 54-56 bpm with QTc 492 ms, hyperkalemia, and supratherapeutic anticoagulation. Recommend a comprehensive medication review with cardiology, nephrology, endocrinology and pharmacy at the next appointment, plus repeat ECG, INR, potassium, magnesium, TSH and lactate."
+  },
+  "isBundledSample": true,
+  "translatedAt": "2026-12-18T21:15:00.753Z",
+  "translationTelemetry": {
+    "model": "subq-savant-1.4",
+    "parallelShards": 14,
+    "promptTokens": 10339,
+    "completionTokens": 27873,
+    "costUsd": 0.014971,
+    "durationMs": 70190
+  }
+}

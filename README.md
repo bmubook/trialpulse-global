@@ -1,5 +1,9 @@
 # TrialPulse Global
 
+> **Live Cloud Run Demo (No API Key Required):** **[https://trialpulse-global-5whhqccsoa-uc.a.run.app](https://trialpulse-global-5whhqccsoa-uc.a.run.app)**
+>
+> Open the live app to inspect **two pre-loaded, verified bilingual (`EN` / `AR RTL`) SubQ Savant 1.4 + Snap 1.3 reports** immediately (`MIT MIMIC-IV #10014354` real hospital case & `12-Year Renal & Polypharmacy` archive) with `$0` API cost — or click **API Key** to supply your own SubQ key (**BYOK**, stored in browser `sessionStorage` only, never saved on the server) and run new audits live.
+
 **Two Clear Jobs for Any Patient Case — Zero Dependencies:**
 1. **Audit Medical History & FDA Medication Safety:** Reads full multi-year patient archives (labs, hospital notes, prescriptions, X-rays/charts) together to catch hidden longitudinal organ trends (e.g. kidney decline) and official `openFDA` Boxed-Warning drug interactions.
 2. **Match Eligibility Against Worldwide Clinical Trials (Optional):** Compares the patient's labs and active medications against recruiting treatment trials globally on `ClinicalTrials.gov` — or switch with one click to **Audit-Only mode** (records & drug safety without trials). Features a **Clean-Start Multi-Case Manager** for managing 20–200+ isolated patient cases cleanly.

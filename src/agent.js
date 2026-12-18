@@ -1,4 +1,5 @@
 import fs from 'node:fs/promises';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
@@ -11,7 +12,10 @@ import { verifyClinicalOutput } from './verifier.js';
 import { generateCaseId, buildDefaultCaseTitle, saveNewCase } from './cases-store.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const LATEST_REPORT_PATH = path.resolve(__dirname, '../reports/latest-trialpulse.json');
+const IS_HOSTED = process.env.PUBLIC_HOSTED === '1' || Boolean(process.env.K_SERVICE);
+export const LATEST_REPORT_PATH = IS_HOSTED
+  ? path.join(os.tmpdir(), 'trialpulse-reports', 'latest-trialpulse.json')
+  : path.resolve(__dirname, '../reports/latest-trialpulse.json');
 
 const MAX_ACTIVE_SESSIONS = 25;
 const activeSessions = new Map();

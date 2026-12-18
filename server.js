@@ -43,7 +43,9 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const MIMIC_CASE1_DIR = path.join(__dirname, 'data', 'mimic-case-1');
+const SAMPLE_REPORTS_DIR = path.join(__dirname, 'data', 'sample-reports');
 const ENV_PATH = path.join(__dirname, '.env');
+const IS_HOSTED = process.env.PUBLIC_HOSTED === '1' || Boolean(process.env.K_SERVICE);
 
 const MAX_JSON_BYTES = 120 * 1024 * 1024; // up to 120 MiB to support 50 MiB Files API PDF/DOCX uploads in base64
 
@@ -75,6 +77,79 @@ loadDotEnv();
 function getApiKey() {
   return String(process.env.SUBQ_API_KEY || '').trim();
 }
+
+function resolveRequestApiKey(req) {
+  const headerKey = String(req?.headers?.['x-subq-api-key'] || '').trim();
+  if (headerKey && headerKey.length >= 8 && headerKey.length <= 256) {
+    return headerKey;
+  }
+  return getApiKey();
+}
+
+function summarizeBundledSample(rec) {
+  const a = rec.analysis || {};
+  const alerts = Array.isArray(a.drugSafetyAlerts) ? a.drugSafetyAlerts : [];
+  const criticalCount = alerts.filter((d) => String(d?.severity || '').toUpperCase() === 'CRITICAL').length;
+  const trials = Array.isArray(a.trialMatches) ? a.trialMatches : [];
+  const eligibleCount = trials.filter((t) => String(t?.eligibilityStatus || '').toUpperCase() === 'ELIGIBLE').length;
+  const langs = Object.keys(rec.translations || { [rec.language || 'en']: true }).filter(Boolean);
+  return {
+    caseId: rec.caseId,
+    title: sanitizeCaseTitle(rec.caseTitle || rec.title || rec.caseId),
+    archiveMode: rec.archiveMode || null,
+    country: rec.country || 'Global',
+    language: rec.language || 'en',
+    languagesAvailable: [...new Set(langs)],
+    fileCount: rec.metrics?.fileCount ?? 0,
+    imageCount: rec.metrics?.imageCount ?? 0,
+    latestEgfr: rec.metrics?.latestEgfr ?? null,
+    latestInr: rec.metrics?.latestInr ?? null,
+    latestQtcMs: rec.metrics?.latestQtcMs ?? null,
+    dateShifted: Boolean(rec.metrics?.dateShifted),
+    minYear: rec.metrics?.minYear ?? null,
+    maxYear: rec.metrics?.maxYear ?? null,
+    alertsCount: alerts.length,
+    criticalAlertsCount: criticalCount,
+    trialsCount: trials.length,
+    eligibleTrialsCount: eligibleCount,
+    chatTurns: 0,
+    totalCostUsd: rec.aggregateTelemetry?.totalCostUsd ?? 0,
+    savantPromptTokens: rec.savantTelemetry?.promptTokens ?? 0,
+    snapQuestionsEvaluated: rec.aggregateTelemetry?.snapQuestionsEvaluated ?? 0,
+    isBundledSample: true,
+    createdAt: rec.createdAt || rec.completedAt || new Date().toISOString(),
+    updatedAt: rec.updatedAt || rec.translatedAt || rec.completedAt || new Date().toISOString()
+  };
+}
+
+const bundledSamplesMap = new Map();
+const bundledSamplesSummaries = [];
+
+async function loadBundledSampleReports() {
+  bundledSamplesMap.clear();
+  bundledSamplesSummaries.length = 0;
+  try {
+    const entries = await fsp.readdir(SAMPLE_REPORTS_DIR, { withFileTypes: true });
+    for (const ent of entries) {
+      if (!ent.isFile() || !ent.name.endsWith('.json')) continue;
+      try {
+        const raw = await fsp.readFile(path.join(SAMPLE_REPORTS_DIR, ent.name), 'utf8');
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.caseId && parsed.analysis) {
+          const rec = { ...parsed, isBundledSample: true };
+          bundledSamplesMap.set(rec.caseId, rec);
+          bundledSamplesSummaries.push(summarizeBundledSample(rec));
+        }
+      } catch {
+        // skip invalid sample file cleanly
+      }
+    }
+    bundledSamplesSummaries.sort((a, b) => a.caseId.localeCompare(b.caseId));
+  } catch {
+    // sample-reports directory optional
+  }
+}
+await loadBundledSampleReports();
 
 async function attachSubqFilesForUnsupportedDocs(apiKey, patientFiles = []) {
   try {
@@ -198,7 +273,9 @@ function isAllowedOrigin(req) {
   if (!origin) return true;
   try {
     const u = new URL(origin);
-    return u.hostname === '127.0.0.1' || u.hostname === 'localhost';
+    if (u.hostname === '127.0.0.1' || u.hostname === 'localhost') return true;
+    const hostHeader = String(req.headers.host || '').trim().toLowerCase();
+    return Boolean(hostHeader && u.host.toLowerCase() === hostHeader);
   } catch {
     return false;
   }
@@ -251,15 +328,46 @@ export function createServer() {
           ok: true,
           app: 'TrialPulse Global',
           hasApiKey: Boolean(getApiKey()),
+          hostedMode: IS_HOSTED,
+          sampleReportsCount: bundledSamplesSummaries.length,
           archiveFiles: currentArchive.files.length
         });
       }
 
+      if (method === 'GET' && pathname === '/api/sample-reports') {
+        if (bundledSamplesSummaries.length === 0) await loadBundledSampleReports();
+        return sendJson(res, 200, {
+          ok: true,
+          hostedMode: IS_HOSTED,
+          samples: bundledSamplesSummaries
+        });
+      }
+
+      if (method === 'GET' && pathname.startsWith('/api/sample-reports/')) {
+        if (bundledSamplesSummaries.length === 0) await loadBundledSampleReports();
+        let sampleId = '';
+        try {
+          sampleId = decodeURIComponent(pathname.slice('/api/sample-reports/'.length));
+        } catch {
+          return sendJson(res, 400, { error: 'Malformed sampleId in URL.' });
+        }
+        const sample = bundledSamplesMap.get(sampleId);
+        if (!sample) return sendJson(res, 404, { error: 'Sample report not found.' });
+        return sendJson(res, 200, {
+          ok: true,
+          caseRecord: sample,
+          chatCacheWarm: false,
+          chatMode: 'report-only'
+        });
+      }
+
       if (method === 'GET' && pathname === '/api/settings') {
-        const key = getApiKey();
+        const key = resolveRequestApiKey(req);
         return sendJson(res, 200, {
           hasApiKey: Boolean(key),
           maskedKey: maskKey(key),
+          hostedMode: IS_HOSTED,
+          sampleReportsCount: bundledSamplesSummaries.length,
           supportedCountries: SUPPORTED_COUNTRIES
         });
       }
@@ -269,6 +377,9 @@ export function createServer() {
         const newKey = String(body.apiKey || '').trim();
         if (!newKey) {
           return sendJson(res, 400, { error: 'apiKey is required.' });
+        }
+        if (IS_HOSTED) {
+          return sendJson(res, 200, { ok: true, hostedByok: true, maskedKey: maskKey(newKey) });
         }
         process.env.SUBQ_API_KEY = newKey;
         const lines = [`SUBQ_API_KEY=${newKey}`, `PORT=${process.env.PORT || 4174}`];
@@ -363,7 +474,7 @@ export function createServer() {
         const patientFiles = ingestUploadedFiles(rawIncoming);
 
         // Optional SubQ Files API (up to 50 MiB PDF/Word) fallback for low-text scanned PDFs or DOCX files
-        await attachSubqFilesForUnsupportedDocs(getApiKey(), patientFiles);
+        await attachSubqFilesForUnsupportedDocs(resolveRequestApiKey(req), patientFiles);
 
         const prevArchive = resolveStagingArchive(body.archiveId);
         const canAppendToPrev = append && prevArchive.mode === 'user-upload' && Array.isArray(prevArchive.files);
@@ -423,12 +534,15 @@ export function createServer() {
       }
 
       if (method === 'POST' && pathname === '/api/archive/scan-folder') {
+        if (IS_HOSTED) {
+          return sendJson(res, 403, { error: 'Local folder scanning is disabled in hosted cloud mode. Please upload files from your browser instead.' });
+        }
         const body = await readJsonBody(req, 64 * 1024);
         const files = await scanPatientFolder(body.folderPath);
         if (files.length === 0) {
           return sendJson(res, 400, { error: 'No supported medical files (.pdf, .docx, .doc, .txt, .md, .csv, .json, .png, .jpg, .webp) found.' });
         }
-        await attachSubqFilesForUnsupportedDocs(getApiKey(), files);
+        await attachSubqFilesForUnsupportedDocs(resolveRequestApiKey(req), files);
         const prevArchive = resolveStagingArchive(body.archiveId);
         const canKeepPrevProtocols = prevArchive.mode === 'user-upload' || prevArchive.mode === 'local-folder';
         const folderBase = path.basename(path.resolve(String(body.folderPath).trim())) || 'Local Folder';
@@ -444,9 +558,13 @@ export function createServer() {
 
       if (method === 'POST' && pathname === '/api/agent/run') {
         const body = await readJsonBody(req, 2 * 1024 * 1024);
-        const apiKey = getApiKey();
+        const apiKey = resolveRequestApiKey(req);
         if (!apiKey) {
-          return sendJson(res, 400, { error: 'SUBQ_API_KEY is missing. Add your SubQ API key in Settings.' });
+          return sendJson(res, 400, {
+            error: IS_HOSTED
+              ? 'Enter your own SubQ API key in Settings (BYOK — stored only in your browser session) to run a live analysis, or open one of the pre-loaded verified reports instantly.'
+              : 'SUBQ_API_KEY is missing. Add your SubQ API key in Settings.'
+          });
         }
         const activeArchive = resolveStagingArchive(body.archiveId);
         if (!activeArchive.files || activeArchive.files.length === 0) {
@@ -544,6 +662,27 @@ export function createServer() {
         const offset = Number(reqUrl.searchParams.get('offset') || 0);
         const q = reqUrl.searchParams.get('q') || '';
         const list = await listCases({ limit, offset, q });
+        if (IS_HOSTED && bundledSamplesSummaries.length > 0) {
+          const query = String(q || '').trim().toLowerCase();
+          const filteredSamples = query
+            ? bundledSamplesSummaries.filter((c) =>
+                `${c.title || ''} ${c.caseId || ''} ${c.country || ''} ${c.archiveMode || ''}`.toLowerCase().includes(query)
+              )
+            : bundledSamplesSummaries;
+          const sampleIds = new Set(filteredSamples.map((s) => s.caseId));
+          const merged = [
+            ...filteredSamples,
+            ...list.cases.filter((c) => !sampleIds.has(c.caseId)).map((c) => ({
+              ...c,
+              chatCacheWarm: isSessionWarm(c.sessionId)
+            }))
+          ];
+          return sendJson(res, 200, {
+            ok: true,
+            total: merged.length,
+            cases: merged.slice(Math.max(0, offset), Math.max(0, offset) + Math.max(1, Math.min(100, limit)))
+          });
+        }
         return sendJson(res, 200, {
           ok: true,
           total: list.total,
@@ -562,7 +701,16 @@ export function createServer() {
           return sendJson(res, 400, { error: 'Malformed caseId in URL.' });
         }
         if (method === 'GET') {
-          const caseRecord = await getCaseById(caseId);
+          let caseRecord = await getCaseById(caseId);
+          if (!caseRecord && bundledSamplesMap.has(caseId)) {
+            caseRecord = bundledSamplesMap.get(caseId);
+            return sendJson(res, 200, {
+              ok: true,
+              caseRecord,
+              chatCacheWarm: false,
+              chatMode: 'report-only'
+            });
+          }
           if (!caseRecord) return sendJson(res, 404, { error: 'Saved case not found.' });
           const warm = isSessionWarm(caseRecord.sessionId);
           return sendJson(res, 200, {
@@ -573,12 +721,18 @@ export function createServer() {
           });
         }
         if (method === 'PATCH') {
+          if (bundledSamplesMap.has(caseId)) {
+            return sendJson(res, 403, { error: 'Verified bundled sample reports are read-only.' });
+          }
           const body = await readJsonBody(req, 32 * 1024);
           const renamed = await renameCaseById(caseId, body.title);
           if (!renamed) return sendJson(res, 404, { error: 'Saved case not found.' });
           return sendJson(res, 200, { ok: true, summary: renamed.summary, caseTitle: renamed.summary.title });
         }
         if (method === 'DELETE') {
+          if (bundledSamplesMap.has(caseId)) {
+            return sendJson(res, 403, { error: 'Verified bundled sample reports are read-only.' });
+          }
           const deleted = await deleteCaseById(caseId, { syncLatestPath: LATEST_REPORT_PATH });
           if (!deleted) return sendJson(res, 404, { error: 'Saved case not found.' });
           evictSession(deleted.sessionId);
@@ -588,14 +742,18 @@ export function createServer() {
 
       if (method === 'POST' && pathname === '/api/chat') {
         const body = await readJsonBody(req, 512 * 1024);
-        const apiKey = getApiKey();
+        const apiKey = resolveRequestApiKey(req);
         if (!apiKey) {
-          return sendJson(res, 400, { error: 'SUBQ_API_KEY is missing.' });
+          return sendJson(res, 400, {
+            error: IS_HOSTED
+              ? 'Enter your own SubQ API key in Settings (BYOK) to ask live follow-up questions.'
+              : 'SUBQ_API_KEY is missing.'
+          });
         }
         const caseId = body.caseId ? String(body.caseId) : '';
         const question = String(body.question || '').trim();
         const chatLang = body.language === 'ar' ? 'ar' : 'en';
-        const fallbackReport = caseId ? await getCaseById(caseId) : null;
+        const fallbackReport = caseId ? (bundledSamplesMap.get(caseId) || (await getCaseById(caseId))) : null;
         try {
           const out = await chatWithArchive({
             apiKey,
@@ -604,7 +762,7 @@ export function createServer() {
             language: chatLang,
             fallbackReport
           });
-          if (caseId && fallbackReport) {
+          if (caseId && fallbackReport && !bundledSamplesMap.has(caseId)) {
             await appendCaseChat(caseId, [
               { role: 'user', text: question },
               { role: 'assistant', text: out.answer, telemetry: out.telemetry, chatMode: out.chatMode }
@@ -627,7 +785,9 @@ export function createServer() {
       if (method === 'POST' && pathname === '/api/translate-report') {
         const body = await readJsonBody(req, 12 * 1024 * 1024);
         const reqCaseId = body.caseId || body.report?.caseId || '';
-        const storedCase = reqCaseId ? await getCaseById(String(reqCaseId)).catch(() => null) : null;
+        const storedCase = reqCaseId
+          ? (bundledSamplesMap.get(String(reqCaseId)) || (await getCaseById(String(reqCaseId)).catch(() => null)))
+          : null;
         const report = storedCase || body.report || (await getLatestCase()) || (await loadLatestPersistedReport());
         if (!report?.analysis) {
           return sendJson(res, 404, { error: 'No report analysis available to translate.' });
@@ -647,7 +807,7 @@ export function createServer() {
           translatedAnalysis = cachedTranslations[targetLanguage];
           telemetry = { model: 'bilingual-cache', parallelShards: 0, promptTokens: 0, completionTokens: 0, costUsd: 0, durationMs: 1, cachedTranslation: true };
         } else {
-          const apiKey = getApiKey();
+          const apiKey = resolveRequestApiKey(req);
           if (!apiKey) {
             return sendJson(res, 400, { error: 'SUBQ_API_KEY is missing.' });
           }
@@ -670,7 +830,7 @@ export function createServer() {
           translations: cachedTranslations,
           analysis: translatedAnalysis
         };
-        if (storedCase?.caseId) {
+        if (storedCase?.caseId && !bundledSamplesMap.has(storedCase.caseId)) {
           updatedReport =
             (await updateCaseTranslation(storedCase.caseId, {
               language: targetLanguage,
@@ -693,7 +853,9 @@ export function createServer() {
       if (method === 'POST' && pathname === '/api/export') {
         const body = await readJsonBody(req, 4 * 1024 * 1024);
         const reqCaseId = body.caseId || body.report?.caseId || '';
-        const storedCase = reqCaseId ? await getCaseById(String(reqCaseId)).catch(() => null) : null;
+        const storedCase = reqCaseId
+          ? (bundledSamplesMap.get(String(reqCaseId)) || (await getCaseById(String(reqCaseId)).catch(() => null)))
+          : null;
         const report = storedCase || body.report || (await getLatestCase()) || (await loadLatestPersistedReport());
         if (!report) return sendJson(res, 404, { error: 'No completed report to export.' });
         const reqLang = (body.language || report.language) === 'ar' ? 'ar' : 'en';
@@ -819,8 +981,9 @@ export function createServer() {
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const PORT = Number(process.env.PORT || 4174);
+  const HOST = process.env.HOST || (IS_HOSTED ? '0.0.0.0' : '127.0.0.1');
   const server = createServer();
-  server.listen(PORT, '127.0.0.1', () => {
-    console.log(`TrialPulse Global running at http://127.0.0.1:${PORT}`);
+  server.listen(PORT, HOST, () => {
+    console.log(`TrialPulse Global running at http://${HOST}:${PORT} (hostedMode=${IS_HOSTED})`);
   });
 }

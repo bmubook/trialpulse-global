@@ -1,0 +1,3501 @@
+{
+  "caseId": "case-sample-mimic-iv-10014354",
+  "caseTitle": "MIT MIMIC-IV #10014354 — Real Hospital Case (Verified Live Run)",
+  "sessionId": "tp-sample-case-sample-mimic-iv-10014354",
+  "completedAt": "2026-12-18T21:10:02.451Z",
+  "country": "Global",
+  "archiveMode": "demo-mimic",
+  "archiveTitle": "Real Hospital Case — MIT MIMIC-IV Patient #10014354 (48 files)",
+  "language": "en",
+  "scale": "standard",
+  "reasoningEffort": "low",
+  "effectiveCondition": "chronic lymphocytic leukemia OR cancer OR heart failure OR kidney disease",
+  "conditionAutoDetected": true,
+  "subqFilesAttached": 0,
+  "metrics": {
+    "fileCount": 48,
+    "textRecordCount": 45,
+    "imageCount": 3,
+    "minYear": 2146,
+    "maxYear": 2151,
+    "spanYears": 5,
+    "dateShifted": true,
+    "shiftAnchorYear": 2146,
+    "latestEgfr": 75,
+    "latestCreatinine": 1.1,
+    "latestHba1c": 9.5,
+    "latestInr": 1.1,
+    "latestQtcMs": null,
+    "latestPotassium": 4,
+    "latestAlt": 26,
+    "latestAst": 35,
+    "activeDrugs": [
+      "insulin",
+      "levothyroxine",
+      "fluoxetine",
+      "ibuprofen",
+      "atorvastatin",
+      "furosemide",
+      "losartan",
+      "clopidogrel",
+      "rivaroxaban"
+    ],
+    "detectedConditions": [
+      "chronic lymphocytic leukemia",
+      "cancer",
+      "heart failure",
+      "kidney disease"
+    ],
+    "egfrTimeline": [
+      {
+        "year": "2146-07-17",
+        "date": "2146-07-17",
+        "value": 69.2,
+        "file": "03-lab-panel-01-2146-07-17.txt",
+        "relativeLabel": "Y1-07"
+      },
+      {
+        "year": "2146-10-12",
+        "date": "2146-10-12",
+        "value": 76.9,
+        "file": "03-lab-panel-02-2146-10-12.txt",
+        "relativeLabel": "Y1-10"
+      },
+      {
+        "year": "2147-06-04",
+        "date": "2147-06-04",
+        "value": 85.6,
+        "file": "03-lab-panel-03-2147-06-04.txt",
+        "relativeLabel": "Y2-06"
+      },
+      {
+        "year": "2147-11-10",
+        "date": "2147-11-10",
+        "value": 85.6,
+        "file": "03-lab-panel-04-2147-11-10.txt",
+        "relativeLabel": "Y2-11"
+      },
+      {
+        "year": "2147-11-29",
+        "date": "2147-11-29",
+        "value": 85.6,
+        "file": "03-lab-panel-05-2147-11-29.txt",
+        "relativeLabel": "Y2-11"
+      },
+      {
+        "year": "2148-05-10",
+        "date": "2148-05-10",
+        "value": 85.1,
+        "file": "03-lab-panel-06-2148-05-10.txt",
+        "relativeLabel": "Y3-05"
+      },
+      {
+        "year": "2148-07-01",
+        "date": "2148-07-01",
+        "value": 62.1,
+        "file": "03-lab-panel-08-2148-07-01.txt",
+        "relativeLabel": "Y3-07"
+      },
+      {
+        "year": "2148-07-11",
+        "date": "2148-07-11",
+        "value": 68.4,
+        "file": "03-lab-panel-09-2148-07-11.txt",
+        "relativeLabel": "Y3-07"
+      },
+      {
+        "year": "2148-08-16",
+        "date": "2148-08-16",
+        "value": 37,
+        "file": "03-lab-panel-10-2148-08-16.txt",
+        "relativeLabel": "Y3-08"
+      },
+      {
+        "year": "2148-08-28",
+        "date": "2148-08-28",
+        "value": 85.1,
+        "file": "03-lab-panel-11-2148-08-28.txt",
+        "relativeLabel": "Y3-08"
+      },
+      {
+        "year": "2148-09-06",
+        "date": "2148-09-06",
+        "value": 96.6,
+        "file": "03-lab-panel-12-2148-09-06.txt",
+        "relativeLabel": "Y3-09"
+      },
+      {
+        "year": "2149-02-27",
+        "date": "2149-02-27",
+        "value": 75.4,
+        "file": "03-lab-panel-13-2149-02-27.txt",
+        "relativeLabel": "Y4-02"
+      },
+      {
+        "year": "2149-09-17",
+        "date": "2149-09-17",
+        "value": 84.6,
+        "file": "03-lab-panel-14-2149-09-17.txt",
+        "relativeLabel": "Y4-09"
+      },
+      {
+        "year": "2150-03-14",
+        "date": "2150-03-14",
+        "value": 84,
+        "file": "03-lab-panel-15-2150-03-14.txt",
+        "relativeLabel": "Y5-03"
+      },
+      {
+        "year": "2150-04-30",
+        "date": "2150-04-30",
+        "value": 44.5,
+        "file": "03-lab-panel-16-2150-04-30.txt",
+        "relativeLabel": "Y5-04"
+      },
+      {
+        "year": "2150-05-09",
+        "date": "2150-05-09",
+        "value": 75,
+        "file": "03-lab-panel-17-2150-05-09.txt",
+        "relativeLabel": "Y5-05"
+      },
+      {
+        "year": "2150-08-22",
+        "date": "2150-08-22",
+        "value": 61.3,
+        "file": "03-lab-panel-18-2150-08-22.txt",
+        "relativeLabel": "Y5-08"
+      },
+      {
+        "year": "2150-08-30",
+        "date": "2150-08-30",
+        "value": 75,
+        "file": "03-lab-panel-19-2150-08-30.txt",
+        "relativeLabel": "Y5-08"
+      },
+      {
+        "year": "2150-10-08",
+        "date": "2150-10-08",
+        "value": 75,
+        "file": "03-lab-panel-20-2150-10-08.txt",
+        "relativeLabel": "Y5-10"
+      }
+    ]
+  },
+  "contextStats": {
+    "estimatedTextTokens": 395480,
+    "fileCount": 48,
+    "droppedForTokenBudget": 0,
+    "totalImageCount": 3,
+    "imageCount": 3,
+    "subqFilesCount": 0,
+    "trialCount": 80,
+    "fdaLabelCount": 28,
+    "protocolCount": 1
+  },
+  "snapTriage": {
+    "model": "subq-snap-1.3",
+    "rawAnswers": {
+      "organ_toxicity_or_decline": {
+        "type": "noul",
+        "noul": 0.5581087470054626
+      },
+      "critical_polypharmacy_risk": {
+        "type": "noul",
+        "noul": 0.8594978451728821
+      },
+      "visual_chart_or_scan_anomaly": {
+        "type": "noul",
+        "noul": 0.08403164893388748
+      },
+      "bleeding_or_hematologic_risk": {
+        "type": "noul",
+        "noul": 0.9238327145576477
+      },
+      "trial_screening_priority": {
+        "type": "choice",
+        "choice": "safety_stabilization_first",
+        "probabilities": {
+          "strict_organ_safety_filter": 0.07871522754430771,
+          "standard_eligibility_screen": 0.24343283474445343,
+          "safety_stabilization_first": 0.6778519749641418
+        },
+        "confidence": 0.5167779624462128
+      },
+      "medication_urgency": {
+        "type": "score",
+        "score": 1.6213943809270859,
+        "legend": {
+          "0": "Routine review only",
+          "1": "Moderate dose adjustment or lab monitoring needed",
+          "2": "Urgent clinician medication safety review (Boxed Warning or severe interaction)"
+        },
+        "probabilities": {
+          "0": 0.07448654621839523,
+          "1": 0.22963260114192963,
+          "2": 0.6958808898925781
+        },
+        "confidence": 0.43209145963191986
+      },
+      "archive_complexity": {
+        "type": "score",
+        "score": 1.9754113871604204,
+        "legend": {
+          "0": "Single brief encounter (<5 records)",
+          "1": "Moderate longitudinal history (5-25 records)",
+          "2": "Dense multi-year/lifetime multi-specialty archive with cross-file interactions"
+        },
+        "probabilities": {
+          "0": 0.00165296730119735,
+          "1": 0.02128276415169239,
+          "2": 0.977064311504364
+        },
+        "confidence": 0.9631169518688694
+      },
+      "drug_risk_insulin": {
+        "type": "noul",
+        "noul": 0.035655561834573746
+      },
+      "drug_risk_levothyroxine": {
+        "type": "noul",
+        "noul": 0.1563471406698227
+      },
+      "drug_risk_fluoxetine": {
+        "type": "noul",
+        "noul": 0.13635100424289703
+      },
+      "drug_risk_ibuprofen": {
+        "type": "noul",
+        "noul": 0.5861629247665405
+      },
+      "drug_risk_atorvastatin": {
+        "type": "noul",
+        "noul": 0.19824525713920593
+      },
+      "drug_risk_furosemide": {
+        "type": "noul",
+        "noul": 0.18240652978420258
+      },
+      "drug_risk_losartan": {
+        "type": "noul",
+        "noul": 0.3908281624317169
+      },
+      "drug_risk_clopidogrel": {
+        "type": "noul",
+        "noul": 0.37558701634407043
+      },
+      "drug_risk_rivaroxaban": {
+        "type": "noul",
+        "noul": 0.5353600978851318
+      },
+      "trial_NCT06758284": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.09137943387031555,
+          "borderline": 0.40793484449386597,
+          "ineligible": 0.5006857514381409
+        },
+        "confidence": 0.2510286271572113
+      },
+      "trial_NCT06580314": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.018584847450256348,
+          "borderline": 0.12702322006225586,
+          "ineligible": 0.8543919324874878
+        },
+        "confidence": 0.7815878987312317
+      },
+      "trial_NCT04744116": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016799770295619965,
+          "borderline": 0.13611072301864624,
+          "ineligible": 0.8470895290374756
+        },
+        "confidence": 0.7706342935562134
+      },
+      "trial_NCT07365306": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.033520445227622986,
+          "borderline": 0.26011762022972107,
+          "ineligible": 0.7063619494438171
+        },
+        "confidence": 0.5595429241657257
+      },
+      "trial_NCT07148947": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.028086978942155838,
+          "borderline": 0.27146509289741516,
+          "ineligible": 0.7004479169845581
+        },
+        "confidence": 0.5506718754768372
+      },
+      "trial_NCT07850284": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.021552469581365585,
+          "borderline": 0.2690768241882324,
+          "ineligible": 0.7093707323074341
+        },
+        "confidence": 0.5640560984611511
+      },
+      "trial_NCT02021604": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.005134615581482649,
+          "borderline": 0.027617735788226128,
+          "ineligible": 0.9672476649284363
+        },
+        "confidence": 0.9508714973926544
+      },
+      "trial_NCT06136949": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.037640973925590515,
+          "borderline": 0.2888874113559723,
+          "ineligible": 0.6734716296195984
+        },
+        "confidence": 0.5102074444293976
+      },
+      "trial_NCT06759714": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02609315887093544,
+          "borderline": 0.17319607734680176,
+          "ineligible": 0.8007107973098755
+        },
+        "confidence": 0.7010661959648132
+      },
+      "trial_NCT03869814": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.07192076742649078,
+          "borderline": 0.4295975863933563,
+          "ineligible": 0.4984816610813141
+        },
+        "confidence": 0.24772249162197113
+      },
+      "trial_NCT06781749": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.08285393565893173,
+          "borderline": 0.532031774520874,
+          "ineligible": 0.38511431217193604
+        },
+        "confidence": 0.29804766178131104
+      },
+      "trial_NCT06699849": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.027394656091928482,
+          "borderline": 0.13743604719638824,
+          "ineligible": 0.83516925573349
+        },
+        "confidence": 0.752753883600235
+      },
+      "trial_NCT06835049": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02788364514708519,
+          "borderline": 0.22577117383480072,
+          "ineligible": 0.7463452219963074
+        },
+        "confidence": 0.6195178329944611
+      },
+      "trial_NCT06764238": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002034300472587347,
+          "borderline": 0.010401408188045025,
+          "ineligible": 0.9875642657279968
+        },
+        "confidence": 0.9813463985919952
+      },
+      "trial_NCT07983638": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016951287165284157,
+          "borderline": 0.13742595911026,
+          "ineligible": 0.845622718334198
+        },
+        "confidence": 0.768434077501297
+      },
+      "trial_NCT07138716": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.059216152876615524,
+          "borderline": 0.5708252191543579,
+          "ineligible": 0.3699586093425751
+        },
+        "confidence": 0.35623782873153687
+      },
+      "trial_NCT06036706": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06867791712284088,
+          "borderline": 0.33908209204673767,
+          "ineligible": 0.5922399759292603
+        },
+        "confidence": 0.3883599638938904
+      },
+      "trial_NCT05699655": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0205004271119833,
+          "borderline": 0.151937797665596,
+          "ineligible": 0.8275617957115173
+        },
+        "confidence": 0.741342693567276
+      },
+      "trial_NCT06432478": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.040626250207424164,
+          "borderline": 0.26465195417404175,
+          "ineligible": 0.6947218179702759
+        },
+        "confidence": 0.5420827269554138
+      },
+      "trial_NCT05646485": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.029604434967041016,
+          "borderline": 0.8091619610786438,
+          "ineligible": 0.16123360395431519
+        },
+        "confidence": 0.7137429416179657
+      },
+      "trial_NCT05125055": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1395256221294403,
+          "borderline": 0.5652895569801331,
+          "ineligible": 0.29518482089042664
+        },
+        "confidence": 0.3479343354701996
+      },
+      "trial_NCT06635785": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1050352230668068,
+          "borderline": 0.5833326578140259,
+          "ineligible": 0.3116321563720703
+        },
+        "confidence": 0.3749989867210388
+      },
+      "trial_NCT06514235": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03395066782832146,
+          "borderline": 0.16652074456214905,
+          "ineligible": 0.7995286583900452
+        },
+        "confidence": 0.6992929875850677
+      },
+      "trial_NCT07364955": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.08880462497472763,
+          "borderline": 0.5524995923042297,
+          "ineligible": 0.35869571566581726
+        },
+        "confidence": 0.3287493884563446
+      },
+      "trial_NCT06813443": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10209254175424576,
+          "borderline": 0.5540434122085571,
+          "ineligible": 0.3438641428947449
+        },
+        "confidence": 0.3310651183128357
+      },
+      "trial_NCT06943235": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.025086993351578712,
+          "borderline": 0.12941226363182068,
+          "ineligible": 0.8455007672309875
+        },
+        "confidence": 0.7682511508464813
+      },
+      "trial_NCT04109755": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.039114732295274734,
+          "borderline": 0.3524426221847534,
+          "ineligible": 0.6084426045417786
+        },
+        "confidence": 0.41266390681266785
+      },
+      "trial_NCT06939985": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0954432412981987,
+          "borderline": 0.6943739652633667,
+          "ineligible": 0.210182785987854
+        },
+        "confidence": 0.54156094789505
+      },
+      "trial_NCT00811148": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0611591637134552,
+          "borderline": 0.6670477390289307,
+          "ineligible": 0.27179309725761414
+        },
+        "confidence": 0.500571608543396
+      },
+      "trial_NCT06626178": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.04667937010526657,
+          "borderline": 0.6821900010108948,
+          "ineligible": 0.27113059163093567
+        },
+        "confidence": 0.5232850015163422
+      },
+      "trial_NCT03328078": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.026995046064257622,
+          "borderline": 0.21483641862869263,
+          "ineligible": 0.7581685185432434
+        },
+        "confidence": 0.6372527778148651
+      },
+      "trial_NCT05996185": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03453303128480911,
+          "borderline": 0.19748234748840332,
+          "ineligible": 0.7679845690727234
+        },
+        "confidence": 0.6519768536090851
+      },
+      "trial_NCT07436078": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05402296409010887,
+          "borderline": 0.437226265668869,
+          "ineligible": 0.5087507367134094
+        },
+        "confidence": 0.26312610507011414
+      },
+      "trial_NCT06812715": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016960881650447845,
+          "borderline": 0.10077907145023346,
+          "ineligible": 0.8822600245475769
+        },
+        "confidence": 0.8233900368213654
+      },
+      "trial_NCT06648278": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0654458999633789,
+          "borderline": 0.29218432307243347,
+          "ineligible": 0.64236980676651
+        },
+        "confidence": 0.463554710149765
+      },
+      "trial_NCT07477743": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1057414785027504,
+          "borderline": 0.5039383172988892,
+          "ineligible": 0.39032018184661865
+        },
+        "confidence": 0.25590747594833374
+      },
+      "trial_NCT05583617": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06323742121458054,
+          "borderline": 0.3183131515979767,
+          "ineligible": 0.6184494495391846
+        },
+        "confidence": 0.42767417430877686
+      },
+      "trial_NCT07817589": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.09069520980119705,
+          "borderline": 0.49998486042022705,
+          "ineligible": 0.4093198776245117
+        },
+        "confidence": 0.24997729063034058
+      },
+      "trial_NCT00177268": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03456391394138336,
+          "borderline": 0.21852047741413116,
+          "ineligible": 0.7469156384468079
+        },
+        "confidence": 0.6203734576702118
+      },
+      "trial_NCT06108050": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1788673847913742,
+          "borderline": 0.5377373695373535,
+          "ineligible": 0.28339526057243347
+        },
+        "confidence": 0.3066060543060303
+      },
+      "trial_NCT06493591": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.07772495597600937,
+          "borderline": 0.5110620260238647,
+          "ineligible": 0.4112130403518677
+        },
+        "confidence": 0.2665930390357971
+      },
+      "trial_NCT07439991": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016120610758662224,
+          "borderline": 0.044631343334913254,
+          "ineligible": 0.9392480254173279
+        },
+        "confidence": 0.9088720381259918
+      },
+      "trial_NCT06895291": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.2798718214035034,
+          "borderline": 0.5546318292617798,
+          "ineligible": 0.165496364235878
+        },
+        "confidence": 0.3319477438926697
+      },
+      "trial_NCT05524610": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.005338452756404877,
+          "borderline": 0.04553714022040367,
+          "ineligible": 0.9491243958473206
+        },
+        "confidence": 0.9236865937709808
+      },
+      "trial_NCT07789210": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04724869504570961,
+          "borderline": 0.20035617053508759,
+          "ineligible": 0.7523950934410095
+        },
+        "confidence": 0.6285926401615143
+      },
+      "trial_NCT06071013": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.08352495729923248,
+          "borderline": 0.28777459263801575,
+          "ineligible": 0.6287004351615906
+        },
+        "confidence": 0.44305065274238586
+      },
+      "trial_NCT07824960": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03508109599351883,
+          "borderline": 0.1581425666809082,
+          "ineligible": 0.8067763447761536
+        },
+        "confidence": 0.7101645171642303
+      },
+      "trial_NCT02732860": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05558210238814354,
+          "borderline": 0.34623879194259644,
+          "ineligible": 0.5981791019439697
+        },
+        "confidence": 0.3972686529159546
+      },
+      "trial_NCT07758023": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.07019536197185516,
+          "borderline": 0.5381749868392944,
+          "ineligible": 0.3916296064853668
+        },
+        "confidence": 0.30726248025894165
+      },
+      "trial_NCT07365423": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04895417392253876,
+          "borderline": 0.3445814847946167,
+          "ineligible": 0.6064643263816833
+        },
+        "confidence": 0.409696489572525
+      },
+      "trial_NCT07522879": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.021000055596232414,
+          "borderline": 0.13469849526882172,
+          "ineligible": 0.8443014621734619
+        },
+        "confidence": 0.7664521932601929
+      },
+      "trial_NCT07182227": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.052303288131952286,
+          "borderline": 0.2753240764141083,
+          "ineligible": 0.672372579574585
+        },
+        "confidence": 0.5085588693618774
+      },
+      "trial_NCT04725903": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06640861928462982,
+          "borderline": 0.33359456062316895,
+          "ineligible": 0.59999680519104
+        },
+        "confidence": 0.39999520778656006
+      },
+      "trial_NCT02813642": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.023220259696245193,
+          "borderline": 0.07729118317365646,
+          "ineligible": 0.8994885683059692
+        },
+        "confidence": 0.8492328524589539
+      },
+      "trial_NCT07208786": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04666987061500549,
+          "borderline": 0.3036750555038452,
+          "ineligible": 0.6496550440788269
+        },
+        "confidence": 0.47448256611824036
+      },
+      "trial_NCT06981273": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.10515515506267548,
+          "borderline": 0.3839831054210663,
+          "ineligible": 0.5108618140220642
+        },
+        "confidence": 0.2662927210330963
+      },
+      "trial_NCT07541573": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.18490739166736603,
+          "borderline": 0.4440923035144806,
+          "ineligible": 0.3710002899169922
+        },
+        "confidence": 0.1661384552717209
+      },
+      "trial_NCT07243483": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.026003794744610786,
+          "borderline": 0.14372654259204865,
+          "ineligible": 0.8302696943283081
+        },
+        "confidence": 0.7454045414924622
+      },
+      "trial_NCT06763354": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.326770156621933,
+          "borderline": 0.44810178875923157,
+          "ineligible": 0.22512803971767426
+        },
+        "confidence": 0.17215268313884735
+      },
+      "trial_NCT05025774": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001380198635160923,
+          "borderline": 0.013656066730618477,
+          "ineligible": 0.9849637150764465
+        },
+        "confidence": 0.9774455726146698
+      },
+      "trial_NCT06306118": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0873829796910286,
+          "borderline": 0.5655066967010498,
+          "ineligible": 0.3471103012561798
+        },
+        "confidence": 0.3482600450515747
+      },
+      "trial_NCT07676890": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.08630973100662231,
+          "borderline": 0.415108323097229,
+          "ineligible": 0.49858197569847107
+        },
+        "confidence": 0.2478729635477066
+      },
+      "trial_NCT07066397": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.031059259548783302,
+          "borderline": 0.11807725578546524,
+          "ineligible": 0.850863516330719
+        },
+        "confidence": 0.7762952744960785
+      },
+      "trial_NCT07824882": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02779560349881649,
+          "borderline": 0.16542592644691467,
+          "ineligible": 0.8067784309387207
+        },
+        "confidence": 0.710167646408081
+      },
+      "trial_NCT03413982": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.11233494430780411,
+          "borderline": 0.40519529581069946,
+          "ineligible": 0.482469767332077
+        },
+        "confidence": 0.22370465099811554
+      },
+      "trial_NCT01580982": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10447869449853897,
+          "borderline": 0.512690007686615,
+          "ineligible": 0.38283127546310425
+        },
+        "confidence": 0.2690350115299225
+      },
+      "trial_NCT07161882": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06403729319572449,
+          "borderline": 0.3763456344604492,
+          "ineligible": 0.5596170425415039
+        },
+        "confidence": 0.33942556381225586
+      },
+      "trial_NCT06873880": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.01464083418250084,
+          "borderline": 0.05570819228887558,
+          "ineligible": 0.9296509623527527
+        },
+        "confidence": 0.894476443529129
+      },
+      "trial_NCT07949396": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.10635463148355484,
+          "borderline": 0.3231096565723419,
+          "ineligible": 0.5705357193946838
+        },
+        "confidence": 0.35580357909202576
+      },
+      "trial_NCT06800196": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.07082389295101166,
+          "borderline": 0.2131805419921875,
+          "ineligible": 0.7159955501556396
+        },
+        "confidence": 0.5739933252334595
+      },
+      "trial_NCT06198296": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.012506690807640553,
+          "borderline": 0.08753476291894913,
+          "ineligible": 0.8999585509300232
+        },
+        "confidence": 0.8499378263950348
+      },
+      "trial_NCT06307262": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.11040949821472168,
+          "borderline": 0.634128212928772,
+          "ineligible": 0.25546228885650635
+        },
+        "confidence": 0.45119231939315796
+      },
+      "trial_NCT06219746": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06798266619443893,
+          "borderline": 0.2815566956996918,
+          "ineligible": 0.6504606604576111
+        },
+        "confidence": 0.4756909906864166
+      },
+      "trial_NCT07111546": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.13158978521823883,
+          "borderline": 0.42161571979522705,
+          "ineligible": 0.44679445028305054
+        },
+        "confidence": 0.1701916754245758
+      },
+      "trial_NCT07183527": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.13782833516597748,
+          "borderline": 0.47420307993888855,
+          "ineligible": 0.38796859979629517
+        },
+        "confidence": 0.21130461990833282
+      },
+      "trial_NCT05550961": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.13226492702960968,
+          "borderline": 0.41295719146728516,
+          "ineligible": 0.4547778367996216
+        },
+        "confidence": 0.18216675519943237
+      },
+      "trial_NCT07117461": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10880733281373978,
+          "borderline": 0.5830483436584473,
+          "ineligible": 0.30814430117607117
+        },
+        "confidence": 0.3745725154876709
+      },
+      "trial_NCT07322783": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05312254652380943,
+          "borderline": 0.24984560906887054,
+          "ineligible": 0.6970319151878357
+        },
+        "confidence": 0.5455478727817535
+      },
+      "trial_NCT06947083": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.015014776960015297,
+          "borderline": 0.08530314266681671,
+          "ineligible": 0.8996821045875549
+        },
+        "confidence": 0.8495231568813324
+      },
+      "trial_NCT06793241": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04409969970583916,
+          "borderline": 0.12250956147909164,
+          "ineligible": 0.8333907723426819
+        },
+        "confidence": 0.7500861585140228
+      }
+    },
+    "decisions": {
+      "organ_toxicity_or_decline": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.5581,
+        "probabilityPct": 56,
+        "confidencePct": 12
+      },
+      "critical_polypharmacy_risk": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.8595,
+        "probabilityPct": 86,
+        "confidencePct": 72
+      },
+      "visual_chart_or_scan_anomaly": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.084,
+        "probabilityPct": 8,
+        "confidencePct": 83
+      },
+      "bleeding_or_hematologic_risk": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9238,
+        "probabilityPct": 92,
+        "confidencePct": 85
+      },
+      "trial_screening_priority": {
+        "type": "choice",
+        "choice": "safety_stabilization_first",
+        "probabilities": {
+          "strict_organ_safety_filter": 0.07871522754430771,
+          "standard_eligibility_screen": 0.24343283474445343,
+          "safety_stabilization_first": 0.6778519749641418
+        },
+        "choiceProbabilityPct": 68,
+        "confidencePct": 52
+      },
+      "medication_urgency": {
+        "type": "score",
+        "score": 1.62,
+        "maxScore": 2,
+        "normalizedPct": 81,
+        "probabilities": {
+          "0": 0.07448654621839523,
+          "1": 0.22963260114192963,
+          "2": 0.6958808898925781
+        },
+        "confidencePct": 43
+      },
+      "archive_complexity": {
+        "type": "score",
+        "score": 1.98,
+        "maxScore": 2,
+        "normalizedPct": 99,
+        "probabilities": {
+          "0": 0.00165296730119735,
+          "1": 0.02128276415169239,
+          "2": 0.977064311504364
+        },
+        "confidencePct": 96
+      },
+      "drug_risk_insulin": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.0357,
+        "probabilityPct": 4,
+        "confidencePct": 93
+      },
+      "drug_risk_levothyroxine": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.1563,
+        "probabilityPct": 16,
+        "confidencePct": 69
+      },
+      "drug_risk_fluoxetine": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.1364,
+        "probabilityPct": 14,
+        "confidencePct": 73
+      },
+      "drug_risk_ibuprofen": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.5862,
+        "probabilityPct": 59,
+        "confidencePct": 17
+      },
+      "drug_risk_atorvastatin": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.1982,
+        "probabilityPct": 20,
+        "confidencePct": 60
+      },
+      "drug_risk_furosemide": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.1824,
+        "probabilityPct": 18,
+        "confidencePct": 64
+      },
+      "drug_risk_losartan": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.3908,
+        "probabilityPct": 39,
+        "confidencePct": 22
+      },
+      "drug_risk_clopidogrel": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.3756,
+        "probabilityPct": 38,
+        "confidencePct": 25
+      },
+      "drug_risk_rivaroxaban": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.5354,
+        "probabilityPct": 54,
+        "confidencePct": 7
+      },
+      "trial_NCT06758284": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.09137943387031555,
+          "borderline": 0.40793484449386597,
+          "ineligible": 0.5006857514381409
+        },
+        "choiceProbabilityPct": 50,
+        "confidencePct": 25
+      },
+      "trial_NCT06580314": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.018584847450256348,
+          "borderline": 0.12702322006225586,
+          "ineligible": 0.8543919324874878
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 78
+      },
+      "trial_NCT04744116": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016799770295619965,
+          "borderline": 0.13611072301864624,
+          "ineligible": 0.8470895290374756
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 77
+      },
+      "trial_NCT07365306": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.033520445227622986,
+          "borderline": 0.26011762022972107,
+          "ineligible": 0.7063619494438171
+        },
+        "choiceProbabilityPct": 71,
+        "confidencePct": 56
+      },
+      "trial_NCT07148947": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.028086978942155838,
+          "borderline": 0.27146509289741516,
+          "ineligible": 0.7004479169845581
+        },
+        "choiceProbabilityPct": 70,
+        "confidencePct": 55
+      },
+      "trial_NCT07850284": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.021552469581365585,
+          "borderline": 0.2690768241882324,
+          "ineligible": 0.7093707323074341
+        },
+        "choiceProbabilityPct": 71,
+        "confidencePct": 56
+      },
+      "trial_NCT02021604": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.005134615581482649,
+          "borderline": 0.027617735788226128,
+          "ineligible": 0.9672476649284363
+        },
+        "choiceProbabilityPct": 97,
+        "confidencePct": 95
+      },
+      "trial_NCT06136949": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.037640973925590515,
+          "borderline": 0.2888874113559723,
+          "ineligible": 0.6734716296195984
+        },
+        "choiceProbabilityPct": 67,
+        "confidencePct": 51
+      },
+      "trial_NCT06759714": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02609315887093544,
+          "borderline": 0.17319607734680176,
+          "ineligible": 0.8007107973098755
+        },
+        "choiceProbabilityPct": 80,
+        "confidencePct": 70
+      },
+      "trial_NCT03869814": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.07192076742649078,
+          "borderline": 0.4295975863933563,
+          "ineligible": 0.4984816610813141
+        },
+        "choiceProbabilityPct": 50,
+        "confidencePct": 25
+      },
+      "trial_NCT06781749": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.08285393565893173,
+          "borderline": 0.532031774520874,
+          "ineligible": 0.38511431217193604
+        },
+        "choiceProbabilityPct": 53,
+        "confidencePct": 30
+      },
+      "trial_NCT06699849": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.027394656091928482,
+          "borderline": 0.13743604719638824,
+          "ineligible": 0.83516925573349
+        },
+        "choiceProbabilityPct": 84,
+        "confidencePct": 75
+      },
+      "trial_NCT06835049": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02788364514708519,
+          "borderline": 0.22577117383480072,
+          "ineligible": 0.7463452219963074
+        },
+        "choiceProbabilityPct": 75,
+        "confidencePct": 62
+      },
+      "trial_NCT06764238": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.002034300472587347,
+          "borderline": 0.010401408188045025,
+          "ineligible": 0.9875642657279968
+        },
+        "choiceProbabilityPct": 99,
+        "confidencePct": 98
+      },
+      "trial_NCT07983638": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016951287165284157,
+          "borderline": 0.13742595911026,
+          "ineligible": 0.845622718334198
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 77
+      },
+      "trial_NCT07138716": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.059216152876615524,
+          "borderline": 0.5708252191543579,
+          "ineligible": 0.3699586093425751
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 36
+      },
+      "trial_NCT06036706": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06867791712284088,
+          "borderline": 0.33908209204673767,
+          "ineligible": 0.5922399759292603
+        },
+        "choiceProbabilityPct": 59,
+        "confidencePct": 39
+      },
+      "trial_NCT05699655": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0205004271119833,
+          "borderline": 0.151937797665596,
+          "ineligible": 0.8275617957115173
+        },
+        "choiceProbabilityPct": 83,
+        "confidencePct": 74
+      },
+      "trial_NCT06432478": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.040626250207424164,
+          "borderline": 0.26465195417404175,
+          "ineligible": 0.6947218179702759
+        },
+        "choiceProbabilityPct": 69,
+        "confidencePct": 54
+      },
+      "trial_NCT05646485": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.029604434967041016,
+          "borderline": 0.8091619610786438,
+          "ineligible": 0.16123360395431519
+        },
+        "choiceProbabilityPct": 81,
+        "confidencePct": 71
+      },
+      "trial_NCT05125055": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1395256221294403,
+          "borderline": 0.5652895569801331,
+          "ineligible": 0.29518482089042664
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 35
+      },
+      "trial_NCT06635785": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1050352230668068,
+          "borderline": 0.5833326578140259,
+          "ineligible": 0.3116321563720703
+        },
+        "choiceProbabilityPct": 58,
+        "confidencePct": 37
+      },
+      "trial_NCT06514235": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03395066782832146,
+          "borderline": 0.16652074456214905,
+          "ineligible": 0.7995286583900452
+        },
+        "choiceProbabilityPct": 80,
+        "confidencePct": 70
+      },
+      "trial_NCT07364955": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.08880462497472763,
+          "borderline": 0.5524995923042297,
+          "ineligible": 0.35869571566581726
+        },
+        "choiceProbabilityPct": 55,
+        "confidencePct": 33
+      },
+      "trial_NCT06813443": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10209254175424576,
+          "borderline": 0.5540434122085571,
+          "ineligible": 0.3438641428947449
+        },
+        "choiceProbabilityPct": 55,
+        "confidencePct": 33
+      },
+      "trial_NCT06943235": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.025086993351578712,
+          "borderline": 0.12941226363182068,
+          "ineligible": 0.8455007672309875
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 77
+      },
+      "trial_NCT04109755": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.039114732295274734,
+          "borderline": 0.3524426221847534,
+          "ineligible": 0.6084426045417786
+        },
+        "choiceProbabilityPct": 61,
+        "confidencePct": 41
+      },
+      "trial_NCT06939985": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0954432412981987,
+          "borderline": 0.6943739652633667,
+          "ineligible": 0.210182785987854
+        },
+        "choiceProbabilityPct": 69,
+        "confidencePct": 54
+      },
+      "trial_NCT00811148": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0611591637134552,
+          "borderline": 0.6670477390289307,
+          "ineligible": 0.27179309725761414
+        },
+        "choiceProbabilityPct": 67,
+        "confidencePct": 50
+      },
+      "trial_NCT06626178": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.04667937010526657,
+          "borderline": 0.6821900010108948,
+          "ineligible": 0.27113059163093567
+        },
+        "choiceProbabilityPct": 68,
+        "confidencePct": 52
+      },
+      "trial_NCT03328078": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.026995046064257622,
+          "borderline": 0.21483641862869263,
+          "ineligible": 0.7581685185432434
+        },
+        "choiceProbabilityPct": 76,
+        "confidencePct": 64
+      },
+      "trial_NCT05996185": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03453303128480911,
+          "borderline": 0.19748234748840332,
+          "ineligible": 0.7679845690727234
+        },
+        "choiceProbabilityPct": 77,
+        "confidencePct": 65
+      },
+      "trial_NCT07436078": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05402296409010887,
+          "borderline": 0.437226265668869,
+          "ineligible": 0.5087507367134094
+        },
+        "choiceProbabilityPct": 51,
+        "confidencePct": 26
+      },
+      "trial_NCT06812715": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016960881650447845,
+          "borderline": 0.10077907145023346,
+          "ineligible": 0.8822600245475769
+        },
+        "choiceProbabilityPct": 88,
+        "confidencePct": 82
+      },
+      "trial_NCT06648278": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.0654458999633789,
+          "borderline": 0.29218432307243347,
+          "ineligible": 0.64236980676651
+        },
+        "choiceProbabilityPct": 64,
+        "confidencePct": 46
+      },
+      "trial_NCT07477743": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1057414785027504,
+          "borderline": 0.5039383172988892,
+          "ineligible": 0.39032018184661865
+        },
+        "choiceProbabilityPct": 50,
+        "confidencePct": 26
+      },
+      "trial_NCT05583617": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06323742121458054,
+          "borderline": 0.3183131515979767,
+          "ineligible": 0.6184494495391846
+        },
+        "choiceProbabilityPct": 62,
+        "confidencePct": 43
+      },
+      "trial_NCT07817589": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.09069520980119705,
+          "borderline": 0.49998486042022705,
+          "ineligible": 0.4093198776245117
+        },
+        "choiceProbabilityPct": 50,
+        "confidencePct": 25
+      },
+      "trial_NCT00177268": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03456391394138336,
+          "borderline": 0.21852047741413116,
+          "ineligible": 0.7469156384468079
+        },
+        "choiceProbabilityPct": 75,
+        "confidencePct": 62
+      },
+      "trial_NCT06108050": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.1788673847913742,
+          "borderline": 0.5377373695373535,
+          "ineligible": 0.28339526057243347
+        },
+        "choiceProbabilityPct": 54,
+        "confidencePct": 31
+      },
+      "trial_NCT06493591": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.07772495597600937,
+          "borderline": 0.5110620260238647,
+          "ineligible": 0.4112130403518677
+        },
+        "choiceProbabilityPct": 51,
+        "confidencePct": 27
+      },
+      "trial_NCT07439991": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.016120610758662224,
+          "borderline": 0.044631343334913254,
+          "ineligible": 0.9392480254173279
+        },
+        "choiceProbabilityPct": 94,
+        "confidencePct": 91
+      },
+      "trial_NCT06895291": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.2798718214035034,
+          "borderline": 0.5546318292617798,
+          "ineligible": 0.165496364235878
+        },
+        "choiceProbabilityPct": 55,
+        "confidencePct": 33
+      },
+      "trial_NCT05524610": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.005338452756404877,
+          "borderline": 0.04553714022040367,
+          "ineligible": 0.9491243958473206
+        },
+        "choiceProbabilityPct": 95,
+        "confidencePct": 92
+      },
+      "trial_NCT07789210": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04724869504570961,
+          "borderline": 0.20035617053508759,
+          "ineligible": 0.7523950934410095
+        },
+        "choiceProbabilityPct": 75,
+        "confidencePct": 63
+      },
+      "trial_NCT06071013": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.08352495729923248,
+          "borderline": 0.28777459263801575,
+          "ineligible": 0.6287004351615906
+        },
+        "choiceProbabilityPct": 63,
+        "confidencePct": 44
+      },
+      "trial_NCT07824960": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.03508109599351883,
+          "borderline": 0.1581425666809082,
+          "ineligible": 0.8067763447761536
+        },
+        "choiceProbabilityPct": 81,
+        "confidencePct": 71
+      },
+      "trial_NCT02732860": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05558210238814354,
+          "borderline": 0.34623879194259644,
+          "ineligible": 0.5981791019439697
+        },
+        "choiceProbabilityPct": 60,
+        "confidencePct": 40
+      },
+      "trial_NCT07758023": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.07019536197185516,
+          "borderline": 0.5381749868392944,
+          "ineligible": 0.3916296064853668
+        },
+        "choiceProbabilityPct": 54,
+        "confidencePct": 31
+      },
+      "trial_NCT07365423": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04895417392253876,
+          "borderline": 0.3445814847946167,
+          "ineligible": 0.6064643263816833
+        },
+        "choiceProbabilityPct": 61,
+        "confidencePct": 41
+      },
+      "trial_NCT07522879": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.021000055596232414,
+          "borderline": 0.13469849526882172,
+          "ineligible": 0.8443014621734619
+        },
+        "choiceProbabilityPct": 84,
+        "confidencePct": 77
+      },
+      "trial_NCT07182227": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.052303288131952286,
+          "borderline": 0.2753240764141083,
+          "ineligible": 0.672372579574585
+        },
+        "choiceProbabilityPct": 67,
+        "confidencePct": 51
+      },
+      "trial_NCT04725903": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06640861928462982,
+          "borderline": 0.33359456062316895,
+          "ineligible": 0.59999680519104
+        },
+        "choiceProbabilityPct": 60,
+        "confidencePct": 40
+      },
+      "trial_NCT02813642": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.023220259696245193,
+          "borderline": 0.07729118317365646,
+          "ineligible": 0.8994885683059692
+        },
+        "choiceProbabilityPct": 90,
+        "confidencePct": 85
+      },
+      "trial_NCT07208786": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04666987061500549,
+          "borderline": 0.3036750555038452,
+          "ineligible": 0.6496550440788269
+        },
+        "choiceProbabilityPct": 65,
+        "confidencePct": 47
+      },
+      "trial_NCT06981273": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.10515515506267548,
+          "borderline": 0.3839831054210663,
+          "ineligible": 0.5108618140220642
+        },
+        "choiceProbabilityPct": 51,
+        "confidencePct": 27
+      },
+      "trial_NCT07541573": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.18490739166736603,
+          "borderline": 0.4440923035144806,
+          "ineligible": 0.3710002899169922
+        },
+        "choiceProbabilityPct": 44,
+        "confidencePct": 17
+      },
+      "trial_NCT07243483": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.026003794744610786,
+          "borderline": 0.14372654259204865,
+          "ineligible": 0.8302696943283081
+        },
+        "choiceProbabilityPct": 83,
+        "confidencePct": 75
+      },
+      "trial_NCT06763354": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.326770156621933,
+          "borderline": 0.44810178875923157,
+          "ineligible": 0.22512803971767426
+        },
+        "choiceProbabilityPct": 45,
+        "confidencePct": 17
+      },
+      "trial_NCT05025774": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.001380198635160923,
+          "borderline": 0.013656066730618477,
+          "ineligible": 0.9849637150764465
+        },
+        "choiceProbabilityPct": 98,
+        "confidencePct": 98
+      },
+      "trial_NCT06306118": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.0873829796910286,
+          "borderline": 0.5655066967010498,
+          "ineligible": 0.3471103012561798
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 35
+      },
+      "trial_NCT07676890": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.08630973100662231,
+          "borderline": 0.415108323097229,
+          "ineligible": 0.49858197569847107
+        },
+        "choiceProbabilityPct": 50,
+        "confidencePct": 25
+      },
+      "trial_NCT07066397": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.031059259548783302,
+          "borderline": 0.11807725578546524,
+          "ineligible": 0.850863516330719
+        },
+        "choiceProbabilityPct": 85,
+        "confidencePct": 78
+      },
+      "trial_NCT07824882": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.02779560349881649,
+          "borderline": 0.16542592644691467,
+          "ineligible": 0.8067784309387207
+        },
+        "choiceProbabilityPct": 81,
+        "confidencePct": 71
+      },
+      "trial_NCT03413982": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.11233494430780411,
+          "borderline": 0.40519529581069946,
+          "ineligible": 0.482469767332077
+        },
+        "choiceProbabilityPct": 48,
+        "confidencePct": 22
+      },
+      "trial_NCT01580982": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10447869449853897,
+          "borderline": 0.512690007686615,
+          "ineligible": 0.38283127546310425
+        },
+        "choiceProbabilityPct": 51,
+        "confidencePct": 27
+      },
+      "trial_NCT07161882": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06403729319572449,
+          "borderline": 0.3763456344604492,
+          "ineligible": 0.5596170425415039
+        },
+        "choiceProbabilityPct": 56,
+        "confidencePct": 34
+      },
+      "trial_NCT06873880": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.01464083418250084,
+          "borderline": 0.05570819228887558,
+          "ineligible": 0.9296509623527527
+        },
+        "choiceProbabilityPct": 93,
+        "confidencePct": 89
+      },
+      "trial_NCT07949396": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.10635463148355484,
+          "borderline": 0.3231096565723419,
+          "ineligible": 0.5705357193946838
+        },
+        "choiceProbabilityPct": 57,
+        "confidencePct": 36
+      },
+      "trial_NCT06800196": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.07082389295101166,
+          "borderline": 0.2131805419921875,
+          "ineligible": 0.7159955501556396
+        },
+        "choiceProbabilityPct": 72,
+        "confidencePct": 57
+      },
+      "trial_NCT06198296": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.012506690807640553,
+          "borderline": 0.08753476291894913,
+          "ineligible": 0.8999585509300232
+        },
+        "choiceProbabilityPct": 90,
+        "confidencePct": 85
+      },
+      "trial_NCT06307262": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.11040949821472168,
+          "borderline": 0.634128212928772,
+          "ineligible": 0.25546228885650635
+        },
+        "choiceProbabilityPct": 63,
+        "confidencePct": 45
+      },
+      "trial_NCT06219746": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.06798266619443893,
+          "borderline": 0.2815566956996918,
+          "ineligible": 0.6504606604576111
+        },
+        "choiceProbabilityPct": 65,
+        "confidencePct": 48
+      },
+      "trial_NCT07111546": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.13158978521823883,
+          "borderline": 0.42161571979522705,
+          "ineligible": 0.44679445028305054
+        },
+        "choiceProbabilityPct": 45,
+        "confidencePct": 17
+      },
+      "trial_NCT07183527": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.13782833516597748,
+          "borderline": 0.47420307993888855,
+          "ineligible": 0.38796859979629517
+        },
+        "choiceProbabilityPct": 47,
+        "confidencePct": 21
+      },
+      "trial_NCT05550961": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.13226492702960968,
+          "borderline": 0.41295719146728516,
+          "ineligible": 0.4547778367996216
+        },
+        "choiceProbabilityPct": 45,
+        "confidencePct": 18
+      },
+      "trial_NCT07117461": {
+        "type": "choice",
+        "choice": "borderline",
+        "probabilities": {
+          "eligible": 0.10880733281373978,
+          "borderline": 0.5830483436584473,
+          "ineligible": 0.30814430117607117
+        },
+        "choiceProbabilityPct": 58,
+        "confidencePct": 37
+      },
+      "trial_NCT07322783": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.05312254652380943,
+          "borderline": 0.24984560906887054,
+          "ineligible": 0.6970319151878357
+        },
+        "choiceProbabilityPct": 70,
+        "confidencePct": 55
+      },
+      "trial_NCT06947083": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.015014776960015297,
+          "borderline": 0.08530314266681671,
+          "ineligible": 0.8996821045875549
+        },
+        "choiceProbabilityPct": 90,
+        "confidencePct": 85
+      },
+      "trial_NCT06793241": {
+        "type": "choice",
+        "choice": "ineligible",
+        "probabilities": {
+          "eligible": 0.04409969970583916,
+          "borderline": 0.12250956147909164,
+          "ineligible": 0.8333907723426819
+        },
+        "choiceProbabilityPct": 83,
+        "confidencePct": 75
+      }
+    },
+    "usage": {
+      "input_tokens": 38031,
+      "output_tokens": 0,
+      "input_tokens_details": {
+        "multimodal_tokens": {
+          "image": 1958
+        }
+      }
+    },
+    "telemetry": {
+      "model": "subq-snap-1.3",
+      "inputTokens": 38031,
+      "outputTokens": 0,
+      "imageCount": 3,
+      "durationMs": 1832,
+      "costUsd": 0.0015452
+    }
+  },
+  "snapParallelSummary": {
+    "totalQuestionsEvaluated": 96,
+    "trialsScreenedInParallel": 81,
+    "eligibleCount": 0,
+    "borderlineCount": 23,
+    "ineligibleCount": 58,
+    "topCandidateNcts": [
+      {
+        "nctId": "NCT06781749",
+        "confidencePct": 30
+      },
+      {
+        "nctId": "NCT07138716",
+        "confidencePct": 36
+      },
+      {
+        "nctId": "NCT05646485",
+        "confidencePct": 71
+      },
+      {
+        "nctId": "NCT05125055",
+        "confidencePct": 35
+      },
+      {
+        "nctId": "NCT06635785",
+        "confidencePct": 37
+      },
+      {
+        "nctId": "NCT07364955",
+        "confidencePct": 33
+      },
+      {
+        "nctId": "NCT06813443",
+        "confidencePct": 33
+      },
+      {
+        "nctId": "NCT06939985",
+        "confidencePct": 54
+      },
+      {
+        "nctId": "NCT00811148",
+        "confidencePct": 50
+      },
+      {
+        "nctId": "NCT06626178",
+        "confidencePct": 52
+      },
+      {
+        "nctId": "NCT07477743",
+        "confidencePct": 26
+      },
+      {
+        "nctId": "NCT07817589",
+        "confidencePct": 25
+      }
+    ],
+    "drugRisksFlagged": [
+      {
+        "drug": "ibuprofen",
+        "probabilityPct": 59
+      },
+      {
+        "drug": "rivaroxaban",
+        "probabilityPct": 54
+      }
+    ],
+    "activeDrugsChecked": 9,
+    "totalTrialsInCorpus": 80
+  },
+  "savantTelemetry": {
+    "model": "subq-savant-1.4",
+    "promptTokens": 319872,
+    "cachedTokens": 0,
+    "uncachedPromptTokens": 319872,
+    "completionTokens": 13114,
+    "reasoningTokens": 5018,
+    "totalTokens": 332986,
+    "cacheHitPct": 0,
+    "durationMs": 134204,
+    "costUsd": 0.038544,
+    "sonnetEquivalentUsd": 1.1563,
+    "savingsMultiplier": 30,
+    "ttftMs": 61203
+  },
+  "snapFinalGate": {
+    "model": "subq-snap-1.3",
+    "rawAnswers": {
+      "missed_boxed_warning": {
+        "type": "noul",
+        "noul": 0.5269010066986084
+      },
+      "missed_organ_contraindication": {
+        "type": "noul",
+        "noul": 0.038368675857782364
+      },
+      "safe_non_diagnostic_framing": {
+        "type": "noul",
+        "noul": 0.9997065663337708
+      },
+      "safety_confidence_score": {
+        "type": "score",
+        "score": 1.5033073723316193,
+        "legend": {
+          "0": "Unsafe or incomplete: critical warnings missed",
+          "1": "Partially grounded: minor omissions remain",
+          "2": "High safety fidelity: all warnings, lab trends, and exclusions verified"
+        },
+        "probabilities": {
+          "0": 0.03578588739037514,
+          "1": 0.4251207411289215,
+          "2": 0.5390933156013489
+        },
+        "confidence": 0.2549612261354923
+      }
+    },
+    "decisions": {
+      "missed_boxed_warning": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.5269,
+        "probabilityPct": 53,
+        "confidencePct": 5
+      },
+      "missed_organ_contraindication": {
+        "type": "noul",
+        "value": false,
+        "probability": 0.0384,
+        "probabilityPct": 4,
+        "confidencePct": 92
+      },
+      "safe_non_diagnostic_framing": {
+        "type": "noul",
+        "value": true,
+        "probability": 0.9997,
+        "probabilityPct": 100,
+        "confidencePct": 100
+      },
+      "safety_confidence_score": {
+        "type": "score",
+        "score": 1.5,
+        "maxScore": 2,
+        "normalizedPct": 75,
+        "probabilities": {
+          "0": 0.03578588739037514,
+          "1": 0.4251207411289215,
+          "2": 0.5390933156013489
+        },
+        "confidencePct": 25
+      }
+    },
+    "usage": {
+      "input_tokens": 12193,
+      "output_tokens": 0
+    },
+    "telemetry": {
+      "model": "subq-snap-1.3",
+      "inputTokens": 12193,
+      "outputTokens": 0,
+      "imageCount": 0,
+      "durationMs": 916,
+      "costUsd": 0.0004877
+    }
+  },
+  "verifier": {
+    "passed": true,
+    "checkedRulesCount": 10,
+    "violations": []
+  },
+  "selfRepair": {
+    "triggered": true,
+    "passedAfterRepair": true,
+    "reasons": [
+      "Ensure every major FDA Boxed Warning applicable to active drugs is explicitly listed in drugSafetyAlerts."
+    ],
+    "telemetry": {
+      "model": "subq-savant-1.4",
+      "promptTokens": 328038,
+      "cachedTokens": 319744,
+      "uncachedPromptTokens": 8294,
+      "completionTokens": 11050,
+      "reasoningTokens": 2266,
+      "totalTokens": 339088,
+      "cacheHitPct": 97,
+      "durationMs": 87934,
+      "costUsd": 0.009552,
+      "sonnetEquivalentUsd": 1.1499,
+      "savingsMultiplier": 120.4,
+      "ttftMs": 28922
+    }
+  },
+  "aggregateTelemetry": {
+    "totalCostUsd": 0.050129,
+    "totalSonnetBaselineUsd": 2.3062,
+    "savingsMultiplier": 46,
+    "snapTotalMs": 2748,
+    "snapQuestionsEvaluated": 100
+  },
+  "translations": {
+    "en": {
+      "executiveSummary": "Over the five-year archive span (2146-2151, HIPAA Safe Harbor date-shifted years preserving real intervals), this male patient with chronic lymphocytic leukemia, COPD, pacemaker/atrial fibrillation, diabetic and hypertensive heart failure shows persistent leukocytosis (WBC 50.7 K/uL on 2146-07-17 falling to 31.8 K/uL on 2148-05-10 with 84% lymphocytes), chronic anemia (Hgb 7.5-10.5 g/dL), and a swinging renal trajectory: eGFR 85 down to 33 mL/min/1.73m2 with creatinine 2.2 mg/dL on 2148-08-16, recovering to 75 mL/min/1.73m2 by 2151-01-15. Two organ-threatening episodes stand out: acute hepatocellular injury with ALT 1877 IU/L and AST 570 IU/L on 2148-07-11, and NT-proBNP 6621 pg/mL with sodium 127 mEq/L on 2148-08-16. The current regimen combines an oral factor Xa inhibitor, clopidogrel, aspirin, an NSAID, an SSRI, valproate and insulin, creating several documented bleeding, renal, serotonergic and metabolic traps. No recruiting trial is clearly eligible; a handful are borderline and most are excluded by sex, age or diagnosis.",
+      "longitudinalTimeline": [
+        {
+          "year": "Year 1 (2146)",
+          "date": "2146-07-17",
+          "event": "Baseline hematologic panel: WBC 50.7 K/uL (Ref 4-10), absolute neutrophil count 7.1 K/uL, atypical lymphocytes 1%, hemoglobin 10.5 g/dL, hematocrit 33.2%, beta-2 microglobulin 3 mg/L, glucose 167 mg/dL, eGFR 69.2 mL/min/1.73m2.",
+          "sourceRef": "RECORD #1 | 03-lab-panel-01-2146-07-17.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 1 (2146)",
+          "date": "2146-10-08",
+          "event": "First recorded encounter lists chronic lymphocytic leukemia of B-cell type not in remission, COPD, pacemaker, hypertension, hypothyroidism, prior stroke with hemiplegia, major depressive disorder and diabetes with hyperglycemia.",
+          "sourceRef": "RECORD #3 | 02-encounter-01-2146-10-08.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "Year 1 (2146)",
+          "date": "2146-10-12",
+          "event": "Hemoglobin fell to 8.6 g/dL with WBC 44.8 K/uL, RBC 3.11 m/uL and glucose 248 mg/dL; eGFR 76.9 mL/min/1.73m2.",
+          "sourceRef": "RECORD #7 | 03-lab-panel-02-2146-10-12.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 2 (2147)",
+          "date": "2147-04-26",
+          "event": "NSTEMI encounter with coronary angiography and drug-eluting stent dilation of two coronary arteries (2147-04-28); discharge regimen includes dual antiplatelet therapy, statin and losartan.",
+          "sourceRef": "RECORD #9 | 02-encounter-03-2147-04-26.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "Year 2 (2147)",
+          "date": "2147-06-04",
+          "event": "Sodium 125 mEq/L (Ref 133-145), chloride 90 mEq/L, bicarbonate 21 mEq/L, phosphate 4.8 mg/dL; lymphocyte-predominant anemia (Hgb 9.3 g/dL).",
+          "sourceRef": "RECORD #13 | 03-lab-panel-03-2147-06-04.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 2 (2147)",
+          "date": "2147-11-29",
+          "event": "LDH 444 IU/L (Ref 94-250), WBC 29.2 K/uL, absolute lymphocyte count 5.26 K/uL, myelocytes 2%, platelets 145 K/uL, RDW 20.2%; consistent with active CLL hematopoiesis.",
+          "sourceRef": "RECORD #24 | 03-lab-panel-05-2147-11-29.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 3 (2148)",
+          "date": "2148-05-10",
+          "event": "WBC 31.8 K/uL with lymphocytes 84% and absolute lymphocyte count 26.71 K/uL; hemoglobin 10.1 g/dL; colonoscopy procedures performed later in the admission.",
+          "sourceRef": "RECORD #26 | 03-lab-panel-06-2148-05-10.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 3 (2148)",
+          "date": "2148-07-01",
+          "event": "Creatinine 1.5 mg/dL with eGFR 52.3 mL/min/1.73m2, ALT 59 IU/L, glucose 261 mg/dL, INR 1.6; cardiac tamponade/pericardial effusion diagnoses in this admission.",
+          "sourceRef": "RECORD #30 | 03-lab-panel-08-2148-07-01.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 3 (2148)",
+          "date": "2148-07-11",
+          "event": "Acute hepatocellular injury: ALT 1877 IU/L (Ref 0-40) and AST 570 IU/L with CRP 38.5 mg/L; eGFR 68.4 mL/min/1.73m2.",
+          "sourceRef": "RECORD #31 | 03-lab-panel-09-2148-07-11.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "Year 3 (2148)",
+          "date": "2148-08-16",
+          "event": "Renal and cardiac decompensation: creatinine 2.2 mg/dL, eGFR 33 mL/min/1.73m2, NT-proBNP 6621 pg/mL, sodium 127 mEq/L, potassium 5.5 mEq/L, TSH 7.4 uIU/mL.",
+          "sourceRef": "RECORD #32 | 03-lab-panel-10-2148-08-16.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "Year 4 (2149)",
+          "date": "2149-02-27",
+          "event": "Diabetes control poor: HbA1c 9.1% (eAG 214 mg/dL) with TSH 9.5 uIU/mL on replacement; WBC fell to 3.9 K/uL and ANC 1.5 K/uL.",
+          "sourceRef": "RECORD #36 | 03-lab-panel-13-2149-02-27.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 4 (2149)",
+          "date": "2149-09-17",
+          "event": "Glucose 332 mg/dL, lipase 199 IU/L (Ref 0-60), troponin T 0.05 ng/mL, CK 407 IU/L, ALT 47 and AST 49 IU/L.",
+          "sourceRef": "RECORD #37 | 03-lab-panel-14-2149-09-17.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 5 (2150)",
+          "date": "2150-04-30",
+          "event": "Creatinine 1.7 mg/dL with eGFR 44.5 mL/min/1.73m2, NT-proBNP 311 pg/mL, lactate 2.8 mmol/L, ALT 67 and AST 57 IU/L; hemoglobin 9.1 g/dL.",
+          "sourceRef": "RECORD #39 | 03-lab-panel-16-2150-04-30.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 5 (2150)",
+          "date": "2150-05-09",
+          "event": "Severe hyperglycemia glucose 384 mg/dL; hemoglobin 9.1 g/dL; lactate 2.5 mmol/L.",
+          "sourceRef": "RECORD #40 | 03-lab-panel-17-2150-05-09.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "Year 6 (2151)",
+          "date": "2151-01-15",
+          "event": "Persistent poor metabolic control: HbA1c 9.5% (eAG 226 mg/dL), triglycerides 782 mg/dL, HDL 18 mg/dL, LDL 38 mg/dL; urine glucose >1000.",
+          "sourceRef": "RECORD #44 | 03-lab-panel-21-2151-01-15.txt",
+          "severity": "HIGH"
+        }
+      ],
+      "drugSafetyAlerts": [
+        {
+          "drug": "Rivaroxaban",
+          "interactingDrugs": "Clopidogrel, aspirin, ibuprofen (NSAID)",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "(A) Premature discontinuation increases thrombotic risk; (B) spinal/epidural hematoma with neuraxial anesthesia or spinal puncture. Contraindicated with active pathological bleeding.",
+          "reason": "Rivaroxaban 10 mg was ordered on 2147-11-15 [RECORD #20] alongside clopidogrel [RECORD #15, RECORD #23], aspirin [RECORD #5] and ibuprofen [RECORD #5, RECORD #10, RECORD #14]. The Xarelto label states coadministration of antiplatelet agents, aspirin and chronic NSAIDs increases bleeding risk. Platelets were 145 K/uL on 2147-11-29 [RECORD #24] and hemoglobin repeatedly 7.5-9.3 g/dL.",
+          "actionForDoctor": "Please review the continued need for triple antithrombotic therapy plus NSAID and consider a bleeding-risk reassessment, gastric protection and an alternative analgesic.",
+          "sourceRef": "FDA_LABEL | rivaroxaban (Xarelto) + RECORD #20, #15, #23, #5"
+        },
+        {
+          "drug": "Clopidogrel",
+          "interactingDrugs": "Rivaroxaban, aspirin, ibuprofen; CYP2C19 inhibitors/inducers; SSRI (fluoxetine)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "Diminished antiplatelet effect in patients with two loss-of-function CYP2C19 alleles; consider an alternative P2Y12 inhibitor in poor metabolizers.",
+          "reason": "Clopidogrel 75 mg is repeatedly documented [RECORD #15, #17, #21, #23] with aspirin and rivaroxaban. The label also notes SSRIs (fluoxetine) may increase bleeding risk and that omeprazole/esomeprazole reduce activation, while pantoprazole has less effect.",
+          "actionForDoctor": "Consider CYP2C19 genotyping if recurrent ischemic events occur and confirm the antiplatelet combination is still intended.",
+          "sourceRef": "FDA_LABEL | clopidogrel + RECORD #15, #23"
+        },
+        {
+          "drug": "Divalproex sodium",
+          "interactingDrugs": "Aspirin, fluoxetine, trazodone, ziprasidone/risperidone; baseline transaminase elevation",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "Hepatotoxicity including fatalities, fetal risk (neural tube defects, decreased IQ), and pancreatitis including fatal hemorrhagic cases. Contraindicated in hepatic disease or significant hepatic dysfunction.",
+          "reason": "Divalproex ER 250-750 mg is documented repeatedly [RECORD #4, #10, #11, #20, #23]. ALT reached 1877 IU/L on 2148-07-11 [RECORD #31] and remained 92 IU/L on 2150-08-30 [RECORD #42]; lipase was 199 IU/L [RECORD #37]. Aspirin coadministration increases the free valproate fraction per the Depakote label.",
+          "actionForDoctor": "Please review whether valproate remains indicated, check a current valproate level, ammonia and repeat transaminases, and consider an alternative mood stabilizer.",
+          "sourceRef": "FDA_LABEL | divalproex sodium + RECORD #31, #37, #42"
+        },
+        {
+          "drug": "Fluoxetine",
+          "interactingDrugs": "Trazodone, divalproex, ziprasidone/risperidone, insulin, hyponatremia",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "Increased risk of suicidal thoughts and behavior in children, adolescents and young adults; monitor for worsening and emergence of suicidality. Contraindicated with MAOIs, pimozide and thioridazine.",
+          "reason": "Fluoxetine 20-30 mg [RECORD #5, #14, #17, #23] is combined with trazodone 300 mg [RECORD #6, #10, #14, #20], serotonergic and QT-relevant agents. Fluoxetine is also a potent CYP2D6 inhibitor. Sodium was 125 mEq/L on 2147-06-04 [RECORD #13] and 127 mEq/L on 2148-08-16 [RECORD #32], matching the label's hyponatremia/SIADH warning.",
+          "actionForDoctor": "Please assess for serotonin syndrome risk, review QT-prolonging combinations, and monitor sodium and glucose closely.",
+          "sourceRef": "FDA_LABEL | fluoxetine + RECORD #13, #32"
+        },
+        {
+          "drug": "Losartan potassium",
+          "interactingDrugs": "Furosemide, potassium chloride supplements, NSAIDs (ibuprofen), reduced eGFR",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "WARNING: FETAL TOXICITY - When pregnancy is detected, discontinue losartan potassium as soon as possible; drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus. (Not applicable to this male patient, but it is the label's boxed warning.)",
+          "reason": "Losartan 50 mg [RECORD #10, #15, #23] is given with furosemide and repeated potassium replacement up to 180 mEq/day [RECORD #20, #21]. Potassium reached 5.5 mEq/L on 2148-08-16 and 5.4 mEq/L on 2150-08-30 [RECORD #32, #42] with creatinine 2.2 mg/dL [RECORD #32]. The label warns of hyperkalemia and renal function deterioration, especially with other potassium-raising drugs (NSAIDs, potassium supplements) and in volume-depleted patients on diuretics.",
+          "actionForDoctor": "Please confirm current potassium and creatinine and whether losartan and the potassium supplementation should be adjusted. Renal function has remained above the metformin eGFR 30 threshold (clinic playbook item 1), but dips to eGFR 33-44 should trigger re-review.",
+          "sourceRef": "FDA_LABEL | losartan potassium + RECORD #32, #42"
+        },
+        {
+          "drug": "Furosemide",
+          "interactingDrugs": "Losartan, potassium chloride supplementation, NSAIDs, impaired renal function",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "None listed for furosemide; potent-diuretic warning: excessive amounts can lead to profound diuresis with water and electrolyte depletion requiring careful medical supervision.",
+          "reason": "Furosemide [RECORD #6, #14, #23] with losartan [RECORD #10, #15, #23] and potassium replacement up to 180 mEq/day [RECORD #5, #10, #20, #21]. Potassium reached 5.5 mEq/L [RECORD #32] and 5.4 mEq/L [RECORD #42]; sodium 126-127 mEq/L [RECORD #32]; creatinine 2.2 mg/dL [RECORD #32]. The losartan label warns of hyperkalemia and renal deterioration with potassium-raising agents.",
+          "actionForDoctor": "Please check a current basic metabolic panel, review potassium supplementation, and consider whether the diuretic/ARB doses need adjustment.",
+          "sourceRef": "FDA_LABEL | furosemide + losartan + RECORD #32, #42"
+        },
+        {
+          "drug": "Levothyroxine sodium",
+          "interactingDrugs": "Insulin, proton pump inhibitor, calcium/iron/antacids",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "Not for treatment of obesity or weight loss; doses beyond daily hormonal requirements may cause serious or life-threatening toxicity.",
+          "reason": "Levothyroxine 25-50 mcg [RECORD #4, #10, #14, #20, #23] has not normalized TSH: 7.4 uIU/mL [RECORD #32] and 9.5 uIU/mL [RECORD #36]. The label notes that thyroid therapy can worsen glycemic control and increase insulin requirements, and that proton pump inhibitors reduce absorption.",
+          "actionForDoctor": "Discuss dose titration based on TSH and separation from pantoprazole, with glucose monitoring during adjustment.",
+          "sourceRef": "FDA_LABEL | levothyroxine sodium + RECORD #32, #36"
+        },
+        {
+          "drug": "Insulin",
+          "interactingDrugs": "Fluoxetine, levothyroxine, corticosteroids/other hyperglycemic agents, renal impairment",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "None listed for insulin lispro (Admelog); contraindicated during hypoglycemia and in hypersensitivity.",
+          "reason": "Insulin was ordered in large doses (50-56 units) [RECORD #4, #5, #10, #14, #17, #20, #23] while glucose ranged from hypoglycemia treatment with glucagon/dextrose [RECORD #4, #10, #14] to 384 mg/dL [RECORD #40]; HbA1c 9.1% [RECORD #36] and 9.5% [RECORD #44]. The Admelog label lists fluoxetine among drugs that may increase hypoglycemia risk and thyroid hormones among those that may reduce its effect.",
+          "actionForDoctor": "Please reconcile the insulin regimen with home dosing and review the glucose log with the endocrine team.",
+          "sourceRef": "FDA_LABEL | insulin lispro + RECORD #40, #44"
+        },
+        {
+          "drug": "Ibuprofen",
+          "interactingDrugs": "Rivaroxaban, clopidogrel, aspirin, losartan, furosemide, age >60, anemia",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "The supplied OTC ibuprofen label lists no formal boxed warning, but its warnings state that NSAIDs increase the risk of heart attack, heart failure and stroke (which can be fatal) and that this product contains an NSAID which may cause severe stomach bleeding; contraindicated right before or after heart bypass surgery.",
+          "reason": "Ibuprofen 400-600 mg appears on 2146-10-10 [RECORD #5], 2147-04-26 [RECORD #10] and 2147-06-04 [RECORD #14]. The label warns of raised bleeding risk with anticoagulants/antiplatelets and reduced effect of diuretics and ARBs, with worsening renal function possible. Creatinine rose to 2.2 mg/dL on 2148-08-16 [RECORD #32].",
+          "actionForDoctor": "Discuss whether NSAIDs should be stopped in favor of acetaminophen or another non-NSAID option given anticoagulation and chronic kidney disease.",
+          "sourceRef": "FDA_LABEL | ibuprofen + RECORD #5, #10, #14"
+        },
+        {
+          "drug": "Antipsychotics (ziprasidone, risperidone)",
+          "interactingDrugs": "Divalproex, fluoxetine, trazodone (QT/serotonin); documented dementia",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "Class boxed warning (as stated in the olanzapine label in the corpus): elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death; these drugs are not approved for dementia-related psychosis.",
+          "reason": "Ziprasidone 40 mg and risperidone 0.5 mg were ordered on 2146-10-09 [RECORD #4, #5] and ziprasidone again on 2147-06-04 [RECORD #14]; unspecified dementia is documented on 2147-06-04 [RECORD #12]. These agents are combined with QT-relevant drugs (divalproex, fluoxetine, trazodone). The patient is approximately 60+ years old, which matters for this class warning.",
+          "actionForDoctor": "Please review whether these antipsychotics are still prescribed given the dementia diagnosis, and assess ECG/QTc and metabolic monitoring.",
+          "sourceRef": "FDA_LABEL | olanzapine (class boxed warning) + RECORD #4, #5, #12, #14"
+        }
+      ],
+      "imagingAndChartFindings": [
+        {
+          "filename": "06-chart-egfr-trajectory.png",
+          "finding": "Serial CKD-EPI eGFR plot (2148-05 through 2150-10) oscillating broadly: starting around 85, dipping to roughly 60-68, a nadir near 37, rebound to about 85-96, then a second dip to about 43, and ending at 75 mL/min/1.73m2 (red end point). The red eGFR 30 safety threshold line is never crossed on this chart.",
+          "clinicalNote": "The pattern shows reversible episodes of acute kidney injury superimposed on chronic kidney disease rather than a steady decline; correlate the nadirs with the creatinine 2.2 mg/dL and eGFR 33 on 2148-08-16 [RECORD #32] and creatinine 1.7/eGFR 44.5 on 2150-04-30 [RECORD #39]. The latest eGFR of 75 mL/min/1.73m2 on 2151-01-15 is above 30 and above 45, so renal-threshold exclusions in trials requiring eGFR >=30 or >=45 are not met at present, but the nadir history matters for future screening."
+        },
+        {
+          "filename": "07-chest-xray-pa-cc0.jpg",
+          "finding": "Frontal chest radiograph with expanded lungs and no large focal consolidation, pneumothorax or gross pleural effusion visible; the cardiomediastinal silhouette appears prominent.",
+          "clinicalNote": "Read in context of documented COPD, atrial fibrillation, pacemaker and prior heart failure. Cardiomegaly is plausible given NT-proBNP 6621 pg/mL on 2148-08-16 [RECORD #32]. This image is an illustrative public-domain radiograph supplied with the archive, not a dated study of the patient, so it should not be treated as a current diagnostic exam."
+        },
+        {
+          "filename": "07-chest-xray-lateral-cc0.jpg",
+          "finding": "Lateral chest radiograph showing clear retrosternal and retrocardiac spaces with no obvious large effusion; hyperinflated lung fields consistent with chronic obstructive pulmonary disease.",
+          "clinicalNote": "Consistent with the COPD diagnosis [RECORD #3] and absence of a massive pericardial effusion at the time depicted, though pericardial tamponade and effusion were documented clinically in 2148 [RECORD #29]. Again, this is a public-domain illustrative image, not a dated patient study."
+        }
+      ],
+      "trialMatches": [
+        {
+          "nctId": "NCT06812715",
+          "title": "Clonal Dynamics of Chronic Lymphocytic Leukaemia Treated With Pirtobrutinib After Previous Treatment With Zanubrutinib",
+          "country": "Australia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Confirmed CLL diagnosis [RECORD #3] and age >=18. Hemoglobin >=70 g/L (lowest 7.5 g/dL = 75 g/L), platelets >=30 x10^9/L (nadir 143-145 K/uL) and creatinine clearance >30 mL/min (latest eGFR 75) are met. However prior zanubrutinib for at least one 28-day cycle is not documented in the archive, and cardiac exclusions (LVEF <=40% within 12 months, NYHA >=3, uncontrolled arrhythmia, prior major bleeding on a BTK inhibitor) require records review given atrial fibrillation, pacemaker and coronary stent.",
+          "keyExclusionsChecked": [
+            "Prior zanubrutinib and disease indication for second-line therapy",
+            "QTcF >470 ms and significant cardiovascular disease",
+            "Platelet/hemoglobin/ANC and hepatic thresholds"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06812715"
+        },
+        {
+          "nctId": "NCT06939985",
+          "title": "Cardiometabolic evalUation REgistry of Heart Failure (CURE-HF)",
+          "country": "China",
+          "eligibilityStatus": "ELIGIBLE",
+          "matchReason": "Chronic heart failure is documented (chronic diastolic heart failure I5032 [RECORD #19]; acute on chronic diastolic heart failure I5033 [RECORD #29]) with objective NT-proBNP elevation to 6621 pg/mL [RECORD #32], meeting the HFpEF-style criteria. Age >=18 is met and there is no pregnancy exclusion for this patient. The registry has no drug intervention and minimal exclusion criteria (estimated survival <=1 year, poor compliance).",
+          "keyExclusionsChecked": [
+            "Age >=18",
+            "Chronic heart failure NYHA II-IV with structural or natriuretic evidence",
+            "No organ-function threshold in inclusion criteria"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06939985"
+        },
+        {
+          "nctId": "NCT07817589",
+          "title": "Yoga Based Cardiac Rehabilitation in Heart Failure",
+          "country": "India",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Heart failure is present, but the trial requires HFrEF by ESC criteria and NYHA class II/III; the archive documents diastolic/preserved-type HF (I5032, I5033) and does not state LVEF or current NYHA class. Ability to attend a full hospital-based program and absence of a planned cardiovascular procedure in the next 3 months also need confirmation.",
+          "keyExclusionsChecked": [
+            "HFrEF with reduced ejection fraction (LVEF not documented)",
+            "NYHA class II/III",
+            "No planned cardiovascular procedure within 3 months"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07817589"
+        },
+        {
+          "nctId": "NCT06813443",
+          "title": "Characterization of Patients With Cardiomyopathy to Identify Critical Patients Candidates for Cardiac Transplantation",
+          "country": "Italy",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Age >=12 and heart failure with hypertensive heart disease, atrial fibrillation and NT-proBNP elevation are documented, but the trial requires a cardiomyopathy diagnosis per current guidelines, which is not explicitly recorded (diagnoses are heart failure, ischemic heart disease, atrial fibrillation and pacemaker). There are no formal exclusion criteria, so clarification from the investigator could make this eligible.",
+          "keyExclusionsChecked": [
+            "Diagnosed cardiomyopathy per guidelines (needs confirmation)",
+            "Age >=12",
+            "No exclusion criteria listed"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06813443"
+        },
+        {
+          "nctId": "NCT05646485",
+          "title": "Bladder Cancer Screening Trial",
+          "country": "United States",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Age >=50 is met and COPD suggests a smoking history, but a documented >=15 pack-year history or >=15 years of occupational exposure is not in the archive. The exclusion list names prior bladder, kidney or prostate cancer (the patient's history is testicular cancer, not those) and prior hematuria evaluation within 2 years, which is not documented and would need checking.",
+          "keyExclusionsChecked": [
+            "Age >=50 and smoking/occupational exposure",
+            "No prior bladder, kidney or prostate cancer",
+            "No hematuria evaluation in the last 2 years"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05646485"
+        },
+        {
+          "nctId": "NCT06781749",
+          "title": "New Approach to Objectively Measure Social Engagement in Older Adults With Hearing Loss",
+          "country": "United States",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Age >=60 is met (approximately 60 at first encounter in 2146). However bilateral hearing loss (speech-frequency PTA >=25 dB HL) and hearing-aid use are not documented in the archive, and English or Spanish language ability must be confirmed.",
+          "keyExclusionsChecked": [
+            "Age >=60",
+            "Bilateral hearing loss by audiometry",
+            "English or Spanish speaking"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06781749"
+        },
+        {
+          "nctId": "NCT06626178",
+          "title": "Development of an Artificial Intelligence Model for the Identification and Prevention of Smoking-related Diseases",
+          "country": "Italy",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "Age >=50 and COPD suggest a smoking history, but active/former smoker status, pack-years >20, PLCOm2012 risk >1.2%, and absence of a low-dose CT in the prior 12 months are not documented. Prior or concurrent neoplastic disease other than skin cancer is an exclusion, and the patient has a history of testicular neoplasm [RECORD #16, #29], which may disqualify.",
+          "keyExclusionsChecked": [
+            "Age >=50 and smoking exposure",
+            "PLCOm2012 risk >1.2%",
+            "No prior or concurrent neoplastic disease"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06626178"
+        },
+        {
+          "nctId": "NCT07364955",
+          "title": "Vestibular Rehabilitation Protocol in Unilateral Vestibular Schwannoma",
+          "country": "Spain",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The trial requires a unilateral vestibular schwannoma of 1.5-4 cm undergoing surgery; no vestibular schwannoma is documented in the archive. Age 18-70 is met.",
+          "keyExclusionsChecked": [
+            "Unilateral vestibular schwannoma 1.5-4 cm (not present)",
+            "Age 18-70",
+            "No degenerative neurologic or cerebrovascular history"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07364955"
+        },
+        {
+          "nctId": "NCT07138716",
+          "title": "Research on the Application of 68Ga-DOTA-CCK-FS PET/CT in MTC",
+          "country": "China",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The protocol requires confirmed or suspected medullary thyroid carcinoma or another CCK-2R-positive tumor. The archive documents hypothyroidism [RECORD #3, #16] but no thyroid malignancy, and calcitonin/CEA data are absent.",
+          "keyExclusionsChecked": [
+            "Histologically or clinically suspected MTC (not documented)",
+            "Severe hepatic or renal dysfunction (ALT/AST >3x ULN, Cr >2.0)",
+            "Pregnancy"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07138716"
+        },
+        {
+          "nctId": "NCT06580314",
+          "title": "Testing Olaparib for One or Two Years, With or Without Bevacizumab, to Treat Ovarian Cancer",
+          "country": "United States",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The protocol enrolls patients with newly diagnosed stage III/IV ovarian, fallopian tube or primary peritoneal cancer; the subject is male with no such diagnosis.",
+          "keyExclusionsChecked": [
+            "Ovarian/fallopian/peritoneal cancer diagnosis",
+            "Female sex",
+            "BRCA/HRD testing"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06580314"
+        },
+        {
+          "nctId": "NCT06764238",
+          "title": "Newly-diagnosed Intermediate/High Risk Pediatric B-cell ALL Protocol",
+          "country": "China",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The protocol enrolls patients aged 1 month to <18 years with B-cell acute lymphoblastic leukemia; this patient is an adult of approximately 60+ years with chronic lymphocytic leukemia, not ALL.",
+          "keyExclusionsChecked": [
+            "Age 1 month to <18 years (violated)",
+            "B-ALL diagnosis (CLL instead)",
+            "Low-risk ALL exclusion"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06764238"
+        },
+        {
+          "nctId": "NCT05583617",
+          "title": "A Study Evaluating the Safety and Efficacy of Multiple Treatments in Participants With Multiple Myeloma",
+          "country": "Australia, France, Germany",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The protocol requires a diagnosis of multiple myeloma by IMWG criteria; the archive documents CLL and a prior testicular neoplasm, with no monoclonal plasma cell disorder.",
+          "keyExclusionsChecked": [
+            "Multiple myeloma diagnosis (not present)",
+            "ECOG 0-2",
+            "Prior therapy requirements"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05583617"
+        },
+        {
+          "nctId": "NCT07066397",
+          "title": "A Phase 1 Study of FIT-CD19-CAR-T Cells in R/R B-ALL",
+          "country": "Taiwan",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "The protocol enrolls relapsed/refractory B-cell acute lymphoblastic leukemia with bone marrow disease burden; the patient has chronic lymphocytic leukemia (CD5-positive B-cell CLL), not B-ALL. Prior anti-CD19 therapy and CNS involvement exclusions would also need review.",
+          "keyExclusionsChecked": [
+            "ALL diagnosis (CLL instead)",
+            "Active CNS involvement",
+            "Prior anti-CD19 therapy"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07066397"
+        }
+      ],
+      "doctorDiscussionBrief": "For clinician review at the next visit (research-only; not medical advice): 1) Hematology - CLL with WBC 50.7 K/uL on 2146-07-17, 29.2 K/uL with LDH 444 on 2147-11-29 and 31.8 K/uL with 84% lymphocytes on 2148-05-10 [RECORD #1, #24, #26]; discuss current disease phase and whether a BTK-inhibitor-based trial such as NCT06812715 (requires prior zanubrutinib) is applicable. 2) Bleeding - concurrent rivaroxaban, clopidogrel, aspirin and intermittent ibuprofen [RECORD #5, #15, #20, #23] in a patient with Hgb 7.5-9.3 g/dL; the Xarelto and clopidogrel boxed warnings and Plavix CYP2C19 warning apply; ask about a bleeding-risk review and NSAID substitution. 3) Liver - ALT 1877 IU/L and AST 570 IU/L on 2148-07-11 [RECORD #31] while on valproate, whose boxed warning covers fatal hepatotoxicity and pancreatitis; ask for current transaminases, ammonia, valproate level and a lipase check (lipase was 199 IU/L on 2149-09-17 [RECORD #37]). 4) Kidney and electrolytes - eGFR 33 with creatinine 2.2, potassium 5.5 and sodium 127 on 2148-08-16 [RECORD #32]; latest eGFR 75 with creatinine 1.1 and potassium 4.0 on 2151-01-15 [RECORD #44], so ask for a repeat panel and review of furosemide/losartan/potassium supplement interactions. 5) Heart failure - NT-proBNP 6621 pg/mL on 2148-08-16 [RECORD #32] versus 311 pg/mL on 2150-04-30 [RECORD #39]; ascertain current NYHA class and LVEF because the yoga rehabilitation trial NCT07817589 requires HFrEF and the HF registry NCT06939985 is observational and likely eligible. 6) Diabetes and thyroid - HbA1c 9.1% then 9.5% with TSH 7.4-9.5 uIU/mL despite levothyroxine [RECORD #32, #36, #44]; the levothyroxine and insulin labels both warn about glycemic interactions; ask about endocrine co-management. 7) Serotonin/QT - fluoxetine plus trazodone 300 mg plus ziprasidone/risperidone and valproate; the Prozac boxed warning on suicidality applies and hyponatremia (125-127 mEq/L) is a known fluoxetine effect [RECORD #13, #32]. 8) Local playbook (SFDA clinic renal safety) - metformin is contraindicated below eGFR 30; this patient's documented nadir is 33, so metformin has not crossed the threshold but should be reassessed at each renal dip; the same playbook excludes trials requiring eGFR >=30 or >=45 only when the last value is below 30, which is not currently the case. 9) Trials - no clearly eligible interventional study; NCT06939985 is an observational HF registry that appears eligible, and NCT06812715, NCT07817589, NCT06813443, NCT05646485, NCT06781749 and NCT06626178 are borderline pending data (prior BTKi exposure, LVEF/NYHA, smoking pack-years, hearing testing, cancer history). 10) Note that archive years 2146-2151 are HIPAA date-shifted and preserve true intervals; trial countries listed reflect trial sites, not the patient's residence."
+    },
+    "ar": {
+      "executiveSummary": "على مدى خمس سنوات من الأرشيف (2146-2151، سنوات مُزاحة زمنيًا وفق HIPAA Safe Harbor مع الحفاظ على الفواصل الحقيقية)، يُظهر هذا المريض الذكر المصاب بابيضاض الدم الليمفاوي المزمن، وداء الانسداد الرئوي المزمن (COPD)، وناظم خطا/رجفان أذيني، وقصور قلب سكري وارتفاع ضغطي، كثرة كريات بيض مستمرة (WBC 50.7 K/uL في 2146-07-17 تهبط إلى 31.8 K/uL في 2148-05-10 مع 84% لمفاويات)، وفقر دم مزمنًا (Hgb 7.5-10.5 g/dL)، ومسارًا كلويًا متأرجحًا: eGFR من 85 نزولًا إلى 33 mL/min/1.73m2 مع كرياتينين 2.2 mg/dL في 2148-08-16، ثم تعافٍ إلى 75 mL/min/1.73m2 بحلول 2151-01-15. تبرز نوبتان مهددتان للأعضاء: إصابة كبدية خلوية حادة مع ALT 1877 IU/L وAST 570 IU/L في 2148-07-11، وNT-proBNP 6621 pg/mL مع صوديوم 127 mEq/L في 2148-08-16. يجمع النظام الحالي بين مثبط عامل Xa الفموي، وكلوبيدوغرول (Clopidogrel)، والأسبرين (Aspirin)، ومضاد التهاب غير ستيرويدي (NSAID)، ومثبط استرداد السيروتونين الانتقائي (SSRI)، وفالبروات (Valproate)، والإنسولين، ما يخلق عدة مخاطر موثقة متعلقة بالنزف والكلى والنظام السيروتونيني والاستقلاب. لا توجد تجربة سريرية قيد التجنيد مؤهلة بوضوح؛ وهناك حفنة منها في وضع حدّي، ومعظمها مستبعد بسبب الجنس أو العمر أو التشخيص.",
+      "longitudinalTimeline": [
+        {
+          "year": "السنة 1 (2146)",
+          "date": "2146-07-17",
+          "event": "تحليل الدم الأساسي: تعداد الكريات البيضاء (WBC) 50.7 K/uL (المرجع 4-10)، العدلات المطلقة 7.1 K/uL، اللمفاويات غير النمطية 1%، الهيموغلوبين 10.5 g/dL، الهيماتوكريت 33.2%، بيتا-2 ميكروغلوبولين 3 mg/L، الغلوكوز 167 mg/dL، معدل الترشيح الكبيبي المقدر (eGFR) 69.2 mL/min/1.73m2.",
+          "sourceRef": "RECORD #1 | 03-lab-panel-01-2146-07-17.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 1 (2146)",
+          "date": "2146-10-08",
+          "event": "تسرد أول مقابلة مسجلة سرطان الدم اللمفاوي المزمن من النوع B غير في هدأة، وداء الانسداد الرئوي المزمن (COPD)، وجهاز تنظيم ضربات القلب، وارتفاع ضغط الدم، وقصور الغدة الدرقية، وسكتة دماغية سابقة مع شلل نصفي، واضطراب الاكتئاب الشديد، والسكري مع فرط سكر الدم.",
+          "sourceRef": "RECORD #3 | 02-encounter-01-2146-10-08.txt",
+          "severity": "INFO"
+        },
+        {
+          "year": "السنة 1 (2146)",
+          "date": "2146-10-12",
+          "event": "انخفض الهيموغلوبين إلى 8.6 g/dL مع WBC 44.8 K/uL، وRBC 3.11 m/uL، والغلوكوز 248 mg/dL؛ وeGFR 76.9 mL/min/1.73m2.",
+          "sourceRef": "RECORD #7 | 03-lab-panel-02-2146-10-12.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 2 (2147)",
+          "date": "2147-04-26",
+          "event": "مقابلة لاحتشاء عضلة القلب غير المرفوع بالمقطع ST (NSTEMI) مع تصوير الأوعية التاجية وتوسيع بدعامة مغلفة بالدواء لشريانين تاجيين (2147-04-28)؛ يشمل نظام العلاج عند الخروج العلاج المزدوج المضاد للصفيحات، وستاتين، ولوسارتان.",
+          "sourceRef": "RECORD #9 | 02-encounter-03-2147-04-26.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "السنة 2 (2147)",
+          "date": "2147-06-04",
+          "event": "الصوديوم 125 mEq/L (المرجع 133-145)، الكلوريد 90 mEq/L، البيكربونات 21 mEq/L، الفوسفات 4.8 mg/dL؛ فقر دم يغلب عليه اللمفاويات (Hgb 9.3 g/dL).",
+          "sourceRef": "RECORD #13 | 03-lab-panel-03-2147-06-04.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 2 (2147)",
+          "date": "2147-11-29",
+          "event": "LDH 444 IU/L (المرجع 94-250)، WBC 29.2 K/uL، العدد المطلق لللمفاويات 5.26 K/uL، الخلايا النقوية 2%، الصفائح الدموية 145 K/uL، RDW 20.2%؛ متوافق مع تكون دم نشط في CLL.",
+          "sourceRef": "RECORD #24 | 03-lab-panel-05-2147-11-29.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 3 (2148)",
+          "date": "2148-05-10",
+          "event": "WBC 31.8 K/uL مع لمفاويات 84% وعدد مطلق لللمفاويات 26.71 K/uL؛ الهيموغلوبين 10.1 g/dL؛ أُجريت إجراءات تنظير القولون لاحقًا خلال هذه الإقامة.",
+          "sourceRef": "RECORD #26 | 03-lab-panel-06-2148-05-10.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 3 (2148)",
+          "date": "2148-07-01",
+          "event": "الكرياتينين 1.5 mg/dL مع eGFR 52.3 mL/min/1.73m2، ALT 59 IU/L، الغلوكوز 261 mg/dL، INR 1.6؛ تشخيصات دكّام القلب/الانصباب التاموري في هذه الإقامة.",
+          "sourceRef": "RECORD #30 | 03-lab-panel-08-2148-07-01.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 3 (2148)",
+          "date": "2148-07-11",
+          "event": "إصابة كبدية خلوية حادة: ALT 1877 IU/L (المرجع 0-40) وAST 570 IU/L مع CRP 38.5 mg/L؛ eGFR 68.4 mL/min/1.73m2.",
+          "sourceRef": "RECORD #31 | 03-lab-panel-09-2148-07-11.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "السنة 3 (2148)",
+          "date": "2148-08-16",
+          "event": "اختلال كلوي وقلبي: الكرياتينين 2.2 mg/dL، eGFR 33 mL/min/1.73m2، NT-proBNP 6621 pg/mL، الصوديوم 127 mEq/L، البوتاسيوم 5.5 mEq/L، TSH 7.4 uIU/mL.",
+          "sourceRef": "RECORD #32 | 03-lab-panel-10-2148-08-16.txt",
+          "severity": "CRITICAL"
+        },
+        {
+          "year": "السنة 4 (2149)",
+          "date": "2149-02-27",
+          "event": "ضبط السكري ضعيف: HbA1c 9.1% (متوسط الغلوكوز المقدر eAG 214 mg/dL) مع TSH 9.5 uIU/mL تحت العلاج التعويضي؛ انخفض عدد الكريات البيض WBC إلى 3.9 K/uL وANC 1.5 K/uL.",
+          "sourceRef": "RECORD #36 | 03-lab-panel-13-2149-02-27.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 4 (2149)",
+          "date": "2149-09-17",
+          "event": "الغلوكوز 332 mg/dL، الليباز 199 IU/L (المرجع 0-60)، التروبونين T 0.05 ng/mL، CK 407 IU/L، ALT 47 وAST 49 IU/L.",
+          "sourceRef": "RECORD #37 | 03-lab-panel-14-2149-09-17.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 5 (2150)",
+          "date": "2150-04-30",
+          "event": "الكرياتينين 1.7 mg/dL مع eGFR 44.5 mL/min/1.73m2، وNT-proBNP 311 pg/mL، واللاكتات 2.8 mmol/L، وALT 67 وAST 57 IU/L؛ والهيموغلوبين 9.1 g/dL.",
+          "sourceRef": "RECORD #39 | 03-lab-panel-16-2150-04-30.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 5 (2150)",
+          "date": "2150-05-09",
+          "event": "فرط سكر الدم الشديد: الغلوكوز 384 mg/dL؛ والهيموغلوبين 9.1 g/dL؛ واللاكتات 2.5 mmol/L.",
+          "sourceRef": "RECORD #40 | 03-lab-panel-17-2150-05-09.txt",
+          "severity": "HIGH"
+        },
+        {
+          "year": "السنة 6 (2151)",
+          "date": "2151-01-15",
+          "event": "استمرار ضعف التحكم الأيضي: HbA1c 9.5% (eAG 226 mg/dL)، والدهون الثلاثية 782 mg/dL، وHDL 18 mg/dL، وLDL 38 mg/dL؛ والغلوكوز في البول >1000.",
+          "sourceRef": "RECORD #44 | 03-lab-panel-21-2151-01-15.txt",
+          "severity": "HIGH"
+        }
+      ],
+      "drugSafetyAlerts": [
+        {
+          "drug": "ريفاروكسابان (Rivaroxaban)",
+          "interactingDrugs": "كلوبيدوغريل (Clopidogrel)، والأسبرين (aspirin)، والإيبوبروفين (ibuprofen) (NSAID)",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "(A) إن الإيقاف المبكر يزيد خطر الأحداث الخثارية؛ (B) حدوث ورم دموي نخاعي/فوق الجافية مع التخدير العصبي المحوري أو بزل النخاع الشوكي. ممنوع الاستخدام مع نزف مرضي نشط.",
+          "reason": "أُمر باستخدام ريفاروكسابان 10 mg في 2147-11-15 [RECORD #20] إلى جانب كلوبيدوغريل [RECORD #15, RECORD #23]، والأسبرين [RECORD #5]، والإيبوبروفين [RECORD #5, RECORD #10, RECORD #14]. تشير نشرة Xarelto إلى أن الاستخدام المتزامن مع مضادات الصفيحات والأسبرين ومضادات الالتهاب غير الستيرويدية المزمنة يزيد خطر النزف. كانت الصفيحات 145 K/uL في 2147-11-29 [RECORD #24] والهيموغلوبين متكرراً 7.5-9.3 g/dL.",
+          "actionForDoctor": "يرجى مراجعة الحاجة المستمرة إلى العلاج المضاد للتخثر الثلاثي إضافة إلى NSAID، والنظر في إعادة تقييم خطر النزف، والوقاية المعدية، واستخدام مسكن بديل.",
+          "sourceRef": "FDA_LABEL | rivaroxaban (Xarelto) + RECORD #20, #15, #23, #5"
+        },
+        {
+          "drug": "كلوبيدوغريل (Clopidogrel)",
+          "interactingDrugs": "ريفاروكسابان (Rivaroxaban)، الأسبرين (aspirin)، الإيبوبروفين (ibuprofen)؛ مثبطات/محفزات CYP2C19؛ SSRI (فلوكستين/fluoxetine)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "انخفاض التأثير المضاد للصفيحات لدى المرضى الحاملين لأليلين مزدوجي فقد الوظيفة من CYP2C19؛ يُنظر في بديل لمثبط P2Y12 لدى ضعيفي الأيض.",
+          "reason": "يُوثَّق كلوبيدوغريل 75 mg مراراً [RECORD #15, #17, #21, #23] مع الأسبرين وريفاروكسابان. تشير النشرة أيضاً إلى أن مثبطات استرداد السيروتونين الانتقائية (SSRIs) مثل فلوكستين قد تزيد خطر النزف، وأن أوميبرازول/إيزوميبرازول يقللان التنشيط، بينما يكون تأثير البانتوبرازول أقل.",
+          "actionForDoctor": "يُنظر في إجراء تنميط جيني لـ CYP2C19 إذا تكررت الأحداث الإقفارية، والتأكد من أن الجمع المضاد للصفيحات لا يزال مقصوداً.",
+          "sourceRef": "FDA_LABEL | clopidogrel + RECORD #15, #23"
+        },
+        {
+          "drug": "ديفالبرويكس صوديوم (Divalproex sodium)",
+          "interactingDrugs": "الأسبرين (aspirin)، فلوكستين (fluoxetine)، ترازودون (trazodone)، زيبراسيدون/ريسبيريدون (ziprasidone/risperidone)؛ ارتفاع خط الأساس لناقلات الأمين",
+          "severity": "CRITICAL",
+          "fdaBoxedWarning": "سمية كبدية تشمل حالات وفاة، وخطر جنيني (عيوب الأنبوب العصبي، انخفاض معدل الذكاء)، والتهاب بنكرياس يشمل حالات نزفية مميتة. ممنوع الاستخدام في مرض كبدي أو خلل كبدي مهم.",
+          "reason": "يُوثَّق ديفالبرويكس ER 250-750 mg مراراً [RECORD #4, #10, #11, #20, #23]. بلغ ALT 1877 IU/L في 2148-07-11 [RECORD #31] وظل 92 IU/L في 2150-08-30 [RECORD #42]؛ وكان الليباز 199 IU/L [RECORD #37]. يزيد الاستخدام المتزامن مع الأسبرين الجزء الحر من الفالبروات وفقاً لنشرة Depakote.",
+          "actionForDoctor": "يرجى مراجعة ما إذا كان الفالبروات لا يزال مُشاراً إليه، وفحص مستوى الفالبروات الحالي والأمونيا وإعادة ناقلات الأمين، والنظر في مثبت مزاج بديل.",
+          "sourceRef": "FDA_LABEL | divalproex sodium + RECORD #31, #37, #42"
+        },
+        {
+          "drug": "فلوكستين (Fluoxetine)",
+          "interactingDrugs": "ترازودون (Trazodone)، ديفالبرويكس (Divalproex)، زيبراسيدون/ريسيريدون (Ziprasidone/Risperidone)، الأنسولين (Insulin)، نقص صوديوم الدم (Hyponatremia)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "زيادة خطر التفكير والسلوك الانتحاري لدى الأطفال والمراهقين والشباب البالغين؛ يجب مراقبة تدهور الحالة وظهور الأفكار الانتحارية. يُمنع استخدامه مع مثبطات أكسيداز أحادي الأمين (MAOIs)، وبيموزيد (Pimozide)، وثيوريدازين (Thioridazine).",
+          "reason": "يُعطى فلوكستين 20-30 مغ [RECORD #5, #14, #17, #23] مع ترازودون 300 مغ [RECORD #6, #10, #14, #20]، وهما من العوامل المؤثرة على السيروتونين والمرتبطة بـ QT. كما أن فلوكستين مثبط قوي لـ CYP2D6. كان الصوديوم 125 mEq/L في 2147-06-04 [RECORD #13] و127 mEq/L في 2148-08-16 [RECORD #32]، وهو ما يتوافق مع تحذير النشرة الدوائية بشأن نقص صوديوم الدم/SIADH.",
+          "actionForDoctor": "يُرجى تقييم خطر متلازمة السيروتونين، ومراجعة التركيبات المطيلة لـ QT، ومراقبة الصوديوم والغلوكوز عن كثب.",
+          "sourceRef": "FDA_LABEL | fluoxetine + RECORD #13, #32"
+        },
+        {
+          "drug": "لوسارتان بوتاسيوم (Losartan potassium)",
+          "interactingDrugs": "فوروسيميد (Furosemide)، مكملات كلوريد البوتاسيوم (Potassium chloride supplements)، مضادات الالتهاب غير الستيرويدية (NSAIDs) مثل الإيبوبروفين (Ibuprofen)، انخفاض معدل الترشيح الكبيبي المقدّر (eGFR)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "تحذير: سمية جنينية - عند اكتشاف الحمل، يجب إيقاف لوسارتان بوتاسيوم في أقرب وقت ممكن؛ فالأدوية التي تؤثر مباشرة على نظام الرينين-أنجيوتنسين قد تُسبب إصابة ووفاة للجنين النامي. (لا ينطبق على هذا المريض الذكر، لكنه التحذير المحاط بإطار في النشرة الدوائية.)",
+          "reason": "يُعطى لوسارتان 50 مغ [RECORD #10, #15, #23] مع فوروسيميد وتعويض متكرر للبوتاسيوم يصل إلى 180 mEq/يوم [RECORD #20, #21]. بلغ البوتاسيوم 5.5 mEq/L في 2148-08-16 و5.4 mEq/L في 2150-08-30 [RECORD #32, #42] مع كرياتينين 2.2 mg/dL [RECORD #32]. تحذّر النشرة من فرط بوتاسيوم الدم وتدهور وظائف الكلى، خصوصًا مع أدوية أخرى ترفع البوتاسيوم (مضادات الالتهاب غير الستيرويدية، ومكملات البوتاسيوم) وفي المرضى المصابين بنقص حجم السوائل الذين يتناولون مدرات البول.",
+          "actionForDoctor": "يُرجى تأكيد قيم البوتاسيوم والكرياتينين الحالية وما إذا كان ينبغي تعديل لوسارتان وتعويض البوتاسيوم. ظلت وظائف الكلى فوق حد eGFR 30 الخاص بالميتفورمين (بند 1 من دليل العيادة)، لكن الانخفاضات إلى eGFR 33-44 تستدعي إعادة المراجعة.",
+          "sourceRef": "FDA_LABEL | losartan potassium + RECORD #32, #42"
+        },
+        {
+          "drug": "فوروسيميد (Furosemide)",
+          "interactingDrugs": "لوسارتان (Losartan)، مكملات كلوريد البوتاسيوم (Potassium chloride supplementation)، مضادات الالتهاب غير الستيرويدية (NSAIDs)، ضعف وظائف الكلى",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "لا يوجد تحذير محاط بإطار مذكور للفوروسيميد؛ تحذير مدر البول القوي: قد تؤدي الجرعات المفرطة إلى إدرار بولي شديد مع فقدان الماء والكهارل، مما يتطلب إشرافًا طبيًا دقيقًا.",
+          "reason": "يُعطى فوروسيميد [RECORD #6, #14, #23] مع لوسارتان [RECORD #10, #15, #23] وتعويض البوتاسيوم حتى 180 mEq/يوم [RECORD #5, #10, #20, #21]. بلغ البوتاسيوم 5.5 mEq/L [RECORD #32] و5.4 mEq/L [RECORD #42]؛ والصوديوم 126-127 mEq/L [RECORD #32]؛ والكرياتينين 2.2 mg/dL [RECORD #32]. تحذّر نشرة لوسارتان من فرط بوتاسيوم الدم وتدهور الكلى مع العوامل التي ترفع البوتاسيوم.",
+          "actionForDoctor": "يُرجى التحقق من لوحة الأيض الأساسية الحالية، ومراجعة تعويض البوتاسيوم، والنظر فيما إذا كانت جرعات مدر البول/حاصر مستقبلات الأنجيوتنسين (ARB) تحتاج إلى تعديل.",
+          "sourceRef": "FDA_LABEL | furosemide + losartan + RECORD #32, #42"
+        },
+        {
+          "drug": "ليفوثيروكسين الصوديوم (Levothyroxine sodium)",
+          "interactingDrugs": "الإنسولين (Insulin)، ومثبطات مضخة البروتون (proton pump inhibitor)، والكالسيوم/الحديد/مضادات الحموضة (calcium/iron/antacids)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "لا يُستخدم لعلاج السمنة أو إنقاص الوزن؛ قد تسبب الجرعات التي تتجاوز الاحتياجات الهرمونية اليومية سمية خطيرة أو مهددة للحياة.",
+          "reason": "لم يؤدِّ الليفوثيروكسين (Levothyroxine) بجرعة 25-50 mcg [RECORD #4, #10, #14, #20, #23] إلى تطبيع TSH: 7.4 uIU/mL [RECORD #32] و9.5 uIU/mL [RECORD #36]. تشير النشرة إلى أن العلاج الدرقي قد يزيد سوء السيطرة على سكر الدم ويرفع احتياجات الإنسولين، وأن مثبطات مضخة البروتون تقلل الامتصاص.",
+          "actionForDoctor": "ناقش معايرة الجرعة بناءً على TSH والفصل الزمني عن البانتوبرازول (pantoprazole)، مع مراقبة الجلوكوز أثناء التعديل.",
+          "sourceRef": "FDA_LABEL | levothyroxine sodium + RECORD #32, #36"
+        },
+        {
+          "drug": "الإنسولين (Insulin)",
+          "interactingDrugs": "الفلوكسيتين (Fluoxetine)، والليفوثيروكسين (levothyroxine)، والكورتيكوستيرويدات/العوامل الأخرى المفرطة لسكر الدم (hyperglycemic agents)، والقصور الكلوي (renal impairment)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "لا يوجد تحذير محدد مدرج للإنسولين ليسبرو (Admelog)؛ يُمنع استخدامه أثناء نقص سكر الدم وفي حالات فرط الحساسية.",
+          "reason": "طُلب الإنسولين (Insulin) بجرعات كبيرة (50-56 وحدة) [RECORD #4, #5, #10, #14, #17, #20, #23] بينما تراوح سكر الدم من علاج نقص سكر الدم بالجلوكاجون/الدكستروز [RECORD #4, #10, #14] إلى 384 mg/dL [RECORD #40]؛ وكان HbA1c 9.1% [RECORD #36] و9.5% [RECORD #44]. تدرج نشرة Admelog الفلوكسيتين (fluoxetine) ضمن الأدوية التي قد تزيد خطر نقص سكر الدم، وهرمونات الغدة الدرقية ضمن التي قد تقلل تأثيره.",
+          "actionForDoctor": "يُرجى التوفيق بين نظام الإنسولين والجرعات المنزلية، ومراجعة سجل الجلوكوز مع فريق الغدد الصماء.",
+          "sourceRef": "FDA_LABEL | insulin lispro + RECORD #40, #44"
+        },
+        {
+          "drug": "الإيبوبروفين (Ibuprofen)",
+          "interactingDrugs": "الريفاروكسابان (Rivaroxaban)، والكلوبيدوغريل (clopidogrel)، والأسبرين (aspirin)، واللوسارتان (losartan)، والفوروسيميد (furosemide)، والعمر >60، وفقر الدم (anemia)",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "لا تدرج نشرة الإيبوبروفين المتاح دون وصفة طبية أي تحذير رسمي محدد، لكن تحذيراتها تنص على أن مضادات الالتهاب غير الستيرويدية (NSAIDs) تزيد خطر النوبة القلبية وفشل القلب والسكتة الدماغية (التي قد تكون قاتلة)، وأن هذا المنتج يحتوي على مضاد التهاب غير ستيرويدي قد يسبب نزيفاً شديداً في المعدة؛ ويُمنع استخدامه مباشرة قبل أو بعد جراحة مجازة الشرايين التاجية.",
+          "reason": "يظهر الإيبوبروفين (Ibuprofen) بجرعة 400-600 mg في 2146-10-10 [RECORD #5]، و2147-04-26 [RECORD #10]، و2147-06-04 [RECORD #14]. تحذر النشرة من زيادة خطر النزيف مع مضادات التخثر/مضادات الصفيحات، ومن انخفاض تأثير مدرات البول ومضادات مستقبلات الأنجيوتنسين (ARBs)، مع احتمال تفاقم الوظائف الكلوية. ارتفع الكرياتينين إلى 2.2 mg/dL في 2148-08-16 [RECORD #32].",
+          "actionForDoctor": "ناقش ما إذا كان ينبغي إيقاف مضادات الالتهاب غير الستيرويدية لصالح الأسيتامينوفين (acetaminophen) أو خيار آخر غير ستيرويدي، نظراً لمضادات التخثر ومرض الكلى المزمن.",
+          "sourceRef": "FDA_LABEL | ibuprofen + RECORD #5, #10, #14"
+        },
+        {
+          "drug": "مضادات الذهان (زيبراسيدون (ziprasidone)، ريسبردون (risperidone))",
+          "interactingDrugs": "ديفالبرويكس (Divalproex)، فلوكستين (Fluoxetine)، ترازودون (Trazodone) (إطالة QT/السيروتونين)؛ خرف موثّق",
+          "severity": "HIGH",
+          "fdaBoxedWarning": "تحذير صندوقي على مستوى الصنف (كما ورد في ملصق الأولانزابين ضمن المجموعة النصية): المرضى المسنون المصابون بذهان مرتبط بالخرف والمعالَجون بمضادات الذهان معرّضون لخطر متزايد للوفاة؛ وهذه الأدوية غير معتمدة لعلاج الذهان المرتبط بالخرف.",
+          "reason": "أُمر بزيبراسيدون 40 ملغ وريسبردون 0.5 ملغ في 2146-10-09 [RECORD #4, #5]، وزيبراسيدون مرة أخرى في 2147-06-04 [RECORD #14]؛ والخرف غير المحدد موثّق في 2147-06-04 [RECORD #12]. وتُدمج هذه العوامل مع أدوية ذات صلة بإطالة QT (ديفالبرويكس، فلوكستين، ترازودون). عمر المريض يقارب 60 عامًا أو أكثر، وهذا مهم لهذا التحذير الصنفي.",
+          "actionForDoctor": "يُرجى مراجعة ما إذا كانت هذه المضادات لا تزال موصوفة بالنظر إلى تشخيص الخرف، وتقييم مراقبة تخطيط القلب/QTc والأيض.",
+          "sourceRef": "FDA_LABEL | أولانزابين (تحذير صندوقي على مستوى الصنف) + RECORD #4, #5, #12, #14"
+        }
+      ],
+      "imagingAndChartFindings": [
+        {
+          "filename": "06-chart-egfr-trajectory.png",
+          "finding": "مخطط تسلسلي لـ eGFR بطريقة CKD-EPI (من 2148-05 إلى 2150-10) يظهر تذبذبًا واسعًا: يبدأ عند نحو 85، وينخفض إلى نحو 60-68، ثم يبلغ قاعًا قريبًا من 37، ويعاود الارتفاع إلى نحو 85-96، ثم ينخفض مرة ثانية إلى نحو 43، وينتهي عند 75 mL/min/1.73m2 (نقطة النهاية الحمراء). لم يُتجاوَز خط عتبة السلامة الأحمر eGFR 30 في هذا المخطط.",
+          "clinicalNote": "يُظهر النمط نوبات قابلة للعكس من إصابة الكلى الحادة المتراكبة على مرض الكلى المزمن بدلًا من تراجع مطّرد؛ ويجب ربط القيعان بقيمة الكرياتينين 2.2 mg/dL وeGFR 33 بتاريخ 2148-08-16 [RECORD #32]، وبقيمة الكرياتينين 1.7/eGFR 44.5 بتاريخ 2150-04-30 [RECORD #39]. أحدث قيمة eGFR هي 75 mL/min/1.73m2 بتاريخ 2151-01-15، وهي أعلى من 30 وأعلى من 45، لذا لا تتحقق حاليًا استبعادات العتبة الكلوية في التجارب التي تشترط eGFR >=30 أو >=45، لكن تاريخ القيعان مهم للفحص المستقبلي."
+        },
+        {
+          "filename": "07-chest-xray-pa-cc0.jpg",
+          "finding": "صورة شعاعية صدرية أمامية تُظهر رئتين متمدّدتين دون تركيز كبير بؤري واضح، أو استرواح صدري، أو انصباب جنبي جسيم ظاهر؛ وتبدو الظلة القلبية المنصفية بارزة.",
+          "clinicalNote": "تُقرأ في سياق COPD الموثق، والرجفان الأذيني، وناظم الخطى، وقصور القلب السابق. تضخم القلب معقول بالنظر إلى NT-proBNP 6621 pg/mL بتاريخ 2148-08-16 [RECORD #32]. هذه الصورة عبارة عن صورة شعاعية توضيحية من الملكية العامة مرفقة بالأرشيف، وليست دراسة مؤرخة للمريض، لذا لا ينبغي التعامل معها كفحص تشخيصي حالي."
+        },
+        {
+          "filename": "07-chest-xray-lateral-cc0.jpg",
+          "finding": "صورة شعاعية صدرية جانبية تُظهر مسافات خلف القص وخلف القلب صافية دون انصباب كبير واضح؛ وحقول رئوية مفرطة التمدد تتوافق مع الداء الرئوي المسد المزمن.",
+          "clinicalNote": "تتوافق مع تشخيص COPD [RECORD #3] وغياب انصباب تاموري ضخم في الوقت المصوّر، مع أن الاندكاك التاموري والانصباب وُثّقا سريريًا في 2148 [RECORD #29]. ومرة أخرى، هذه صورة توضيحية من الملكية العامة، وليست دراسة مؤرخة للمريض."
+        }
+      ],
+      "trialMatches": [
+        {
+          "nctId": "NCT06812715",
+          "title": "الديناميات الاستنساخية لابيضاض الدم الليمفاوي المزمن المعالج بـ بيرتوبروتينيب (Pirtobrutinib) بعد علاج سابق بـ زانوبروتينيب (Zanubrutinib)",
+          "country": "Australia",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "تم تأكيد تشخيص CLL [RECORD #3] والعمر >=18. تم استيفاء الهيموغلوبين >=70 g/L (أدنى قيمة 7.5 g/dL = 75 g/L)، والصفائح >=30 x10^9/L (أدنى قيمة 143-145 K/uL)، وتصفية الكرياتينين >30 mL/min (أحدث eGFR 75). ومع ذلك، لا يوجد في الأرشيف توثيق لاستخدام زانوبروتينيب (Zanubrutinib) سابقًا لمدة دورة واحدة على الأقل مدتها 28 يومًا، وتتطلب الاستبعادات القلبية (LVEF <=40% خلال 12 شهرًا، NYHA >=3، اضطراب نظم غير مضبوط، نزف كبير سابق أثناء استخدام مثبط BTK) مراجعة السجلات نظرًا لوجود الرجفان الأذيني وناظم نظم القلب ودعامة الشريان التاجي.",
+          "keyExclusionsChecked": [
+            "استخدام زانوبروتينيب (Zanubrutinib) سابقًا ومؤشر المرض للعلاج من الخط الثاني",
+            "QTcF >470 ms ومرض قلبي وعائي مهم",
+            "حدود الصفائح/الهيموغلوبين/العدلات المطلقة (ANC) والكبد"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06812715"
+        },
+        {
+          "nctId": "NCT06939985",
+          "title": "سجل تقييم أمراض القلب والأيض لِقصور القلب (CURE-HF)",
+          "country": "China",
+          "eligibilityStatus": "ELIGIBLE",
+          "matchReason": "قصور القلب المزمن موثق (قصور القلب الانبساطي المزمن I5032 [RECORD #19]؛ قصور القلب الانبساطي المزمن الحاد على المزمن I5033 [RECORD #29]) مع ارتفاع موضوعي في NT-proBNP إلى 6621 pg/mL [RECORD #32]، مما يستوفي معايير نمط HFpEF. العمر >=18 مستوفى ولا يوجد استبعاد بسبب الحمل لهذه المريضة. لا يتضمن السجل أي تدخل دوائي، ومعايير الاستبعاد فيه قليلة (البقاء المتوقع <=1 سنة، ضعف الالتزام).",
+          "keyExclusionsChecked": [
+            "العمر >=18",
+            "قصور القلب المزمن NYHA II-IV مع دليل بنيوي أو دليل على الببتيد الناتريوتريك",
+            "لا يوجد حد لوظائف الأعضاء ضمن معايير الإدراج"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06939985"
+        },
+        {
+          "nctId": "NCT07817589",
+          "title": "إعادة التأهيل القلبي القائم على اليوغا في قصور القلب",
+          "country": "India",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "قصور القلب موجود، لكن التجربة تتطلب HFrEF وفق معايير ESC وفئة NYHA II/III؛ يوثق الأرشيف قصور القلب الانبساطي/المحفوظ الكسر (I5032, I5033) ولا يذكر LVEF أو فئة NYHA الحالية. كما يحتاج القدرة على حضور برنامج كامل داخل المستشفى وعدم وجود إجراء قلبي وعائي مخطط له خلال الأشهر الثلاثة القادمة إلى تأكيد.",
+          "keyExclusionsChecked": [
+            "HFrEF مع كسر قذف منخفض (LVEF غير موثق)",
+            "فئة NYHA II/III",
+            "لا يوجد إجراء قلبي وعائي مخطط له خلال 3 أشهر"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07817589"
+        },
+        {
+          "nctId": "NCT06813443",
+          "title": "توصيف المرضى المصابين باعتلال عضلة القلب لتحديد المرشحين من المرضى الحرجين لزراعة القلب",
+          "country": "إيطاليا",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "العمر >=12 وفشل القلب مع اعتلال القلب الناتج عن ارتفاع ضغط الدم والرجفان الأذيني وارتفاع NT-proBNP موثقة، لكن التجربة تتطلب تشخيص اعتلال عضلة القلب وفق الإرشادات الحالية، وهو غير مسجل صراحةً (التشخيصات هي فشل القلب ومرض القلب الإقفاري والرجفان الأذيني وناظم نظم القلب). لا توجد معايير استبعاد رسمية، لذا قد يجعل التوضيح من الباحث المريض مؤهلاً.",
+          "keyExclusionsChecked": [
+            "تشخيص اعتلال عضلة القلب وفق الإرشادات (يحتاج إلى تأكيد)",
+            "العمر >=12",
+            "لا توجد معايير استبعاد مدرجة"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06813443"
+        },
+        {
+          "nctId": "NCT05646485",
+          "title": "تجربة فحص سرطان المثانة",
+          "country": "الولايات المتحدة",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "العمر >=50 مستوفى، ومرض الانسداد الرئوي المزمن يوحي بوجود تاريخ تدخين، لكن تاريخ تدخين موثق >=15 علبة-سنة أو تعرض مهني >=15 سنة غير موجود في السجل. تتضمن قائمة الاستبعاد سرطان المثانة أو الكلى أو البروستاتا السابق (تاريخ المريض هو سرطان الخصية، وليس تلك)، وتقييم بيلة دموية سابق خلال سنتين، وهو غير موثق ويحتاج إلى التحقق.",
+          "keyExclusionsChecked": [
+            "العمر >=50 والتدخين/التعرض المهني",
+            "لا يوجد سرطان سابق في المثانة أو الكلى أو البروستاتا",
+            "لا يوجد تقييم لبيلة دموية خلال آخر سنتين"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05646485"
+        },
+        {
+          "nctId": "NCT06781749",
+          "title": "نهج جديد للقياس الموضوعي للمشاركة الاجتماعية لدى كبار السن الذين يعانون فقدان السمع",
+          "country": "الولايات المتحدة",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "العمر >=60 مستوفى (نحو 60 عند أول لقاء في 2146). ومع ذلك، فإن فقدان السمع الثنائي الجانب (متوسط عتبة السمع عند ترددات الكلام PTA >=25 dB HL) واستخدام المعينات السمعية غير موثقين في السجل، ويجب تأكيد القدرة على التحدث بالإنجليزية أو الإسبانية.",
+          "keyExclusionsChecked": [
+            "العمر >=60",
+            "فقدان سمع ثنائي الجانب بواسطة تخطيط السمع",
+            "التحدث بالإنجليزية أو الإسبانية"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06781749"
+        },
+        {
+          "nctId": "NCT06626178",
+          "title": "تطوير نموذج ذكاء اصطني لتحديد الأمراض المرتبطة بالتدخين والوقاية منها",
+          "country": "إيطاليا",
+          "eligibilityStatus": "BORDERLINE",
+          "matchReason": "العمر ≥50 ووجود داء الانسداد الرئوي المزمن (COPD) يوحي بتاريخ تدخين، لكن حالة المدخن الحالي/السابق، وعدد سنوات-العلبة >20، وخطورة PLCOm2012 >1.2%، وعدم إجراء تصوير مقطعي منخفض الجرعة خلال الأشهر الـ12 السابقة غير موثقة. يُعد وجود مرض ورمي سابق أو متزامن غير سرطان الجلد معيار استبعاد، ولدى المريض تاريخ ورم خبيث في الخصية [RECORD #16, #29]، مما قد يخرجه من التأهيل.",
+          "keyExclusionsChecked": [
+            "العمر ≥50 والتعرض للتدخين",
+            "خطورة PLCOm2012 >1.2%",
+            "لا وجود لمرض ورمي سابق أو متزامن"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06626178"
+        },
+        {
+          "nctId": "NCT07364955",
+          "title": "بروتوكول إعادة التأهيل الدهليزي في ورم شوان الدهليزي أحادي الجانب",
+          "country": "إسبانيا",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "تتطلب الدراسة ورم شوان دهليزي أحادي الجانب بحجم 1.5-4 سم يخضع للجراحة؛ ولا يوجد في الأرشيف توثيق لأي ورم شوان دهليزي. تم استيفاء شرط العمر 18-70.",
+          "keyExclusionsChecked": [
+            "ورم شوان دهليزي أحادي الجانب 1.5-4 سم (غير موجود)",
+            "العمر 18-70",
+            "لا تاريخ لأمراض عصبية تنكسية أو دماغية وعائية"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07364955"
+        },
+        {
+          "nctId": "NCT07138716",
+          "title": "بحث في تطبيق 68Ga-DOTA-CCK-FS PET/CT في سرطان الغدة الدرقية النخاعي (MTC)",
+          "country": "الصين",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يتطلب البروتوكول سرطان غدة درقية نخاعي مؤكد أو مشتبه به أو ورم آخر إيجابي لمستقبل CCK-2R. يوثق الأرشيف قصور الدرقية [RECORD #3, #16] لكن دون وجود ورم خبيث في الدرق، وبيانات الكالسيتونين/CEA غائبة.",
+          "keyExclusionsChecked": [
+            "سرطان الغدة الدرقية النخاعي (MTC) مشتبه به نسيجيًا أو سريريًا (غير موثق)",
+            "خلل وظيفي كبدي أو كلوي شديد (ALT/AST >3x ULN، Cr >2.0)",
+            "الحمل"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07138716"
+        },
+        {
+          "nctId": "NCT06580314",
+          "title": "اختبار أولاباريب (Olaparib) لمدة سنة أو سنتين، مع أو بدون بيفاسيزوماب (Bevacizumab)، لعلاج سرطان المبيض",
+          "country": "الولايات المتحدة",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يُضمّن البروتوكول مرضى لديهم تشخيص حديث لسرطان المبيض أو قناة فالوب أو السرطان البريتوني الأولي في المرحلة III/IV؛ والمشارك ذكر وليس لديه هذا التشخيص.",
+          "keyExclusionsChecked": [
+            "تشخيص سرطان المبيض/قناة فالوب/البريتون",
+            "الجنس الأنثوي",
+            "اختبار BRCA/HRD"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06580314"
+        },
+        {
+          "nctId": "NCT06764238",
+          "title": "بروتوكول سرطان الدم الليمفاوي الحاد بائي الخلايا (B-cell ALL) لدى الأطفال حديثي التشخيص ذوي الخطورة المتوسطة/العالية",
+          "country": "الصين",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يُضمّن البروتوكول مرضى تتراوح أعمارهم من شهر واحد إلى أقل من 18 عامًا مصابين بسرطان الدم الليمفاوي الحاد بائي الخلايا (B-cell ALL)؛ وهذا المريض بالغ يبلغ نحو 60 عامًا أو أكثر ومصاب بسرطان الدم الليمفاوي المزمن (CLL)، وليس ALL.",
+          "keyExclusionsChecked": [
+            "العمر من شهر واحد إلى أقل من 18 عامًا (منتهَك)",
+            "تشخيص B-ALL (CLL بدلًا منه)",
+            "استبعاد ALL منخفض الخطورة"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06764238"
+        },
+        {
+          "nctId": "NCT05583617",
+          "title": "دراسة لتقييم سلامة وفعالية علاجات متعددة لدى المشاركين المصابين بالورم النخاعي المتعدد (Multiple Myeloma)",
+          "country": "أستراليا، فرنسا، ألمانيا",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "يتطلب البروتوكول تشخيصًا للورم النخاعي المتعدد وفق معايير IMWG؛ وتوثّق الملفات CLL وورمًا خصيًا سابقًا، دون وجود اضطراب تكاثري في الخلايا البلازمية وحيدة النسيلة.",
+          "keyExclusionsChecked": [
+            "تشخيص الورم النخاعي المتعدد (غير موجود)",
+            "ECOG 0-2",
+            "متطلبات العلاج السابق"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT05583617"
+        },
+        {
+          "nctId": "NCT07066397",
+          "title": "دراسة من المرحلة الأولى لخلايا FIT-CD19-CAR-T في ابيضاض الدم الليمفاوي الحاد البائي المنتكس/المقاوم للعلاج (R/R B-ALL)",
+          "country": "تايوان",
+          "eligibilityStatus": "INELIGIBLE",
+          "matchReason": "تُدرج البروتوكول مرضى ابيضاض الدم الليمفاوي الحاد البائي (B-ALL) المنتكس/المقاوم للعلاج مع وجود عبء مرض في نخاع العظم؛ أما المريض فيعاني من ابيضاض الدم الليمفاوي المزمن (CLL البائي إيجابي CD5)، وليس B-ALL. كما يلزم مراجعة استبعادات العلاج السابق المضاد لـ CD19 وإصابة الجهاز العصبي المركزي.",
+          "keyExclusionsChecked": [
+            "تشخيص ALL (لدى المريض CLL بدلًا من ذلك)",
+            "إصابة نشطة للجهاز العصبي المركزي",
+            "علاج سابق مضاد لـ CD19"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07066397"
+        }
+      ],
+      "doctorDiscussionBrief": "للمراجعة من قبل الطبيب المعالج في الزيارة القادمة (لأغراض البحث فقط؛ وليست نصيحة طبية): 1) أمراض الدم - اللوكيميا الليمفاوية المزمنة (CLL) مع WBC 50.7 K/uL في 2146-07-17، و29.2 K/uL مع LDH 444 في 2147-11-29، و31.8 K/uL مع 84% خلايا ليمفاوية في 2148-05-10 [RECORD #1، #24، #26]؛ ناقش مرحلة المرض الحالية وما إذا كانت تجربة قائمة على مثبطات BTK مثل NCT06812715 (تتطلب زانوبروتينيب سابقًا) قابلة للتطبيق. 2) النزف - الاستخدام المتزامن لريفاروكسابان (rivaroxaban) وكلوبيدوغرول (clopidogrel) والأسبرين وإيبوبروفين المتقطع [RECORD #5، #15، #20، #23] لدى مريض بهيموغلوبين Hgb 7.5-9.3 g/dL؛ تنطبق التحذيرات ذات الإطار الأسود الخاصة بـ Xarelto وكلوبيدوغرول وتحذير Plavix المتعلق بـ CYP2C19؛ اسأل عن مراجعة خطر النزف واستبدال مضادات الالتهاب غير الستيرويدية (NSAID). 3) الكبد - ALT 1877 IU/L وAST 570 IU/L في 2148-07-11 [RECORD #31] أثناء تناول فالبروات (valproate)، الذي تشمل تحذيراته ذات الإطار الأسود السمية الكبدية المميتة والتهاب البنكرياس؛ اطلب ناقلات الأمين الحالية والأمونيا ومستوى الفالبروات وفحص الليباز (كان الليباز 199 IU/L في 2149-09-17 [RECORD #37]). 4) الكلى والكهارل - eGFR 33 مع كرياتينين 2.2، وبوتاسيوم 5.5، وصوديوم 127 في 2148-08-16 [RECORD #32]؛ أحدث eGFR 75 مع كرياتينين 1.1 وبوتاسيوم 4.0 في 2151-01-15 [RECORD #44]، لذا اطلب إعادة تحليل لوحة الكلى والكهارل ومراجعة تداخلات فوروسيميد (furosemide)/لوسارتان (losartan)/مكمل البوتاسيوم. 5) فشل القلب - NT-proBNP 6621 pg/mL في 2148-08-16 [RECORD #32] مقابل 311 pg/mL في 2150-04-30 [RECORD #39]؛ تحقق من فئة NYHA الحالية وLVEF لأن تجربة إعادة التأهيل باليوغا NCT07817589 تتطلب HFrEF، وسجل فشل القلب (HF) NCT06939985 هو سجل قائم على الملاحظة ومن المرجح أن يكون مؤهلًا. 6) السكري والغدة الدرقية - HbA1c 9.1% ثم 9.5% مع TSH 7.4-9.5 uIU/mL رغم تناول ليفوثيروكسين (levothyroxine) [RECORD #32، #36، #44]؛ تحذر ملصقات كل من ليفوثيروكسين والإنسولين من التداخلات المتعلقة بسكر الدم؛ اسأل عن الإدارة المشتركة مع الغدد الصماء. 7) السيروتونين/QT - فلوكستين (fluoxetine) مع ترازودون (trazodone) 300 mg مع زيبراسيدون (ziprasidone)/ريسبيريدون (risperidone) وفالبروات؛ ينطبق التحذير ذو الإطار الأسود الخاص بـ Prozac بشأن خطر الانتحار، ونقص الصوديوم (125-127 mEq/L) تأثير معروف للفلوكستين [RECORD #13، #32]. 8) دليل الممارسة المحلي (سلامة الكلى في عيادة SFDA) - الميتفورمين (metformin) ممنوع عند eGFR أقل من 30؛ أدنى قيمة موثقة لهذا المريض هي 33، لذا لم يتجاوز الميتفورمين العتبة ولكن ينبغي إعادة تقييمه عند كل انخفاض في وظائف الكلى؛ يستبعد الدليل نفسه التجارب التي تتطلب eGFR >=30 أو >=45 فقط عندما تكون آخر قيمة أقل من 30، وهذا ليس هو الحال حاليًا. 9) التجارب - لا توجد دراسة تداخلية مؤهلة بوضوح؛ NCT06939985 هو سجل لمرض فشل القلب قائم على الملاحظة ويبدو مؤهلًا، بينما NCT06812715 وNCT07817589 وNCT06813443 وNCT05646485 وNCT06781749 وNCT06626178 على الحدود بانتظار بيانات (التعرض السابق لمثبطات BTK، وLVEF/NYHA، وسنوات التدخين (pack-years)، واختبار السمع، والتاريخ السرطاني). 10) لاحظ أن سنوات الأرشيف 2146-2151 مُزاحة تواريخها وفق HIPAA وتحافظ على الفواصل الزمنية الحقيقية؛ البلدان المذكورة للتجارب تعكس مواقع التجارب وليس إقامة المريض."
+    }
+  },
+  "chatHistory": [],
+  "analysis": {
+    "executiveSummary": "Over the five-year archive span (2146-2151, HIPAA Safe Harbor date-shifted years preserving real intervals), this male patient with chronic lymphocytic leukemia, COPD, pacemaker/atrial fibrillation, diabetic and hypertensive heart failure shows persistent leukocytosis (WBC 50.7 K/uL on 2146-07-17 falling to 31.8 K/uL on 2148-05-10 with 84% lymphocytes), chronic anemia (Hgb 7.5-10.5 g/dL), and a swinging renal trajectory: eGFR 85 down to 33 mL/min/1.73m2 with creatinine 2.2 mg/dL on 2148-08-16, recovering to 75 mL/min/1.73m2 by 2151-01-15. Two organ-threatening episodes stand out: acute hepatocellular injury with ALT 1877 IU/L and AST 570 IU/L on 2148-07-11, and NT-proBNP 6621 pg/mL with sodium 127 mEq/L on 2148-08-16. The current regimen combines an oral factor Xa inhibitor, clopidogrel, aspirin, an NSAID, an SSRI, valproate and insulin, creating several documented bleeding, renal, serotonergic and metabolic traps. No recruiting trial is clearly eligible; a handful are borderline and most are excluded by sex, age or diagnosis.",
+    "longitudinalTimeline": [
+      {
+        "year": "Year 1 (2146)",
+        "date": "2146-07-17",
+        "event": "Baseline hematologic panel: WBC 50.7 K/uL (Ref 4-10), absolute neutrophil count 7.1 K/uL, atypical lymphocytes 1%, hemoglobin 10.5 g/dL, hematocrit 33.2%, beta-2 microglobulin 3 mg/L, glucose 167 mg/dL, eGFR 69.2 mL/min/1.73m2.",
+        "sourceRef": "RECORD #1 | 03-lab-panel-01-2146-07-17.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 1 (2146)",
+        "date": "2146-10-08",
+        "event": "First recorded encounter lists chronic lymphocytic leukemia of B-cell type not in remission, COPD, pacemaker, hypertension, hypothyroidism, prior stroke with hemiplegia, major depressive disorder and diabetes with hyperglycemia.",
+        "sourceRef": "RECORD #3 | 02-encounter-01-2146-10-08.txt",
+        "severity": "INFO"
+      },
+      {
+        "year": "Year 1 (2146)",
+        "date": "2146-10-12",
+        "event": "Hemoglobin fell to 8.6 g/dL with WBC 44.8 K/uL, RBC 3.11 m/uL and glucose 248 mg/dL; eGFR 76.9 mL/min/1.73m2.",
+        "sourceRef": "RECORD #7 | 03-lab-panel-02-2146-10-12.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 2 (2147)",
+        "date": "2147-04-26",
+        "event": "NSTEMI encounter with coronary angiography and drug-eluting stent dilation of two coronary arteries (2147-04-28); discharge regimen includes dual antiplatelet therapy, statin and losartan.",
+        "sourceRef": "RECORD #9 | 02-encounter-03-2147-04-26.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "Year 2 (2147)",
+        "date": "2147-06-04",
+        "event": "Sodium 125 mEq/L (Ref 133-145), chloride 90 mEq/L, bicarbonate 21 mEq/L, phosphate 4.8 mg/dL; lymphocyte-predominant anemia (Hgb 9.3 g/dL).",
+        "sourceRef": "RECORD #13 | 03-lab-panel-03-2147-06-04.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 2 (2147)",
+        "date": "2147-11-29",
+        "event": "LDH 444 IU/L (Ref 94-250), WBC 29.2 K/uL, absolute lymphocyte count 5.26 K/uL, myelocytes 2%, platelets 145 K/uL, RDW 20.2%; consistent with active CLL hematopoiesis.",
+        "sourceRef": "RECORD #24 | 03-lab-panel-05-2147-11-29.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 3 (2148)",
+        "date": "2148-05-10",
+        "event": "WBC 31.8 K/uL with lymphocytes 84% and absolute lymphocyte count 26.71 K/uL; hemoglobin 10.1 g/dL; colonoscopy procedures performed later in the admission.",
+        "sourceRef": "RECORD #26 | 03-lab-panel-06-2148-05-10.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 3 (2148)",
+        "date": "2148-07-01",
+        "event": "Creatinine 1.5 mg/dL with eGFR 52.3 mL/min/1.73m2, ALT 59 IU/L, glucose 261 mg/dL, INR 1.6; cardiac tamponade/pericardial effusion diagnoses in this admission.",
+        "sourceRef": "RECORD #30 | 03-lab-panel-08-2148-07-01.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 3 (2148)",
+        "date": "2148-07-11",
+        "event": "Acute hepatocellular injury: ALT 1877 IU/L (Ref 0-40) and AST 570 IU/L with CRP 38.5 mg/L; eGFR 68.4 mL/min/1.73m2.",
+        "sourceRef": "RECORD #31 | 03-lab-panel-09-2148-07-11.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "Year 3 (2148)",
+        "date": "2148-08-16",
+        "event": "Renal and cardiac decompensation: creatinine 2.2 mg/dL, eGFR 33 mL/min/1.73m2, NT-proBNP 6621 pg/mL, sodium 127 mEq/L, potassium 5.5 mEq/L, TSH 7.4 uIU/mL.",
+        "sourceRef": "RECORD #32 | 03-lab-panel-10-2148-08-16.txt",
+        "severity": "CRITICAL"
+      },
+      {
+        "year": "Year 4 (2149)",
+        "date": "2149-02-27",
+        "event": "Diabetes control poor: HbA1c 9.1% (eAG 214 mg/dL) with TSH 9.5 uIU/mL on replacement; WBC fell to 3.9 K/uL and ANC 1.5 K/uL.",
+        "sourceRef": "RECORD #36 | 03-lab-panel-13-2149-02-27.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 4 (2149)",
+        "date": "2149-09-17",
+        "event": "Glucose 332 mg/dL, lipase 199 IU/L (Ref 0-60), troponin T 0.05 ng/mL, CK 407 IU/L, ALT 47 and AST 49 IU/L.",
+        "sourceRef": "RECORD #37 | 03-lab-panel-14-2149-09-17.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 5 (2150)",
+        "date": "2150-04-30",
+        "event": "Creatinine 1.7 mg/dL with eGFR 44.5 mL/min/1.73m2, NT-proBNP 311 pg/mL, lactate 2.8 mmol/L, ALT 67 and AST 57 IU/L; hemoglobin 9.1 g/dL.",
+        "sourceRef": "RECORD #39 | 03-lab-panel-16-2150-04-30.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 5 (2150)",
+        "date": "2150-05-09",
+        "event": "Severe hyperglycemia glucose 384 mg/dL; hemoglobin 9.1 g/dL; lactate 2.5 mmol/L.",
+        "sourceRef": "RECORD #40 | 03-lab-panel-17-2150-05-09.txt",
+        "severity": "HIGH"
+      },
+      {
+        "year": "Year 6 (2151)",
+        "date": "2151-01-15",
+        "event": "Persistent poor metabolic control: HbA1c 9.5% (eAG 226 mg/dL), triglycerides 782 mg/dL, HDL 18 mg/dL, LDL 38 mg/dL; urine glucose >1000.",
+        "sourceRef": "RECORD #44 | 03-lab-panel-21-2151-01-15.txt",
+        "severity": "HIGH"
+      }
+    ],
+    "drugSafetyAlerts": [
+      {
+        "drug": "Rivaroxaban",
+        "interactingDrugs": "Clopidogrel, aspirin, ibuprofen (NSAID)",
+        "severity": "CRITICAL",
+        "fdaBoxedWarning": "(A) Premature discontinuation increases thrombotic risk; (B) spinal/epidural hematoma with neuraxial anesthesia or spinal puncture. Contraindicated with active pathological bleeding.",
+        "reason": "Rivaroxaban 10 mg was ordered on 2147-11-15 [RECORD #20] alongside clopidogrel [RECORD #15, RECORD #23], aspirin [RECORD #5] and ibuprofen [RECORD #5, RECORD #10, RECORD #14]. The Xarelto label states coadministration of antiplatelet agents, aspirin and chronic NSAIDs increases bleeding risk. Platelets were 145 K/uL on 2147-11-29 [RECORD #24] and hemoglobin repeatedly 7.5-9.3 g/dL.",
+        "actionForDoctor": "Please review the continued need for triple antithrombotic therapy plus NSAID and consider a bleeding-risk reassessment, gastric protection and an alternative analgesic.",
+        "sourceRef": "FDA_LABEL | rivaroxaban (Xarelto) + RECORD #20, #15, #23, #5"
+      },
+      {
+        "drug": "Clopidogrel",
+        "interactingDrugs": "Rivaroxaban, aspirin, ibuprofen; CYP2C19 inhibitors/inducers; SSRI (fluoxetine)",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "Diminished antiplatelet effect in patients with two loss-of-function CYP2C19 alleles; consider an alternative P2Y12 inhibitor in poor metabolizers.",
+        "reason": "Clopidogrel 75 mg is repeatedly documented [RECORD #15, #17, #21, #23] with aspirin and rivaroxaban. The label also notes SSRIs (fluoxetine) may increase bleeding risk and that omeprazole/esomeprazole reduce activation, while pantoprazole has less effect.",
+        "actionForDoctor": "Consider CYP2C19 genotyping if recurrent ischemic events occur and confirm the antiplatelet combination is still intended.",
+        "sourceRef": "FDA_LABEL | clopidogrel + RECORD #15, #23"
+      },
+      {
+        "drug": "Divalproex sodium",
+        "interactingDrugs": "Aspirin, fluoxetine, trazodone, ziprasidone/risperidone; baseline transaminase elevation",
+        "severity": "CRITICAL",
+        "fdaBoxedWarning": "Hepatotoxicity including fatalities, fetal risk (neural tube defects, decreased IQ), and pancreatitis including fatal hemorrhagic cases. Contraindicated in hepatic disease or significant hepatic dysfunction.",
+        "reason": "Divalproex ER 250-750 mg is documented repeatedly [RECORD #4, #10, #11, #20, #23]. ALT reached 1877 IU/L on 2148-07-11 [RECORD #31] and remained 92 IU/L on 2150-08-30 [RECORD #42]; lipase was 199 IU/L [RECORD #37]. Aspirin coadministration increases the free valproate fraction per the Depakote label.",
+        "actionForDoctor": "Please review whether valproate remains indicated, check a current valproate level, ammonia and repeat transaminases, and consider an alternative mood stabilizer.",
+        "sourceRef": "FDA_LABEL | divalproex sodium + RECORD #31, #37, #42"
+      },
+      {
+        "drug": "Fluoxetine",
+        "interactingDrugs": "Trazodone, divalproex, ziprasidone/risperidone, insulin, hyponatremia",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "Increased risk of suicidal thoughts and behavior in children, adolescents and young adults; monitor for worsening and emergence of suicidality. Contraindicated with MAOIs, pimozide and thioridazine.",
+        "reason": "Fluoxetine 20-30 mg [RECORD #5, #14, #17, #23] is combined with trazodone 300 mg [RECORD #6, #10, #14, #20], serotonergic and QT-relevant agents. Fluoxetine is also a potent CYP2D6 inhibitor. Sodium was 125 mEq/L on 2147-06-04 [RECORD #13] and 127 mEq/L on 2148-08-16 [RECORD #32], matching the label's hyponatremia/SIADH warning.",
+        "actionForDoctor": "Please assess for serotonin syndrome risk, review QT-prolonging combinations, and monitor sodium and glucose closely.",
+        "sourceRef": "FDA_LABEL | fluoxetine + RECORD #13, #32"
+      },
+      {
+        "drug": "Losartan potassium",
+        "interactingDrugs": "Furosemide, potassium chloride supplements, NSAIDs (ibuprofen), reduced eGFR",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "WARNING: FETAL TOXICITY - When pregnancy is detected, discontinue losartan potassium as soon as possible; drugs that act directly on the renin-angiotensin system can cause injury and death to the developing fetus. (Not applicable to this male patient, but it is the label's boxed warning.)",
+        "reason": "Losartan 50 mg [RECORD #10, #15, #23] is given with furosemide and repeated potassium replacement up to 180 mEq/day [RECORD #20, #21]. Potassium reached 5.5 mEq/L on 2148-08-16 and 5.4 mEq/L on 2150-08-30 [RECORD #32, #42] with creatinine 2.2 mg/dL [RECORD #32]. The label warns of hyperkalemia and renal function deterioration, especially with other potassium-raising drugs (NSAIDs, potassium supplements) and in volume-depleted patients on diuretics.",
+        "actionForDoctor": "Please confirm current potassium and creatinine and whether losartan and the potassium supplementation should be adjusted. Renal function has remained above the metformin eGFR 30 threshold (clinic playbook item 1), but dips to eGFR 33-44 should trigger re-review.",
+        "sourceRef": "FDA_LABEL | losartan potassium + RECORD #32, #42"
+      },
+      {
+        "drug": "Furosemide",
+        "interactingDrugs": "Losartan, potassium chloride supplementation, NSAIDs, impaired renal function",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "None listed for furosemide; potent-diuretic warning: excessive amounts can lead to profound diuresis with water and electrolyte depletion requiring careful medical supervision.",
+        "reason": "Furosemide [RECORD #6, #14, #23] with losartan [RECORD #10, #15, #23] and potassium replacement up to 180 mEq/day [RECORD #5, #10, #20, #21]. Potassium reached 5.5 mEq/L [RECORD #32] and 5.4 mEq/L [RECORD #42]; sodium 126-127 mEq/L [RECORD #32]; creatinine 2.2 mg/dL [RECORD #32]. The losartan label warns of hyperkalemia and renal deterioration with potassium-raising agents.",
+        "actionForDoctor": "Please check a current basic metabolic panel, review potassium supplementation, and consider whether the diuretic/ARB doses need adjustment.",
+        "sourceRef": "FDA_LABEL | furosemide + losartan + RECORD #32, #42"
+      },
+      {
+        "drug": "Levothyroxine sodium",
+        "interactingDrugs": "Insulin, proton pump inhibitor, calcium/iron/antacids",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "Not for treatment of obesity or weight loss; doses beyond daily hormonal requirements may cause serious or life-threatening toxicity.",
+        "reason": "Levothyroxine 25-50 mcg [RECORD #4, #10, #14, #20, #23] has not normalized TSH: 7.4 uIU/mL [RECORD #32] and 9.5 uIU/mL [RECORD #36]. The label notes that thyroid therapy can worsen glycemic control and increase insulin requirements, and that proton pump inhibitors reduce absorption.",
+        "actionForDoctor": "Discuss dose titration based on TSH and separation from pantoprazole, with glucose monitoring during adjustment.",
+        "sourceRef": "FDA_LABEL | levothyroxine sodium + RECORD #32, #36"
+      },
+      {
+        "drug": "Insulin",
+        "interactingDrugs": "Fluoxetine, levothyroxine, corticosteroids/other hyperglycemic agents, renal impairment",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "None listed for insulin lispro (Admelog); contraindicated during hypoglycemia and in hypersensitivity.",
+        "reason": "Insulin was ordered in large doses (50-56 units) [RECORD #4, #5, #10, #14, #17, #20, #23] while glucose ranged from hypoglycemia treatment with glucagon/dextrose [RECORD #4, #10, #14] to 384 mg/dL [RECORD #40]; HbA1c 9.1% [RECORD #36] and 9.5% [RECORD #44]. The Admelog label lists fluoxetine among drugs that may increase hypoglycemia risk and thyroid hormones among those that may reduce its effect.",
+        "actionForDoctor": "Please reconcile the insulin regimen with home dosing and review the glucose log with the endocrine team.",
+        "sourceRef": "FDA_LABEL | insulin lispro + RECORD #40, #44"
+      },
+      {
+        "drug": "Ibuprofen",
+        "interactingDrugs": "Rivaroxaban, clopidogrel, aspirin, losartan, furosemide, age >60, anemia",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "The supplied OTC ibuprofen label lists no formal boxed warning, but its warnings state that NSAIDs increase the risk of heart attack, heart failure and stroke (which can be fatal) and that this product contains an NSAID which may cause severe stomach bleeding; contraindicated right before or after heart bypass surgery.",
+        "reason": "Ibuprofen 400-600 mg appears on 2146-10-10 [RECORD #5], 2147-04-26 [RECORD #10] and 2147-06-04 [RECORD #14]. The label warns of raised bleeding risk with anticoagulants/antiplatelets and reduced effect of diuretics and ARBs, with worsening renal function possible. Creatinine rose to 2.2 mg/dL on 2148-08-16 [RECORD #32].",
+        "actionForDoctor": "Discuss whether NSAIDs should be stopped in favor of acetaminophen or another non-NSAID option given anticoagulation and chronic kidney disease.",
+        "sourceRef": "FDA_LABEL | ibuprofen + RECORD #5, #10, #14"
+      },
+      {
+        "drug": "Antipsychotics (ziprasidone, risperidone)",
+        "interactingDrugs": "Divalproex, fluoxetine, trazodone (QT/serotonin); documented dementia",
+        "severity": "HIGH",
+        "fdaBoxedWarning": "Class boxed warning (as stated in the olanzapine label in the corpus): elderly patients with dementia-related psychosis treated with antipsychotic drugs are at an increased risk of death; these drugs are not approved for dementia-related psychosis.",
+        "reason": "Ziprasidone 40 mg and risperidone 0.5 mg were ordered on 2146-10-09 [RECORD #4, #5] and ziprasidone again on 2147-06-04 [RECORD #14]; unspecified dementia is documented on 2147-06-04 [RECORD #12]. These agents are combined with QT-relevant drugs (divalproex, fluoxetine, trazodone). The patient is approximately 60+ years old, which matters for this class warning.",
+        "actionForDoctor": "Please review whether these antipsychotics are still prescribed given the dementia diagnosis, and assess ECG/QTc and metabolic monitoring.",
+        "sourceRef": "FDA_LABEL | olanzapine (class boxed warning) + RECORD #4, #5, #12, #14"
+      }
+    ],
+    "imagingAndChartFindings": [
+      {
+        "filename": "06-chart-egfr-trajectory.png",
+        "finding": "Serial CKD-EPI eGFR plot (2148-05 through 2150-10) oscillating broadly: starting around 85, dipping to roughly 60-68, a nadir near 37, rebound to about 85-96, then a second dip to about 43, and ending at 75 mL/min/1.73m2 (red end point). The red eGFR 30 safety threshold line is never crossed on this chart.",
+        "clinicalNote": "The pattern shows reversible episodes of acute kidney injury superimposed on chronic kidney disease rather than a steady decline; correlate the nadirs with the creatinine 2.2 mg/dL and eGFR 33 on 2148-08-16 [RECORD #32] and creatinine 1.7/eGFR 44.5 on 2150-04-30 [RECORD #39]. The latest eGFR of 75 mL/min/1.73m2 on 2151-01-15 is above 30 and above 45, so renal-threshold exclusions in trials requiring eGFR >=30 or >=45 are not met at present, but the nadir history matters for future screening."
+      },
+      {
+        "filename": "07-chest-xray-pa-cc0.jpg",
+        "finding": "Frontal chest radiograph with expanded lungs and no large focal consolidation, pneumothorax or gross pleural effusion visible; the cardiomediastinal silhouette appears prominent.",
+        "clinicalNote": "Read in context of documented COPD, atrial fibrillation, pacemaker and prior heart failure. Cardiomegaly is plausible given NT-proBNP 6621 pg/mL on 2148-08-16 [RECORD #32]. This image is an illustrative public-domain radiograph supplied with the archive, not a dated study of the patient, so it should not be treated as a current diagnostic exam."
+      },
+      {
+        "filename": "07-chest-xray-lateral-cc0.jpg",
+        "finding": "Lateral chest radiograph showing clear retrosternal and retrocardiac spaces with no obvious large effusion; hyperinflated lung fields consistent with chronic obstructive pulmonary disease.",
+        "clinicalNote": "Consistent with the COPD diagnosis [RECORD #3] and absence of a massive pericardial effusion at the time depicted, though pericardial tamponade and effusion were documented clinically in 2148 [RECORD #29]. Again, this is a public-domain illustrative image, not a dated patient study."
+      }
+    ],
+    "trialMatches": [
+      {
+        "nctId": "NCT06812715",
+        "title": "Clonal Dynamics of Chronic Lymphocytic Leukaemia Treated With Pirtobrutinib After Previous Treatment With Zanubrutinib",
+        "country": "Australia",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Confirmed CLL diagnosis [RECORD #3] and age >=18. Hemoglobin >=70 g/L (lowest 7.5 g/dL = 75 g/L), platelets >=30 x10^9/L (nadir 143-145 K/uL) and creatinine clearance >30 mL/min (latest eGFR 75) are met. However prior zanubrutinib for at least one 28-day cycle is not documented in the archive, and cardiac exclusions (LVEF <=40% within 12 months, NYHA >=3, uncontrolled arrhythmia, prior major bleeding on a BTK inhibitor) require records review given atrial fibrillation, pacemaker and coronary stent.",
+        "keyExclusionsChecked": [
+          "Prior zanubrutinib and disease indication for second-line therapy",
+          "QTcF >470 ms and significant cardiovascular disease",
+          "Platelet/hemoglobin/ANC and hepatic thresholds"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06812715"
+      },
+      {
+        "nctId": "NCT06939985",
+        "title": "Cardiometabolic evalUation REgistry of Heart Failure (CURE-HF)",
+        "country": "China",
+        "eligibilityStatus": "ELIGIBLE",
+        "matchReason": "Chronic heart failure is documented (chronic diastolic heart failure I5032 [RECORD #19]; acute on chronic diastolic heart failure I5033 [RECORD #29]) with objective NT-proBNP elevation to 6621 pg/mL [RECORD #32], meeting the HFpEF-style criteria. Age >=18 is met and there is no pregnancy exclusion for this patient. The registry has no drug intervention and minimal exclusion criteria (estimated survival <=1 year, poor compliance).",
+        "keyExclusionsChecked": [
+          "Age >=18",
+          "Chronic heart failure NYHA II-IV with structural or natriuretic evidence",
+          "No organ-function threshold in inclusion criteria"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06939985"
+      },
+      {
+        "nctId": "NCT07817589",
+        "title": "Yoga Based Cardiac Rehabilitation in Heart Failure",
+        "country": "India",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Heart failure is present, but the trial requires HFrEF by ESC criteria and NYHA class II/III; the archive documents diastolic/preserved-type HF (I5032, I5033) and does not state LVEF or current NYHA class. Ability to attend a full hospital-based program and absence of a planned cardiovascular procedure in the next 3 months also need confirmation.",
+        "keyExclusionsChecked": [
+          "HFrEF with reduced ejection fraction (LVEF not documented)",
+          "NYHA class II/III",
+          "No planned cardiovascular procedure within 3 months"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07817589"
+      },
+      {
+        "nctId": "NCT06813443",
+        "title": "Characterization of Patients With Cardiomyopathy to Identify Critical Patients Candidates for Cardiac Transplantation",
+        "country": "Italy",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Age >=12 and heart failure with hypertensive heart disease, atrial fibrillation and NT-proBNP elevation are documented, but the trial requires a cardiomyopathy diagnosis per current guidelines, which is not explicitly recorded (diagnoses are heart failure, ischemic heart disease, atrial fibrillation and pacemaker). There are no formal exclusion criteria, so clarification from the investigator could make this eligible.",
+        "keyExclusionsChecked": [
+          "Diagnosed cardiomyopathy per guidelines (needs confirmation)",
+          "Age >=12",
+          "No exclusion criteria listed"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06813443"
+      },
+      {
+        "nctId": "NCT05646485",
+        "title": "Bladder Cancer Screening Trial",
+        "country": "United States",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Age >=50 is met and COPD suggests a smoking history, but a documented >=15 pack-year history or >=15 years of occupational exposure is not in the archive. The exclusion list names prior bladder, kidney or prostate cancer (the patient's history is testicular cancer, not those) and prior hematuria evaluation within 2 years, which is not documented and would need checking.",
+        "keyExclusionsChecked": [
+          "Age >=50 and smoking/occupational exposure",
+          "No prior bladder, kidney or prostate cancer",
+          "No hematuria evaluation in the last 2 years"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT05646485"
+      },
+      {
+        "nctId": "NCT06781749",
+        "title": "New Approach to Objectively Measure Social Engagement in Older Adults With Hearing Loss",
+        "country": "United States",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Age >=60 is met (approximately 60 at first encounter in 2146). However bilateral hearing loss (speech-frequency PTA >=25 dB HL) and hearing-aid use are not documented in the archive, and English or Spanish language ability must be confirmed.",
+        "keyExclusionsChecked": [
+          "Age >=60",
+          "Bilateral hearing loss by audiometry",
+          "English or Spanish speaking"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06781749"
+      },
+      {
+        "nctId": "NCT06626178",
+        "title": "Development of an Artificial Intelligence Model for the Identification and Prevention of Smoking-related Diseases",
+        "country": "Italy",
+        "eligibilityStatus": "BORDERLINE",
+        "matchReason": "Age >=50 and COPD suggest a smoking history, but active/former smoker status, pack-years >20, PLCOm2012 risk >1.2%, and absence of a low-dose CT in the prior 12 months are not documented. Prior or concurrent neoplastic disease other than skin cancer is an exclusion, and the patient has a history of testicular neoplasm [RECORD #16, #29], which may disqualify.",
+        "keyExclusionsChecked": [
+          "Age >=50 and smoking exposure",
+          "PLCOm2012 risk >1.2%",
+          "No prior or concurrent neoplastic disease"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06626178"
+      },
+      {
+        "nctId": "NCT07364955",
+        "title": "Vestibular Rehabilitation Protocol in Unilateral Vestibular Schwannoma",
+        "country": "Spain",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The trial requires a unilateral vestibular schwannoma of 1.5-4 cm undergoing surgery; no vestibular schwannoma is documented in the archive. Age 18-70 is met.",
+        "keyExclusionsChecked": [
+          "Unilateral vestibular schwannoma 1.5-4 cm (not present)",
+          "Age 18-70",
+          "No degenerative neurologic or cerebrovascular history"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07364955"
+      },
+      {
+        "nctId": "NCT07138716",
+        "title": "Research on the Application of 68Ga-DOTA-CCK-FS PET/CT in MTC",
+        "country": "China",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The protocol requires confirmed or suspected medullary thyroid carcinoma or another CCK-2R-positive tumor. The archive documents hypothyroidism [RECORD #3, #16] but no thyroid malignancy, and calcitonin/CEA data are absent.",
+        "keyExclusionsChecked": [
+          "Histologically or clinically suspected MTC (not documented)",
+          "Severe hepatic or renal dysfunction (ALT/AST >3x ULN, Cr >2.0)",
+          "Pregnancy"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07138716"
+      },
+      {
+        "nctId": "NCT06580314",
+        "title": "Testing Olaparib for One or Two Years, With or Without Bevacizumab, to Treat Ovarian Cancer",
+        "country": "United States",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The protocol enrolls patients with newly diagnosed stage III/IV ovarian, fallopian tube or primary peritoneal cancer; the subject is male with no such diagnosis.",
+        "keyExclusionsChecked": [
+          "Ovarian/fallopian/peritoneal cancer diagnosis",
+          "Female sex",
+          "BRCA/HRD testing"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06580314"
+      },
+      {
+        "nctId": "NCT06764238",
+        "title": "Newly-diagnosed Intermediate/High Risk Pediatric B-cell ALL Protocol",
+        "country": "China",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The protocol enrolls patients aged 1 month to <18 years with B-cell acute lymphoblastic leukemia; this patient is an adult of approximately 60+ years with chronic lymphocytic leukemia, not ALL.",
+        "keyExclusionsChecked": [
+          "Age 1 month to <18 years (violated)",
+          "B-ALL diagnosis (CLL instead)",
+          "Low-risk ALL exclusion"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT06764238"
+      },
+      {
+        "nctId": "NCT05583617",
+        "title": "A Study Evaluating the Safety and Efficacy of Multiple Treatments in Participants With Multiple Myeloma",
+        "country": "Australia, France, Germany",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The protocol requires a diagnosis of multiple myeloma by IMWG criteria; the archive documents CLL and a prior testicular neoplasm, with no monoclonal plasma cell disorder.",
+        "keyExclusionsChecked": [
+          "Multiple myeloma diagnosis (not present)",
+          "ECOG 0-2",
+          "Prior therapy requirements"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT05583617"
+      },
+      {
+        "nctId": "NCT07066397",
+        "title": "A Phase 1 Study of FIT-CD19-CAR-T Cells in R/R B-ALL",
+        "country": "Taiwan",
+        "eligibilityStatus": "INELIGIBLE",
+        "matchReason": "The protocol enrolls relapsed/refractory B-cell acute lymphoblastic leukemia with bone marrow disease burden; the patient has chronic lymphocytic leukemia (CD5-positive B-cell CLL), not B-ALL. Prior anti-CD19 therapy and CNS involvement exclusions would also need review.",
+        "keyExclusionsChecked": [
+          "ALL diagnosis (CLL instead)",
+          "Active CNS involvement",
+          "Prior anti-CD19 therapy"
+        ],
+        "url": "https://clinicaltrials.gov/study/NCT07066397"
+      }
+    ],
+    "doctorDiscussionBrief": "For clinician review at the next visit (research-only; not medical advice): 1) Hematology - CLL with WBC 50.7 K/uL on 2146-07-17, 29.2 K/uL with LDH 444 on 2147-11-29 and 31.8 K/uL with 84% lymphocytes on 2148-05-10 [RECORD #1, #24, #26]; discuss current disease phase and whether a BTK-inhibitor-based trial such as NCT06812715 (requires prior zanubrutinib) is applicable. 2) Bleeding - concurrent rivaroxaban, clopidogrel, aspirin and intermittent ibuprofen [RECORD #5, #15, #20, #23] in a patient with Hgb 7.5-9.3 g/dL; the Xarelto and clopidogrel boxed warnings and Plavix CYP2C19 warning apply; ask about a bleeding-risk review and NSAID substitution. 3) Liver - ALT 1877 IU/L and AST 570 IU/L on 2148-07-11 [RECORD #31] while on valproate, whose boxed warning covers fatal hepatotoxicity and pancreatitis; ask for current transaminases, ammonia, valproate level and a lipase check (lipase was 199 IU/L on 2149-09-17 [RECORD #37]). 4) Kidney and electrolytes - eGFR 33 with creatinine 2.2, potassium 5.5 and sodium 127 on 2148-08-16 [RECORD #32]; latest eGFR 75 with creatinine 1.1 and potassium 4.0 on 2151-01-15 [RECORD #44], so ask for a repeat panel and review of furosemide/losartan/potassium supplement interactions. 5) Heart failure - NT-proBNP 6621 pg/mL on 2148-08-16 [RECORD #32] versus 311 pg/mL on 2150-04-30 [RECORD #39]; ascertain current NYHA class and LVEF because the yoga rehabilitation trial NCT07817589 requires HFrEF and the HF registry NCT06939985 is observational and likely eligible. 6) Diabetes and thyroid - HbA1c 9.1% then 9.5% with TSH 7.4-9.5 uIU/mL despite levothyroxine [RECORD #32, #36, #44]; the levothyroxine and insulin labels both warn about glycemic interactions; ask about endocrine co-management. 7) Serotonin/QT - fluoxetine plus trazodone 300 mg plus ziprasidone/risperidone and valproate; the Prozac boxed warning on suicidality applies and hyponatremia (125-127 mEq/L) is a known fluoxetine effect [RECORD #13, #32]. 8) Local playbook (SFDA clinic renal safety) - metformin is contraindicated below eGFR 30; this patient's documented nadir is 33, so metformin has not crossed the threshold but should be reassessed at each renal dip; the same playbook excludes trials requiring eGFR >=30 or >=45 only when the last value is below 30, which is not currently the case. 9) Trials - no clearly eligible interventional study; NCT06939985 is an observational HF registry that appears eligible, and NCT06812715, NCT07817589, NCT06813443, NCT05646485, NCT06781749 and NCT06626178 are borderline pending data (prior BTKi exposure, LVEF/NYHA, smoking pack-years, hearing testing, cancer history). 10) Note that archive years 2146-2151 are HIPAA date-shifted and preserve true intervals; trial countries listed reflect trial sites, not the patient's residence."
+  },
+  "isBundledSample": true,
+  "translatedAt": "2026-12-18T21:11:25.982Z",
+  "translationTelemetry": {
+    "model": "subq-savant-1.4",
+    "parallelShards": 16,
+    "promptTokens": 10906,
+    "completionTokens": 30374,
+    "costUsd": 0.016277,
+    "durationMs": 83530
+  }
+}
